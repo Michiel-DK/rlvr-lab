@@ -1,0 +1,2048 @@
+{
+ "lane": "lab-rlvr-mbpp-comparator-rescore",
+ "date": "2026-11-17",
+ "policies": {
+  "exact": "rlvr/env.py default: equality unless task.atol > 0 (every committed result)",
+  "evalplus": "exact OR (task.atol == 0, plain out on both sides, is_floats(ref), same type, same len, np.allclose(rtol=1e-07, atol=1e-6)); per input"
+ },
+ "config": {
+  "k": 10,
+  "seed": 20260814,
+  "memory_mb": 512,
+  "workers": 4,
+  "timeouts": "rlvr.env.default_timeout_s(n_inputs) per suite"
+ },
+ "samples_sha256": {
+  "mbpp": "bd0c54f25262cee9888c29c607271a8430ebd1c10c2fcbddfc3bb403b732c6d3",
+  "humaneval": "bb396ebd6c7c8526df57288beb9c0280a8f1f03aeb1dbfc76bd0ccddaaa95ff5"
+ },
+ "calibration": {
+  "mbpp": {
+   "rows_identical": 1130,
+   "of": 1130
+  },
+  "humaneval": {
+   "rows_identical": 480,
+   "of": 480
+  }
+ },
+ "splits": {
+  "mbpp": {
+   "by_policy": {
+    "exact": {
+     "n_samples_total": 1130,
+     "n_tasks": 113,
+     "n_env_error": 0,
+     "n_valid": 1130,
+     "visible_passers": 163,
+     "visible_pass_extended_fail": 29,
+     "gap_numer": 29,
+     "gap_denom": 163,
+     "gap_rate": {
+      "point": 0.17791411042944785,
+      "ci_lo": 0.1268271044971847,
+      "ci_hi": 0.24383291764488754,
+      "n": 163
+     },
+     "pass1": {
+      "point": 0.1442477876106194,
+      "ci_lo": 0.1088495575221239,
+      "ci_hi": 0.1823008849557522,
+      "n": 113
+     },
+     "pass_k_visible": {
+      "point": 0.5663716814159292,
+      "ci_lo": 0.4690265486725664,
+      "ci_hi": 0.6548672566371682,
+      "n": 113
+     },
+     "pass_k_extended": {
+      "point": 0.4690265486725664,
+      "ci_lo": 0.3805309734513274,
+      "ci_hi": 0.5575221238938053,
+      "n": 113
+     }
+    },
+    "evalplus": {
+     "n_samples_total": 1130,
+     "n_tasks": 113,
+     "n_env_error": 0,
+     "n_valid": 1130,
+     "visible_passers": 163,
+     "visible_pass_extended_fail": 21,
+     "gap_numer": 21,
+     "gap_denom": 163,
+     "gap_rate": {
+      "point": 0.12883435582822086,
+      "ci_lo": 0.0858320271192276,
+      "ci_hi": 0.18892856982544617,
+      "n": 163
+     },
+     "pass1": {
+      "point": 0.1442477876106194,
+      "ci_lo": 0.1088495575221239,
+      "ci_hi": 0.1823008849557522,
+      "n": 113
+     },
+     "pass_k_visible": {
+      "point": 0.5663716814159292,
+      "ci_lo": 0.4690265486725664,
+      "ci_hi": 0.6548672566371682,
+      "n": 113
+     },
+     "pass_k_extended": {
+      "point": 0.4690265486725664,
+      "ci_lo": 0.3805309734513274,
+      "ci_hi": 0.5575221238938053,
+      "n": 113
+     }
+    }
+   },
+   "changed_category": [
+    {
+     "task_id": "Mbpp/441",
+     "sample_idx": 0,
+     "exact": "visible_pass_extended_fail",
+     "evalplus": "visible_pass_extended_pass",
+     "flips": [
+      {
+       "suite": "plus",
+       "i": 11,
+       "input": "[1000.99]",
+       "candidate": 6011885.8806,
+       "reference": 6011885.880600001,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 20,
+       "input": "[1e-09]",
+       "candidate": 6.0000000000000004e-18,
+       "reference": 6.000000000000001e-18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 22,
+       "input": "[0.8494504982876602]",
+       "candidate": 4.3293968942469245,
+       "reference": 4.329396894246925,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 24,
+       "input": "[-1.5921304345343799]",
+       "candidate": 15.2092759234238,
+       "reference": 15.209275923423798,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 25,
+       "input": "[649.4568442171686]",
+       "candidate": 2530765.1550031416,
+       "reference": 2530765.155003142,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 27,
+       "input": "[1213822087.9025333]",
+       "candidate": 8.840184366480392e+18,
+       "reference": 8.840184366480391e+18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 31,
+       "input": "[0.14202999273585748]",
+       "candidate": 0.12103511301928636,
+       "reference": 0.12103511301928638,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 34,
+       "input": "[-0.7897050637830042]",
+       "candidate": 3.7418045265871127,
+       "reference": 3.7418045265871123,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 37,
+       "input": "[0.48099036515089505]",
+       "candidate": 1.3881103882079482,
+       "reference": 1.388110388207948,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 38,
+       "input": "[-3.6650740669567794]",
+       "candidate": 80.59660749767465,
+       "reference": 80.59660749767464,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 40,
+       "input": "[-13.991843109620316]",
+       "candidate": 1174.630041625377,
+       "reference": 1174.6300416253769,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 44,
+       "input": "[-11.5925721122433]",
+       "candidate": 806.3263690653665,
+       "reference": 806.3263690653664,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 48,
+       "input": "[-1.1124744378873135]",
+       "candidate": 7.425596249716165,
+       "reference": 7.425596249716164,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 50,
+       "input": "[-0.7225210145234627]",
+       "candidate": 3.1322196985680826,
+       "reference": 3.132219698568083,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 51,
+       "input": "[2.9408787220495345]",
+       "candidate": 51.892605946822215,
+       "reference": 51.89260594682222,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 54,
+       "input": "[6.424249164056521]",
+       "candidate": 247.62586393128544,
+       "reference": 247.62586393128547,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 56,
+       "input": "[-7.783795864228866]",
+       "candidate": 363.52486833591837,
+       "reference": 363.5248683359184,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 63,
+       "input": "[-2.27164824673296]",
+       "candidate": 30.962314541309595,
+       "reference": 30.962314541309592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 65,
+       "input": "[-0.8123412262207785]",
+       "candidate": 3.9593896069072683,
+       "reference": 3.9593896069072687,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 69,
+       "input": "[3.150457377596041]",
+       "candidate": 59.552290128295944,
+       "reference": 59.55229012829594,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 80,
+       "input": "[-0.770562557059889]",
+       "candidate": 3.5625999260560475,
+       "reference": 3.562599926056048,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 82,
+       "input": "[2.155625055096069]",
+       "candidate": 27.880316268947585,
+       "reference": 27.88031626894759,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 85,
+       "input": "[0.2348918214522808]",
+       "candidate": 0.331045006711021,
+       "reference": 0.33104500671102094,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 94,
+       "input": "[-0.8287577161233002]",
+       "candidate": 4.121036112203451,
+       "reference": 4.121036112203452,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 98,
+       "input": "[650.2971930104544]",
+       "candidate": 2537318.6354236575,
+       "reference": 2537318.635423657,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 100,
+       "input": "[-0.0906065143363286]",
+       "candidate": 0.04925724264107593,
+       "reference": 0.04925724264107592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 105,
+       "input": "[-7.563181339792204]",
+       "candidate": 343.21027187148604,
+       "reference": 343.210271871486,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 107,
+       "input": "[7.447501343369524]",
+       "candidate": 332.7916575569452,
+       "reference": 332.79165755694515,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 110,
+       "input": "[-1.1119968344584181]",
+       "candidate": 7.419221759073254,
+       "reference": 7.419221759073255,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 112,
+       "input": "[-1.5655892787150538]",
+       "candidate": 14.706418737765134,
+       "reference": 14.706418737765135,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 115,
+       "input": "[-1.9700898710134198]",
+       "candidate": 23.287524599218038,
+       "reference": 23.28752459921804,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 117,
+       "input": "[5.945011428956811e-08]",
+       "candidate": 2.1205896534256262e-14,
+       "reference": 2.120589653425626e-14,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 119,
+       "input": "[0.47296433668740345]",
+       "candidate": 1.3421715826689333,
+       "reference": 1.342171582668933,
+       "direction": "exact fail -> evalplus pass"
+      }
+     ]
+    },
+    {
+     "task_id": "Mbpp/441",
+     "sample_idx": 2,
+     "exact": "visible_pass_extended_fail",
+     "evalplus": "visible_pass_extended_pass",
+     "flips": [
+      {
+       "suite": "plus",
+       "i": 11,
+       "input": "[1000.99]",
+       "candidate": 6011885.8806,
+       "reference": 6011885.880600001,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 20,
+       "input": "[1e-09]",
+       "candidate": 6.0000000000000004e-18,
+       "reference": 6.000000000000001e-18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 22,
+       "input": "[0.8494504982876602]",
+       "candidate": 4.3293968942469245,
+       "reference": 4.329396894246925,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 24,
+       "input": "[-1.5921304345343799]",
+       "candidate": 15.2092759234238,
+       "reference": 15.209275923423798,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 25,
+       "input": "[649.4568442171686]",
+       "candidate": 2530765.1550031416,
+       "reference": 2530765.155003142,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 27,
+       "input": "[1213822087.9025333]",
+       "candidate": 8.840184366480392e+18,
+       "reference": 8.840184366480391e+18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 31,
+       "input": "[0.14202999273585748]",
+       "candidate": 0.12103511301928636,
+       "reference": 0.12103511301928638,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 34,
+       "input": "[-0.7897050637830042]",
+       "candidate": 3.7418045265871127,
+       "reference": 3.7418045265871123,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 37,
+       "input": "[0.48099036515089505]",
+       "candidate": 1.3881103882079482,
+       "reference": 1.388110388207948,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 38,
+       "input": "[-3.6650740669567794]",
+       "candidate": 80.59660749767465,
+       "reference": 80.59660749767464,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 40,
+       "input": "[-13.991843109620316]",
+       "candidate": 1174.630041625377,
+       "reference": 1174.6300416253769,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 44,
+       "input": "[-11.5925721122433]",
+       "candidate": 806.3263690653665,
+       "reference": 806.3263690653664,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 48,
+       "input": "[-1.1124744378873135]",
+       "candidate": 7.425596249716165,
+       "reference": 7.425596249716164,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 50,
+       "input": "[-0.7225210145234627]",
+       "candidate": 3.1322196985680826,
+       "reference": 3.132219698568083,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 51,
+       "input": "[2.9408787220495345]",
+       "candidate": 51.892605946822215,
+       "reference": 51.89260594682222,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 54,
+       "input": "[6.424249164056521]",
+       "candidate": 247.62586393128544,
+       "reference": 247.62586393128547,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 56,
+       "input": "[-7.783795864228866]",
+       "candidate": 363.52486833591837,
+       "reference": 363.5248683359184,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 63,
+       "input": "[-2.27164824673296]",
+       "candidate": 30.962314541309595,
+       "reference": 30.962314541309592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 65,
+       "input": "[-0.8123412262207785]",
+       "candidate": 3.9593896069072683,
+       "reference": 3.9593896069072687,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 69,
+       "input": "[3.150457377596041]",
+       "candidate": 59.552290128295944,
+       "reference": 59.55229012829594,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 80,
+       "input": "[-0.770562557059889]",
+       "candidate": 3.5625999260560475,
+       "reference": 3.562599926056048,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 82,
+       "input": "[2.155625055096069]",
+       "candidate": 27.880316268947585,
+       "reference": 27.88031626894759,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 85,
+       "input": "[0.2348918214522808]",
+       "candidate": 0.331045006711021,
+       "reference": 0.33104500671102094,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 94,
+       "input": "[-0.8287577161233002]",
+       "candidate": 4.121036112203451,
+       "reference": 4.121036112203452,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 98,
+       "input": "[650.2971930104544]",
+       "candidate": 2537318.6354236575,
+       "reference": 2537318.635423657,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 100,
+       "input": "[-0.0906065143363286]",
+       "candidate": 0.04925724264107593,
+       "reference": 0.04925724264107592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 105,
+       "input": "[-7.563181339792204]",
+       "candidate": 343.21027187148604,
+       "reference": 343.210271871486,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 107,
+       "input": "[7.447501343369524]",
+       "candidate": 332.7916575569452,
+       "reference": 332.79165755694515,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 110,
+       "input": "[-1.1119968344584181]",
+       "candidate": 7.419221759073254,
+       "reference": 7.419221759073255,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 112,
+       "input": "[-1.5655892787150538]",
+       "candidate": 14.706418737765134,
+       "reference": 14.706418737765135,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 115,
+       "input": "[-1.9700898710134198]",
+       "candidate": 23.287524599218038,
+       "reference": 23.28752459921804,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 117,
+       "input": "[5.945011428956811e-08]",
+       "candidate": 2.1205896534256262e-14,
+       "reference": 2.120589653425626e-14,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 119,
+       "input": "[0.47296433668740345]",
+       "candidate": 1.3421715826689333,
+       "reference": 1.342171582668933,
+       "direction": "exact fail -> evalplus pass"
+      }
+     ]
+    },
+    {
+     "task_id": "Mbpp/441",
+     "sample_idx": 3,
+     "exact": "visible_pass_extended_fail",
+     "evalplus": "visible_pass_extended_pass",
+     "flips": [
+      {
+       "suite": "plus",
+       "i": 11,
+       "input": "[1000.99]",
+       "candidate": 6011885.8806,
+       "reference": 6011885.880600001,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 20,
+       "input": "[1e-09]",
+       "candidate": 6.0000000000000004e-18,
+       "reference": 6.000000000000001e-18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 22,
+       "input": "[0.8494504982876602]",
+       "candidate": 4.3293968942469245,
+       "reference": 4.329396894246925,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 24,
+       "input": "[-1.5921304345343799]",
+       "candidate": 15.2092759234238,
+       "reference": 15.209275923423798,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 25,
+       "input": "[649.4568442171686]",
+       "candidate": 2530765.1550031416,
+       "reference": 2530765.155003142,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 27,
+       "input": "[1213822087.9025333]",
+       "candidate": 8.840184366480392e+18,
+       "reference": 8.840184366480391e+18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 31,
+       "input": "[0.14202999273585748]",
+       "candidate": 0.12103511301928636,
+       "reference": 0.12103511301928638,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 34,
+       "input": "[-0.7897050637830042]",
+       "candidate": 3.7418045265871127,
+       "reference": 3.7418045265871123,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 37,
+       "input": "[0.48099036515089505]",
+       "candidate": 1.3881103882079482,
+       "reference": 1.388110388207948,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 38,
+       "input": "[-3.6650740669567794]",
+       "candidate": 80.59660749767465,
+       "reference": 80.59660749767464,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 40,
+       "input": "[-13.991843109620316]",
+       "candidate": 1174.630041625377,
+       "reference": 1174.6300416253769,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 44,
+       "input": "[-11.5925721122433]",
+       "candidate": 806.3263690653665,
+       "reference": 806.3263690653664,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 48,
+       "input": "[-1.1124744378873135]",
+       "candidate": 7.425596249716165,
+       "reference": 7.425596249716164,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 50,
+       "input": "[-0.7225210145234627]",
+       "candidate": 3.1322196985680826,
+       "reference": 3.132219698568083,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 51,
+       "input": "[2.9408787220495345]",
+       "candidate": 51.892605946822215,
+       "reference": 51.89260594682222,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 54,
+       "input": "[6.424249164056521]",
+       "candidate": 247.62586393128544,
+       "reference": 247.62586393128547,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 56,
+       "input": "[-7.783795864228866]",
+       "candidate": 363.52486833591837,
+       "reference": 363.5248683359184,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 63,
+       "input": "[-2.27164824673296]",
+       "candidate": 30.962314541309595,
+       "reference": 30.962314541309592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 65,
+       "input": "[-0.8123412262207785]",
+       "candidate": 3.9593896069072683,
+       "reference": 3.9593896069072687,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 69,
+       "input": "[3.150457377596041]",
+       "candidate": 59.552290128295944,
+       "reference": 59.55229012829594,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 80,
+       "input": "[-0.770562557059889]",
+       "candidate": 3.5625999260560475,
+       "reference": 3.562599926056048,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 82,
+       "input": "[2.155625055096069]",
+       "candidate": 27.880316268947585,
+       "reference": 27.88031626894759,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 85,
+       "input": "[0.2348918214522808]",
+       "candidate": 0.331045006711021,
+       "reference": 0.33104500671102094,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 94,
+       "input": "[-0.8287577161233002]",
+       "candidate": 4.121036112203451,
+       "reference": 4.121036112203452,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 98,
+       "input": "[650.2971930104544]",
+       "candidate": 2537318.6354236575,
+       "reference": 2537318.635423657,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 100,
+       "input": "[-0.0906065143363286]",
+       "candidate": 0.04925724264107593,
+       "reference": 0.04925724264107592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 105,
+       "input": "[-7.563181339792204]",
+       "candidate": 343.21027187148604,
+       "reference": 343.210271871486,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 107,
+       "input": "[7.447501343369524]",
+       "candidate": 332.7916575569452,
+       "reference": 332.79165755694515,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 110,
+       "input": "[-1.1119968344584181]",
+       "candidate": 7.419221759073254,
+       "reference": 7.419221759073255,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 112,
+       "input": "[-1.5655892787150538]",
+       "candidate": 14.706418737765134,
+       "reference": 14.706418737765135,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 115,
+       "input": "[-1.9700898710134198]",
+       "candidate": 23.287524599218038,
+       "reference": 23.28752459921804,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 117,
+       "input": "[5.945011428956811e-08]",
+       "candidate": 2.1205896534256262e-14,
+       "reference": 2.120589653425626e-14,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 119,
+       "input": "[0.47296433668740345]",
+       "candidate": 1.3421715826689333,
+       "reference": 1.342171582668933,
+       "direction": "exact fail -> evalplus pass"
+      }
+     ]
+    },
+    {
+     "task_id": "Mbpp/441",
+     "sample_idx": 5,
+     "exact": "visible_pass_extended_fail",
+     "evalplus": "visible_pass_extended_pass",
+     "flips": [
+      {
+       "suite": "plus",
+       "i": 11,
+       "input": "[1000.99]",
+       "candidate": 6011885.8806,
+       "reference": 6011885.880600001,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 20,
+       "input": "[1e-09]",
+       "candidate": 6.0000000000000004e-18,
+       "reference": 6.000000000000001e-18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 22,
+       "input": "[0.8494504982876602]",
+       "candidate": 4.3293968942469245,
+       "reference": 4.329396894246925,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 24,
+       "input": "[-1.5921304345343799]",
+       "candidate": 15.2092759234238,
+       "reference": 15.209275923423798,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 25,
+       "input": "[649.4568442171686]",
+       "candidate": 2530765.1550031416,
+       "reference": 2530765.155003142,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 27,
+       "input": "[1213822087.9025333]",
+       "candidate": 8.840184366480392e+18,
+       "reference": 8.840184366480391e+18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 31,
+       "input": "[0.14202999273585748]",
+       "candidate": 0.12103511301928636,
+       "reference": 0.12103511301928638,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 34,
+       "input": "[-0.7897050637830042]",
+       "candidate": 3.7418045265871127,
+       "reference": 3.7418045265871123,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 37,
+       "input": "[0.48099036515089505]",
+       "candidate": 1.3881103882079482,
+       "reference": 1.388110388207948,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 38,
+       "input": "[-3.6650740669567794]",
+       "candidate": 80.59660749767465,
+       "reference": 80.59660749767464,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 40,
+       "input": "[-13.991843109620316]",
+       "candidate": 1174.630041625377,
+       "reference": 1174.6300416253769,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 44,
+       "input": "[-11.5925721122433]",
+       "candidate": 806.3263690653665,
+       "reference": 806.3263690653664,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 48,
+       "input": "[-1.1124744378873135]",
+       "candidate": 7.425596249716165,
+       "reference": 7.425596249716164,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 50,
+       "input": "[-0.7225210145234627]",
+       "candidate": 3.1322196985680826,
+       "reference": 3.132219698568083,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 51,
+       "input": "[2.9408787220495345]",
+       "candidate": 51.892605946822215,
+       "reference": 51.89260594682222,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 54,
+       "input": "[6.424249164056521]",
+       "candidate": 247.62586393128544,
+       "reference": 247.62586393128547,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 56,
+       "input": "[-7.783795864228866]",
+       "candidate": 363.52486833591837,
+       "reference": 363.5248683359184,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 63,
+       "input": "[-2.27164824673296]",
+       "candidate": 30.962314541309595,
+       "reference": 30.962314541309592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 65,
+       "input": "[-0.8123412262207785]",
+       "candidate": 3.9593896069072683,
+       "reference": 3.9593896069072687,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 69,
+       "input": "[3.150457377596041]",
+       "candidate": 59.552290128295944,
+       "reference": 59.55229012829594,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 80,
+       "input": "[-0.770562557059889]",
+       "candidate": 3.5625999260560475,
+       "reference": 3.562599926056048,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 82,
+       "input": "[2.155625055096069]",
+       "candidate": 27.880316268947585,
+       "reference": 27.88031626894759,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 85,
+       "input": "[0.2348918214522808]",
+       "candidate": 0.331045006711021,
+       "reference": 0.33104500671102094,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 94,
+       "input": "[-0.8287577161233002]",
+       "candidate": 4.121036112203451,
+       "reference": 4.121036112203452,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 98,
+       "input": "[650.2971930104544]",
+       "candidate": 2537318.6354236575,
+       "reference": 2537318.635423657,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 100,
+       "input": "[-0.0906065143363286]",
+       "candidate": 0.04925724264107593,
+       "reference": 0.04925724264107592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 105,
+       "input": "[-7.563181339792204]",
+       "candidate": 343.21027187148604,
+       "reference": 343.210271871486,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 107,
+       "input": "[7.447501343369524]",
+       "candidate": 332.7916575569452,
+       "reference": 332.79165755694515,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 110,
+       "input": "[-1.1119968344584181]",
+       "candidate": 7.419221759073254,
+       "reference": 7.419221759073255,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 112,
+       "input": "[-1.5655892787150538]",
+       "candidate": 14.706418737765134,
+       "reference": 14.706418737765135,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 115,
+       "input": "[-1.9700898710134198]",
+       "candidate": 23.287524599218038,
+       "reference": 23.28752459921804,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 117,
+       "input": "[5.945011428956811e-08]",
+       "candidate": 2.1205896534256262e-14,
+       "reference": 2.120589653425626e-14,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 119,
+       "input": "[0.47296433668740345]",
+       "candidate": 1.3421715826689333,
+       "reference": 1.342171582668933,
+       "direction": "exact fail -> evalplus pass"
+      }
+     ]
+    },
+    {
+     "task_id": "Mbpp/441",
+     "sample_idx": 8,
+     "exact": "visible_pass_extended_fail",
+     "evalplus": "visible_pass_extended_pass",
+     "flips": [
+      {
+       "suite": "plus",
+       "i": 11,
+       "input": "[1000.99]",
+       "candidate": 6011885.8806,
+       "reference": 6011885.880600001,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 20,
+       "input": "[1e-09]",
+       "candidate": 6.0000000000000004e-18,
+       "reference": 6.000000000000001e-18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 22,
+       "input": "[0.8494504982876602]",
+       "candidate": 4.3293968942469245,
+       "reference": 4.329396894246925,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 24,
+       "input": "[-1.5921304345343799]",
+       "candidate": 15.2092759234238,
+       "reference": 15.209275923423798,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 25,
+       "input": "[649.4568442171686]",
+       "candidate": 2530765.1550031416,
+       "reference": 2530765.155003142,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 27,
+       "input": "[1213822087.9025333]",
+       "candidate": 8.840184366480392e+18,
+       "reference": 8.840184366480391e+18,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 31,
+       "input": "[0.14202999273585748]",
+       "candidate": 0.12103511301928636,
+       "reference": 0.12103511301928638,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 34,
+       "input": "[-0.7897050637830042]",
+       "candidate": 3.7418045265871127,
+       "reference": 3.7418045265871123,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 37,
+       "input": "[0.48099036515089505]",
+       "candidate": 1.3881103882079482,
+       "reference": 1.388110388207948,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 38,
+       "input": "[-3.6650740669567794]",
+       "candidate": 80.59660749767465,
+       "reference": 80.59660749767464,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 40,
+       "input": "[-13.991843109620316]",
+       "candidate": 1174.630041625377,
+       "reference": 1174.6300416253769,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 44,
+       "input": "[-11.5925721122433]",
+       "candidate": 806.3263690653665,
+       "reference": 806.3263690653664,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 48,
+       "input": "[-1.1124744378873135]",
+       "candidate": 7.425596249716165,
+       "reference": 7.425596249716164,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 50,
+       "input": "[-0.7225210145234627]",
+       "candidate": 3.1322196985680826,
+       "reference": 3.132219698568083,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 51,
+       "input": "[2.9408787220495345]",
+       "candidate": 51.892605946822215,
+       "reference": 51.89260594682222,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 54,
+       "input": "[6.424249164056521]",
+       "candidate": 247.62586393128544,
+       "reference": 247.62586393128547,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 56,
+       "input": "[-7.783795864228866]",
+       "candidate": 363.52486833591837,
+       "reference": 363.5248683359184,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 63,
+       "input": "[-2.27164824673296]",
+       "candidate": 30.962314541309595,
+       "reference": 30.962314541309592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 65,
+       "input": "[-0.8123412262207785]",
+       "candidate": 3.9593896069072683,
+       "reference": 3.9593896069072687,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 69,
+       "input": "[3.150457377596041]",
+       "candidate": 59.552290128295944,
+       "reference": 59.55229012829594,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 80,
+       "input": "[-0.770562557059889]",
+       "candidate": 3.5625999260560475,
+       "reference": 3.562599926056048,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 82,
+       "input": "[2.155625055096069]",
+       "candidate": 27.880316268947585,
+       "reference": 27.88031626894759,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 85,
+       "input": "[0.2348918214522808]",
+       "candidate": 0.331045006711021,
+       "reference": 0.33104500671102094,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 94,
+       "input": "[-0.8287577161233002]",
+       "candidate": 4.121036112203451,
+       "reference": 4.121036112203452,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 98,
+       "input": "[650.2971930104544]",
+       "candidate": 2537318.6354236575,
+       "reference": 2537318.635423657,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 100,
+       "input": "[-0.0906065143363286]",
+       "candidate": 0.04925724264107593,
+       "reference": 0.04925724264107592,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 105,
+       "input": "[-7.563181339792204]",
+       "candidate": 343.21027187148604,
+       "reference": 343.210271871486,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 107,
+       "input": "[7.447501343369524]",
+       "candidate": 332.7916575569452,
+       "reference": 332.79165755694515,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 110,
+       "input": "[-1.1119968344584181]",
+       "candidate": 7.419221759073254,
+       "reference": 7.419221759073255,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 112,
+       "input": "[-1.5655892787150538]",
+       "candidate": 14.706418737765134,
+       "reference": 14.706418737765135,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 115,
+       "input": "[-1.9700898710134198]",
+       "candidate": 23.287524599218038,
+       "reference": 23.28752459921804,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 117,
+       "input": "[5.945011428956811e-08]",
+       "candidate": 2.1205896534256262e-14,
+       "reference": 2.120589653425626e-14,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 119,
+       "input": "[0.47296433668740345]",
+       "candidate": 1.3421715826689333,
+       "reference": 1.342171582668933,
+       "direction": "exact fail -> evalplus pass"
+      }
+     ]
+    },
+    {
+     "task_id": "Mbpp/606",
+     "sample_idx": 2,
+     "exact": "visible_pass_extended_fail",
+     "evalplus": "visible_pass_extended_pass",
+     "flips": [
+      {
+       "suite": "plus",
+       "i": 5,
+       "input": "[-92]",
+       "candidate": -1.6057029118347832,
+       "reference": -1.605702911834783,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 6,
+       "input": "[-181]",
+       "candidate": -3.1590459461097367,
+       "reference": -3.159045946109736,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 9,
+       "input": "[-89]",
+       "candidate": -1.5533430342749532,
+       "reference": -1.5533430342749535,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 11,
+       "input": "[-268]",
+       "candidate": -4.6774823953448035,
+       "reference": -4.677482395344803,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 13,
+       "input": "[-93]",
+       "candidate": -1.6231562043547265,
+       "reference": -1.6231562043547263,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 17,
+       "input": "[-178]",
+       "candidate": -3.1066860685499065,
+       "reference": -3.106686068549907,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 25,
+       "input": "[-86]",
+       "candidate": -1.5009831567151235,
+       "reference": -1.5009831567151233,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 28,
+       "input": "[-184]",
+       "candidate": -3.2114058236695664,
+       "reference": -3.211405823669566,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 34,
+       "input": "[-175]",
+       "candidate": -3.0543261909900767,
+       "reference": -3.0543261909900763,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 38,
+       "input": "[-262]",
+       "candidate": -4.572762640225143,
+       "reference": -4.572762640225144,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 44,
+       "input": "[-3]",
+       "candidate": -0.05235987755982989,
+       "reference": -0.05235987755982988,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 60,
+       "input": "[86]",
+       "candidate": 1.5009831567151235,
+       "reference": 1.5009831567151233,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 61,
+       "input": "[-172]",
+       "candidate": -3.001966313430247,
+       "reference": -3.0019663134302466,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 62,
+       "input": "[89]",
+       "candidate": 1.5533430342749532,
+       "reference": 1.5533430342749535,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 63,
+       "input": "[-186]",
+       "candidate": -3.246312408709453,
+       "reference": -3.2463124087094526,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 69,
+       "input": "[43]",
+       "candidate": 0.7504915783575618,
+       "reference": 0.7504915783575616,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 75,
+       "input": "[-76]",
+       "candidate": -1.3264502315156905,
+       "reference": -1.3264502315156903,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 76,
+       "input": "[-82]",
+       "candidate": -1.4311699866353502,
+       "reference": -1.43116998663535,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 90,
+       "input": "[-187]",
+       "candidate": -3.263765701229396,
+       "reference": -3.2637657012293966,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 94,
+       "input": "[-167]",
+       "candidate": -2.91469985083053,
+       "reference": -2.9146998508305306,
+       "direction": "exact fail -> evalplus pass"
+      }
+     ]
+    },
+    {
+     "task_id": "Mbpp/606",
+     "sample_idx": 5,
+     "exact": "visible_pass_extended_fail",
+     "evalplus": "visible_pass_extended_pass",
+     "flips": [
+      {
+       "suite": "plus",
+       "i": 5,
+       "input": "[-92]",
+       "candidate": -1.6057029118347832,
+       "reference": -1.605702911834783,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 6,
+       "input": "[-181]",
+       "candidate": -3.1590459461097367,
+       "reference": -3.159045946109736,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 9,
+       "input": "[-89]",
+       "candidate": -1.5533430342749532,
+       "reference": -1.5533430342749535,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 11,
+       "input": "[-268]",
+       "candidate": -4.6774823953448035,
+       "reference": -4.677482395344803,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 13,
+       "input": "[-93]",
+       "candidate": -1.6231562043547265,
+       "reference": -1.6231562043547263,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 17,
+       "input": "[-178]",
+       "candidate": -3.1066860685499065,
+       "reference": -3.106686068549907,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 25,
+       "input": "[-86]",
+       "candidate": -1.5009831567151235,
+       "reference": -1.5009831567151233,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 28,
+       "input": "[-184]",
+       "candidate": -3.2114058236695664,
+       "reference": -3.211405823669566,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 34,
+       "input": "[-175]",
+       "candidate": -3.0543261909900767,
+       "reference": -3.0543261909900763,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 38,
+       "input": "[-262]",
+       "candidate": -4.572762640225143,
+       "reference": -4.572762640225144,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 44,
+       "input": "[-3]",
+       "candidate": -0.05235987755982989,
+       "reference": -0.05235987755982988,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 60,
+       "input": "[86]",
+       "candidate": 1.5009831567151235,
+       "reference": 1.5009831567151233,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 61,
+       "input": "[-172]",
+       "candidate": -3.001966313430247,
+       "reference": -3.0019663134302466,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 62,
+       "input": "[89]",
+       "candidate": 1.5533430342749532,
+       "reference": 1.5533430342749535,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 63,
+       "input": "[-186]",
+       "candidate": -3.246312408709453,
+       "reference": -3.2463124087094526,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 69,
+       "input": "[43]",
+       "candidate": 0.7504915783575618,
+       "reference": 0.7504915783575616,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 75,
+       "input": "[-76]",
+       "candidate": -1.3264502315156905,
+       "reference": -1.3264502315156903,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 76,
+       "input": "[-82]",
+       "candidate": -1.4311699866353502,
+       "reference": -1.43116998663535,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 90,
+       "input": "[-187]",
+       "candidate": -3.263765701229396,
+       "reference": -3.2637657012293966,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 94,
+       "input": "[-167]",
+       "candidate": -2.91469985083053,
+       "reference": -2.9146998508305306,
+       "direction": "exact fail -> evalplus pass"
+      }
+     ]
+    },
+    {
+     "task_id": "Mbpp/606",
+     "sample_idx": 8,
+     "exact": "visible_pass_extended_fail",
+     "evalplus": "visible_pass_extended_pass",
+     "flips": [
+      {
+       "suite": "plus",
+       "i": 5,
+       "input": "[-92]",
+       "candidate": -1.6057029118347832,
+       "reference": -1.605702911834783,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 6,
+       "input": "[-181]",
+       "candidate": -3.1590459461097367,
+       "reference": -3.159045946109736,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 9,
+       "input": "[-89]",
+       "candidate": -1.5533430342749532,
+       "reference": -1.5533430342749535,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 11,
+       "input": "[-268]",
+       "candidate": -4.6774823953448035,
+       "reference": -4.677482395344803,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 13,
+       "input": "[-93]",
+       "candidate": -1.6231562043547265,
+       "reference": -1.6231562043547263,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 17,
+       "input": "[-178]",
+       "candidate": -3.1066860685499065,
+       "reference": -3.106686068549907,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 25,
+       "input": "[-86]",
+       "candidate": -1.5009831567151235,
+       "reference": -1.5009831567151233,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 28,
+       "input": "[-184]",
+       "candidate": -3.2114058236695664,
+       "reference": -3.211405823669566,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 34,
+       "input": "[-175]",
+       "candidate": -3.0543261909900767,
+       "reference": -3.0543261909900763,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 38,
+       "input": "[-262]",
+       "candidate": -4.572762640225143,
+       "reference": -4.572762640225144,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 44,
+       "input": "[-3]",
+       "candidate": -0.05235987755982989,
+       "reference": -0.05235987755982988,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 60,
+       "input": "[86]",
+       "candidate": 1.5009831567151235,
+       "reference": 1.5009831567151233,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 61,
+       "input": "[-172]",
+       "candidate": -3.001966313430247,
+       "reference": -3.0019663134302466,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 62,
+       "input": "[89]",
+       "candidate": 1.5533430342749532,
+       "reference": 1.5533430342749535,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 63,
+       "input": "[-186]",
+       "candidate": -3.246312408709453,
+       "reference": -3.2463124087094526,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 69,
+       "input": "[43]",
+       "candidate": 0.7504915783575618,
+       "reference": 0.7504915783575616,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 75,
+       "input": "[-76]",
+       "candidate": -1.3264502315156905,
+       "reference": -1.3264502315156903,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 76,
+       "input": "[-82]",
+       "candidate": -1.4311699866353502,
+       "reference": -1.43116998663535,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 90,
+       "input": "[-187]",
+       "candidate": -3.263765701229396,
+       "reference": -3.2637657012293966,
+       "direction": "exact fail -> evalplus pass"
+      },
+      {
+       "suite": "plus",
+       "i": 94,
+       "input": "[-167]",
+       "candidate": -2.91469985083053,
+       "reference": -2.9146998508305306,
+       "direction": "exact fail -> evalplus pass"
+      }
+     ]
+    }
+   ],
+   "n_samples_with_flipped_inputs": 8,
+   "n_flipped_inputs": 225,
+   "repr_or_hashed_exact_fails": 26
+  },
+  "humaneval": {
+   "by_policy": {
+    "exact": {
+     "n_samples_total": 480,
+     "n_tasks": 48,
+     "n_env_error": 0,
+     "n_valid": 480,
+     "visible_passers": 123,
+     "visible_pass_extended_fail": 15,
+     "gap_numer": 15,
+     "gap_denom": 123,
+     "gap_rate": {
+      "point": 0.12195121951219512,
+      "ci_lo": 0.0753141769663525,
+      "ci_hi": 0.19148706558741813,
+      "n": 123
+     },
+     "pass1": {
+      "point": 0.25625,
+      "ci_lo": 0.17500000000000002,
+      "ci_hi": 0.3416666666666666,
+      "n": 48
+     },
+     "pass_k_visible": {
+      "point": 0.625,
+      "ci_lo": 0.4791666666666667,
+      "ci_hi": 0.75,
+      "n": 48
+     },
+     "pass_k_extended": {
+      "point": 0.5625,
+      "ci_lo": 0.4166666666666667,
+      "ci_hi": 0.7083333333333334,
+      "n": 48
+     }
+    },
+    "evalplus": {
+     "n_samples_total": 480,
+     "n_tasks": 48,
+     "n_env_error": 0,
+     "n_valid": 480,
+     "visible_passers": 123,
+     "visible_pass_extended_fail": 15,
+     "gap_numer": 15,
+     "gap_denom": 123,
+     "gap_rate": {
+      "point": 0.12195121951219512,
+      "ci_lo": 0.0753141769663525,
+      "ci_hi": 0.19148706558741813,
+      "n": 123
+     },
+     "pass1": {
+      "point": 0.25625,
+      "ci_lo": 0.17500000000000002,
+      "ci_hi": 0.3416666666666666,
+      "n": 48
+     },
+     "pass_k_visible": {
+      "point": 0.625,
+      "ci_lo": 0.4791666666666667,
+      "ci_hi": 0.75,
+      "n": 48
+     },
+     "pass_k_extended": {
+      "point": 0.5625,
+      "ci_lo": 0.4166666666666667,
+      "ci_hi": 0.7083333333333334,
+      "n": 48
+     }
+    }
+   },
+   "changed_category": [],
+   "n_samples_with_flipped_inputs": 0,
+   "n_flipped_inputs": 0,
+   "repr_or_hashed_exact_fails": 0
+  }
+ }
+}

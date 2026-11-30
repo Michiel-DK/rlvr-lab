@@ -1,0 +1,15 @@
+{
+ "note": "Leak-gate redaction for the public copy. One model-generated raw_completion (Qwen2.5-Coder-1.5B output, not ours) contained two email addresses and a password-like string. They were replaced in that one field only; no other row or field changed. The check compares this file's sha256 to redacted_sha256 and then uses original_sha256 (the private lab's committed file, the value in summary.json) as the input hash. That substitution is declared here; it cannot be re-derived from this repo.",
+ "files": {
+  "mbpp-comparator-2026-11-17/samples-humaneval.jsonl": {
+   "row": {
+    "task_id": "HumanEval/93",
+    "sample_idx": 8
+   },
+   "field": "raw_completion",
+   "replacements": 4,
+   "original_sha256": "bb396ebd6c7c8526df57288beb9c0280a8f1f03aeb1dbfc76bd0ccddaaa95ff5",
+   "redacted_sha256": "5d8240b3b2af6f0ea1e1b78060d8779e2d5b95b6787a5f6a5febb1f0d01d0d2f"
+  }
+ }
+}
