@@ -1,10 +1,8 @@
 # Our reward audit as a verifiers v1 environment, and Prime Intellect's HumanEval/MBPP rewards on the same 1,610 completions (2026-11-26)
 
-**Who this is for:** the operator, who decides two things from it: whether this environment goes to the public lab and the
-Environments Hub (`lab-rlvr-verifiers-publish`), and whether one issue goes to `PrimeIntellect-ai/prime-envs`
-(`labs-tech-rlvr-upstream-issue`). It is also the prerequisite of the prime-rl lanes (`lab-rlvr-prime-rl-smoke`,
-`lab-rlvr-prime-rl-grpo`). Reader question C1: can I rerun your evals myself? **Private** (this repo); nothing is
-published, pushed to the Hub or filed.
+**What this is:** this repo's reward audit run as a verifiers v1 environment (`environments/rlvr_codegen/`), and Prime
+Intellect's HumanEval and MBPP rewards replayed on the same 1,610 saved completions. It answers one reader question: can I
+rerun your evals myself? Everything needed to re-derive the numbers below is in this repo.
 
 Lane `lab-rlvr-verifiers-env`. $0, CPU only, **no model loaded or called**. This is a grader audit of a public evaluation's reward,
 made from saved completions. The completions are Qwen2.5-Coder-1.5B's, from Phase C. Prediction committed first:
@@ -97,7 +95,7 @@ nothing and files nothing.
   the MBPP reward parses nothing from a base-model completion, and `last_reply` strips the HumanEval body's indent.
   The table reports both, unscored. So (B) measures their tests and execution, not their parsing of an unfenced
   completion.
-- **Environment.** `~/.venvs/lab-rlvr-verifiers` runs verifiers 0.4.1, evalplus 0.3.1 (`--no-deps`), numpy 2.4.6 and
+- **Environment.** One virtualenv with verifiers 0.4.1, evalplus 0.3.1 (`--no-deps`), numpy 2.4.6 and
   human-eval 1.0.3. The lab venv's `pip freeze` was byte-identical before and after. All pins and upstream shas are in
   `docs/probes/verifiers-env/env.txt`.
 - `summary.json`'s derived sections were recomputed from the committed rows after the hand-grade cross-reference was added

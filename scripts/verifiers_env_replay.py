@@ -8,8 +8,8 @@ Rules R1-R8 of predictions/verifiers-env.md. Writes, under --out:
   mbpp-task-map.json            our Mbpp/N -> sanitized task_id N, how matched, unmatched with reason
   summary.json                  scripts/check_verifiers_env.derive() over the rows (the check re-derives it)
 
-Run in the verifiers venv, from the repo root:
-  PYTHONPATH=.:environments/rlvr_codegen ~/.venvs/lab-rlvr-verifiers/bin/python scripts/verifiers_env_replay.py \
+Run from the repo root, in a virtualenv with verifiers 0.4.1 installed (see environments/rlvr_codegen/README.md):
+  PYTHONPATH=.:environments/rlvr_codegen python scripts/verifiers_env_replay.py \
       --prime-envs <clone of PrimeIntellect-ai/prime-envs at 20ef7a4a> [--workers 4] [--limit N --out <dir>]
 --limit N scores the first N rows per dataset (the gate) and needs an --out other than the committed dir.
 """

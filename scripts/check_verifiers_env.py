@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_DIR = ROOT / "results" / "verifiers-env-2026-11-26"
-# Public lab: these two private-lab result dirs are not in this repo; byte copies of the files the check reads
+# These two earlier result dirs are not in this repo; byte copies of the files the check reads
 # are under scripts/verifiers_env_inputs/ (see its README.md).
 INPUTS = ROOT / "scripts" / "verifiers_env_inputs"
 COMPARATOR = INPUTS / "mbpp-comparator-2026-11-17"

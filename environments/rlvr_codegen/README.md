@@ -1,7 +1,8 @@
 # rlvr-codegen (verifiers v1 taskset)
 
-**Who this is for:** the prime-rl lanes in this lab (`lab-rlvr-prime-rl-smoke`, `lab-rlvr-prime-rl-grpo`) and the operator's
-publish decision (`lab-rlvr-verifiers-publish`). This is private, inside `rlvr-codegen-dev`. It has not been pushed to the
+**What this is:** a [verifiers](https://github.com/PrimeIntellect-ai/verifiers) v1 taskset that turns this repo's reward
+audit into a runnable environment. You can install it, validate it and score your own completions with the same reward
+and metrics the results in `results/verifiers-env-2026-11-26/` were computed with. It has not been pushed to the
 Environments Hub.
 
 HumanEval+ and MBPP+ tasks as base-model **completion** prompts (`rlvr.generate.build_prompt`).
@@ -38,25 +39,24 @@ python3.11 -m venv /tmp/rlvr-env && /tmp/rlvr-env/bin/pip install <repo>/environ
 
 ## Run from the checkout (no install)
 
+From the repo root, in a Python 3.11+ virtualenv with `verifiers==0.4.1`, `pytest` and `pytest-asyncio` installed:
+
 ```bash
 export PYTHONPATH=$PWD:$PWD/environments/rlvr_codegen
-~/.venvs/lab-rlvr-verifiers/bin/vf-validate rlvr-codegen --taskset.dataset mbpp --taskset.split heldout --runtime.type subprocess
-~/.venvs/lab-rlvr-verifiers/bin/python -m pytest -q environments/rlvr_codegen/tests
+vf-validate rlvr-codegen --taskset.dataset mbpp --taskset.split heldout --runtime.type subprocess
+python -m pytest -q environments/rlvr_codegen/tests
 ```
 
 ## Known limits
 
-- **Built from the checkout.** The wheel force-includes `../../rlvr`, so it must be built inside this repo. Whether
-  `prime env push` builds locally (works) or uploads the directory and builds elsewhere (would miss `rlvr`) has not been
-  checked; that belongs to the publish lane.
+- **Built from the checkout.** The wheel force-includes `../../rlvr`, so it must be built inside a checkout of this repo.
+  Whether `prime env push` builds locally (works) or uploads the directory and builds elsewhere (would miss `rlvr`) has
+  not been checked.
 - **macOS sandbox.** Scoring runs `rlvr.sandbox`, whose kernel confinement is `sandbox-exec` (macOS). Elsewhere only the
   fallback layers apply (rlimits, RSS watchdog, Python-level network patch); see that module's DECLARED SCOPE.
-- **The wall clock decides time-outs (since 30 Nov 2026).** `RLIMIT_CPU` used to be `ceil(timeout) + 1` CPU-seconds,
-  summed over threads, so it could fail a correct multi-threaded candidate before its wall clock ran out. It is now a
-  backstop at `timeout × cpu_count + 5`. Every result records its `kill_layer`. On 26 Nov this Mac also sent SIGXCPU early
-  to single-threaded busy loops; that did not reproduce in 300 runs on 30 Nov, and if it recurs the sandbox logs a
-  warning. Replay of all 1,610 rows: no verdict changed against the old sandbox
-  (`results/sandbox-cpu-race-2026-11-30/`).
+- **CPU limit.** `rlvr.sandbox` sets `RLIMIT_CPU` to `ceil(timeout) + 1` CPU-seconds, summed over threads, as a
+  fallback beside the wall-clock kill. A multi-threaded candidate can therefore die from SIGXCPU before its wall clock runs
+  out; the result reports this as `cpu_limited`. The committed results were scored with this sandbox.
 - **Completion prompts, not chat.** A chat harness wraps the prompt as a user message, and an instruct model then answers
-  with a fenced function, which this parser does not unwrap. The prime-rl lanes must run base-model completion mode or add
+  with a fenced function, which this parser does not unwrap. A prime-rl run must use base-model completion mode or add
   a chat parser (with its own gate).

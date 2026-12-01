@@ -1,6 +1,7 @@
-"""rlvr-codegen taskset tests. Offline, no model. They run in the verifiers venv:
+"""rlvr-codegen taskset tests. Offline, no model. Run them from the repo root in a virtualenv with verifiers==0.4.1,
+pytest and pytest-asyncio installed:
 
-    PYTHONPATH=.:environments/rlvr_codegen ~/.venvs/lab-rlvr-verifiers/bin/python -m pytest -q environments/rlvr_codegen/tests
+    PYTHONPATH=.:environments/rlvr_codegen python -m pytest -q environments/rlvr_codegen/tests
 """
 from __future__ import annotations
 
@@ -21,7 +22,8 @@ from rlvr_codegen.taskset import (
 )
 
 ROOT = Path(__file__).resolve().parents[3]
-SAMPLES = ROOT / "results" / "mbpp-comparator-2026-11-17"
+# The 1,610 saved completions and their scores, as copied into this repo for the replay check.
+SAMPLES = ROOT / "scripts" / "verifiers_env_inputs" / "mbpp-comparator-2026-11-17"
 
 
 def _load(ds: str, split: str) -> list[RlvrCodegenTask]:

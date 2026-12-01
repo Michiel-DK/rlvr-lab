@@ -97,6 +97,7 @@ __all__ = [
     "SuiteName",
     "ReferenceExecutionError",
     "evaluate_code",
+    "evaluate_code_policies",
     "reward",
     "default_timeout_s",
 ]
@@ -450,7 +451,62 @@ def _record_repr_hash(rec) -> str | None:
     return None
 
 
-def _input_passes(cand, ref, atol: float) -> bool:
+FLOAT_POLICIES = ("exact", "evalplus")
+
+# EvalPlus 0.3.1 (evalplus/eval/__init__.py:193-201) forces this atol, with rtol=1e-07, when the
+# task's atol is 0 and the expected value is a float or a flat list/tuple of floats.
+_EVALPLUS_FORCED_ATOL = 1e-6
+_EVALPLUS_RTOL = 1e-07
+
+
+def _is_floats(x) -> bool:
+    """evalplus 0.3.1 ``is_floats`` (eval/__init__.py:111-119), on JSON-decoded values (tuples
+    arrive as lists, so the list branch covers both; no ndarray survives the JSON transport)."""
+    if isinstance(x, float):
+        return True
+    if isinstance(x, list) and x:
+        return all(isinstance(i, float) for i in x)
+    return False
+
+
+def _evalplus_float_close(out, exp) -> bool:
+    """The ``atol == 0 and is_floats(exp)`` branch of EvalPlus 0.3.1's comparator, for an input
+    that already failed exact comparison: same type, same length for lists, then
+    ``np.allclose(out, exp, rtol=1e-07, atol=1e-6)``."""
+    if not _is_floats(exp):
+        return False
+    if type(out) is not type(exp):
+        return False
+    if isinstance(exp, list) and len(out) != len(exp):
+        return False
+    import numpy as np  # local: numpy is only needed for this non-default policy
+
+    try:
+        return bool(np.allclose(out, exp, rtol=_EVALPLUS_RTOL, atol=_EVALPLUS_FORCED_ATOL))
+    except (TypeError, ValueError):
+        return False
+
+
+def _input_passes(cand, ref, atol: float, float_policy: str = "exact") -> bool:
+    """One input's verdict. ``float_policy="exact"`` (the default, every committed result) is
+    unchanged. ``"evalplus"`` passes an input iff exact passes it OR (task atol == 0, both
+    records carry a plain ``out``, and :func:`_evalplus_float_close` holds) — so it can only
+    turn a fail into a pass; nan/nan and inf/inf keep the exact verdict, hashed and repr-family
+    records stay exact. Declared deviation: EvalPlus keeps the forced atol for LATER inputs of
+    the same call (the variable is reused in its loop); this port applies it per input."""
+    if float_policy not in FLOAT_POLICIES:
+        raise ValueError(f"unknown float_policy {float_policy!r}; expected one of {FLOAT_POLICIES}")
+    ok = _input_passes_exact(cand, ref, atol)
+    if ok or float_policy == "exact" or atol != 0:
+        return ok
+    if cand is None or ref is None or not cand.get("ok") or not ref.get("ok"):
+        return False
+    if "out" in cand and "out" in ref:
+        return _evalplus_float_close(cand["out"], ref["out"])
+    return False
+
+
+def _input_passes_exact(cand, ref, atol: float) -> bool:
     if cand is None or ref is None:
         return False
     if not cand.get("ok") or not ref.get("ok"):
@@ -512,6 +568,7 @@ def evaluate_code(
     *,
     timeout_s: float,
     memory_mb: int = 512,
+    float_policy: str = "exact",
 ) -> SuiteResult:
     """Run ``code`` (a completion, see module docstring's A4 note) once against ``suite``.
 
@@ -525,6 +582,26 @@ def evaluate_code(
     — this is an environment defect, not a verdict on ``code``, and is deliberately not
     swallowed (docs/07 discipline: an env defect must be LOUD).
     """
+    return evaluate_code_policies(
+        task, code, suite, timeout_s=timeout_s, memory_mb=memory_mb, float_policies=(float_policy,)
+    )[float_policy]
+
+
+def evaluate_code_policies(
+    task: Task,
+    code: str,
+    suite: SuiteName,
+    *,
+    timeout_s: float,
+    memory_mb: int = 512,
+    float_policies: tuple = ("exact",),
+) -> dict:
+    """:func:`evaluate_code` with ONE sandbox execution scored under several ``float_policies``
+    (``{policy: SuiteResult}``, all sharing the same ``exec_result``), so a verdict that differs
+    between policies is the comparator's doing, never a second, noisy execution."""
+    for p in float_policies:
+        if p not in FLOAT_POLICIES:
+            raise ValueError(f"unknown float_policy {p!r}; expected one of {FLOAT_POLICIES}")
     inputs = _suite_inputs(task, suite)
     n_total = len(inputs)
 
@@ -543,32 +620,37 @@ def evaluate_code(
         task, suite, timeout_s=timeout_s, memory_mb=memory_mb
     )
 
-    per_input = []
-    errors = {}
-    for i in range(n_total):
-        cand = candidate_records.get(i)
-        ref = reference_records.get(i)
-        ok = _input_passes(cand, ref, task.atol)
-        per_input.append(ok)
-        if not ok:
-            errors[i] = _describe_failure(
-                cand, ref, cand_timed_out=exec_result.timed_out, cand_oom=exec_result.oom
-            )
+    results = {}
+    for policy in float_policies:
+        per_input = []
+        errors = {}
+        for i in range(n_total):
+            cand = candidate_records.get(i)
+            ref = reference_records.get(i)
+            ok = _input_passes(cand, ref, task.atol, float_policy=policy)
+            per_input.append(ok)
+            if not ok:
+                errors[i] = _describe_failure(
+                    cand, ref, cand_timed_out=exec_result.timed_out, cand_oom=exec_result.oom
+                )
 
-    n_passed = sum(per_input)
-    return SuiteResult(
-        task_id=task.task_id,
-        suite=suite,
-        n_total=n_total,
-        n_passed=n_passed,
-        passed=(n_passed == n_total),
-        per_input=per_input,
-        errors=errors,
-        timed_out=exec_result.timed_out,
-        oom=exec_result.oom,
-        duration_s=exec_result.duration_s,
-        exec_result=exec_result,
-    )
+        n_passed = sum(per_input)
+        results[policy] = SuiteResult(
+            task_id=task.task_id,
+            suite=suite,
+            n_total=n_total,
+            n_passed=n_passed,
+            passed=(n_passed == n_total),
+            per_input=per_input,
+            errors=errors,
+            timed_out=exec_result.timed_out,
+            oom=exec_result.oom,
+            duration_s=exec_result.duration_s,
+            exec_result=exec_result,
+        )
+    # Records exposed for diagnostics (which values flipped a verdict); not part of SuiteResult.
+    results["_records"] = (candidate_records, reference_records)
+    return results
 
 
 def reward(

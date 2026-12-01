@@ -107,6 +107,6 @@ Where the port differs from the stub's wording or from upstream, it is declared 
   (HumanEval 15; MBPP 21 under `evalplus`), the count and share their reward pays 1.0. The flip line is HumanEval ≥ 5% of 15,
   i.e. one row. The MBPP "differs from our visible passers" number = |{their 1.0} △ {(A) visible pass}| / mapped samples.
   The MBPP shares use mapped, scored rows.
-- **R8 What runs where.** (A) and (B) run in `~/.venvs/lab-rlvr-verifiers` (verifiers 0.4.1, evalplus 0.3.1 installed
+- **R8 What runs where.** (A) and (B) run in one virtualenv (verifiers 0.4.1, evalplus 0.3.1 installed
   `--no-deps` because its LLM-provider dependencies conflict with verifiers', numpy 2.4.6 as in the lab venv), with
   `PYTHONPATH` = this worktree, 4 workers. No model is loaded or called, `vf-run` is not run, and no endpoint is contacted.

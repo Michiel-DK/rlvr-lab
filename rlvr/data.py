@@ -1,6 +1,7 @@
 """Task access for the EvalPlus datasets (HumanEval+, MBPP+).
 
-Loads tasks via ``evalplus.data.get_human_eval_plus`` / ``get_mbpp_plus`` and exposes them as
+Loads tasks via evalplus 0.3.1's ``get_human_eval_plus`` / ``get_mbpp_plus`` (vendored as
+``rlvr._vendor.evalplus_data``; identical records, pinned by tests/test_vendor_evalplus_data.py) and exposes them as
 frozen :class:`Task` records. Expected outputs are deliberately NOT stored on the task: EvalPlus
 computes them by *running the reference solution* at evaluation time (differential testing, per
 EvalPlus's own design) — storing them here would duplicate that computation and risk a silently
@@ -27,9 +28,13 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Literal
 
-from evalplus.data import get_human_eval_plus, get_mbpp_plus
-from evalplus.data.humaneval import HUMANEVAL_PLUS_VERSION
-from evalplus.data.mbpp import MBPP_PLUS_VERSION
+# evalplus 0.3.1's two loaders, vendored (Apache-2.0): the full evalplus cannot be installed beside verifiers 0.4.1.
+from rlvr._vendor.evalplus_data import (
+    HUMANEVAL_PLUS_VERSION,
+    MBPP_PLUS_VERSION,
+    get_human_eval_plus,
+    get_mbpp_plus,
+)
 
 DatasetName = Literal["humaneval", "mbpp"]
 

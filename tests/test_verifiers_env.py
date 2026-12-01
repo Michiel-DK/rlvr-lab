@@ -1,6 +1,7 @@
 """Lane verifiers-env: the check, the MBPP port's parser, the shim and the split (offline, no model, no verifiers import).
 
-The package's own tests (they need verifiers) are in environments/rlvr_codegen/tests and run in ~/.venvs/lab-rlvr-verifiers.
+The package's own tests (they need verifiers) are in environments/rlvr_codegen/tests and run in a virtualenv with verifiers==0.4.1
+installed (see environments/rlvr_codegen/README.md).
 """
 from __future__ import annotations
 

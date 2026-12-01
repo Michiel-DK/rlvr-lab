@@ -506,3 +506,78 @@ def test_large_outputs_travel_as_hashes_and_still_discriminate():
     result_wrong = evaluate_code(task, wrong, "base", timeout_s=60.0)
     assert not result_wrong.passed and result_wrong.n_passed == 0
     env._reference_cache.clear()
+
+
+# --------------------------------------------------------------------------
+# float_policy="evalplus" (lane lab-rlvr-mbpp-comparator-rescore, 17 Nov 2026):
+# EvalPlus 0.3.1 eval/__init__.py:193-201 — when atol == 0 and the expected value is a float
+# (or a flat non-empty list of floats), atol = 1e-6 and np.allclose(rtol=1e-07). Our default
+# ("exact") compares exactly when task.atol == 0. The two must disagree only on near floats.
+# --------------------------------------------------------------------------
+
+from rlvr.env import _input_passes  # noqa: E402
+
+
+def _rec(out):
+    return {"i": 0, "ok": True, "out": out}
+
+
+@pytest.mark.parametrize(
+    "cand, ref, exact_expected, evalplus_expected",
+    [
+        (0.1 + 0.2, 0.3, False, True),  # differ by ~5.5e-17
+        (1.0 + 1e-9, 1.0, False, True),  # differ by 1e-9: inside atol=1e-6
+        ([0.1 + 0.2, 1.0], [0.3, 1.0], False, True),  # flat list of floats
+        (1.0 + 1e-3, 1.0, False, False),  # outside the tolerance
+        (3, 3, True, True),  # ints equal
+        (100000000, 100000001, False, False),  # ints near but unequal stay unequal
+        (3, 3.0 + 1e-9, False, False),  # int candidate vs float reference: type check fails
+        ("abc", "abc", True, True),
+        ("abc", "abd", False, False),
+        (float("inf"), float("inf"), True, True),
+        (float("nan"), float("nan"), True, True),  # keeps exact's verdict (EvalPlus would fail it)
+        (float("inf"), 1e308, False, False),
+        ([[0.1 + 0.2]], [[0.3]], False, False),  # nested: not is_floats, stays exact
+        ([0.1 + 0.2, 1], [0.3, 1], False, False),  # mixed list: not is_floats, stays exact
+        ([0.1 + 0.2], [0.3, 0.3], False, False),  # length differs
+    ],
+)
+def test_float_policy_exact_vs_evalplus(cand, ref, exact_expected, evalplus_expected):
+    assert _input_passes(_rec(cand), _rec(ref), 0, float_policy="exact") is exact_expected
+    assert _input_passes(_rec(cand), _rec(ref), 0, float_policy="evalplus") is evalplus_expected
+
+
+def test_float_policy_default_is_exact():
+    assert _input_passes(_rec(0.1 + 0.2), _rec(0.3), 0) is False
+
+
+def test_float_policy_hashed_outputs_stay_exact():
+    a = {"i": 0, "ok": True, "out_sha256": "a" * 64, "out_len": 70000}
+    b = {"i": 0, "ok": True, "out_sha256": "b" * 64, "out_len": 70000}
+    for policy in ("exact", "evalplus"):
+        assert _input_passes(a, b, 0, float_policy=policy) is False
+        assert _input_passes(a, dict(a), 0, float_policy=policy) is True
+
+
+def test_float_policy_task_atol_positive_is_unchanged():
+    # With task.atol > 0 both policies use the existing atol branch.
+    for policy in ("exact", "evalplus"):
+        assert _input_passes(_rec(1.0 + 1e-7), _rec(1.0), 1e-6, float_policy=policy) is True
+        assert _input_passes(_rec(1.0 + 1e-3), _rec(1.0), 1e-6, float_policy=policy) is False
+
+
+def test_float_policy_unknown_raises():
+    with pytest.raises(ValueError):
+        _input_passes(_rec(1.0), _rec(1.0), 0, float_policy="loose")
+
+
+def test_evaluate_code_float_policy_on_mbpp606_last_digit_program():
+    # Mbpp/606 sample 2 of Phase C (parent lane grades.json: OVER-REJECTED, comparator):
+    # math.radians vs the reference's degree*math.pi/180 differ in the last digit on plus inputs.
+    task = MBPP["Mbpp/606"]
+    code = "\nimport math\ndef radian_degree(degree):\n   return math.radians(degree)\n"
+    t = default_timeout_s(task.n_plus)
+    exact = evaluate_code(task, code, "plus", timeout_s=t)
+    ep = evaluate_code(task, code, "plus", timeout_s=t, float_policy="evalplus")
+    assert not exact.passed
+    assert ep.passed
