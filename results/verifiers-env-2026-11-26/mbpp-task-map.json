@@ -1,0 +1,805 @@
+{
+ "source": {
+  "config": "sanitized",
+  "dataset": "Muennighoff/mbpp",
+  "file": "data/sanitized-mbpp.json",
+  "loader_sha256": "ee2af2e59d4cc4ff6c5094464ec8cdacac693fc73d75b9653769858747f2f906",
+  "revision": "d81b8291e5998f5726ab7f35a0a557e761532aac",
+  "sha256": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+  "split": "test"
+ },
+ "rule": "R6 of predictions/verifiers-env.md",
+ "tasks": [
+  {
+   "our_task_id": "Mbpp/11",
+   "their_task_id": 11,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/18",
+   "their_task_id": 18,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/59",
+   "their_task_id": 59,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/63",
+   "their_task_id": 63,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/66",
+   "their_task_id": 66,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/68",
+   "their_task_id": 68,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/69",
+   "their_task_id": 69,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/77",
+   "their_task_id": 77,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/85",
+   "their_task_id": 85,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/86",
+   "their_task_id": 86,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/92",
+   "their_task_id": 92,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/96",
+   "their_task_id": 96,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/108",
+   "their_task_id": 108,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/109",
+   "their_task_id": 109,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/113",
+   "their_task_id": 113,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/116",
+   "their_task_id": 116,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/123",
+   "their_task_id": 123,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/125",
+   "their_task_id": 125,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/126",
+   "their_task_id": 126,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/128",
+   "their_task_id": 128,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/129",
+   "their_task_id": 129,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/131",
+   "their_task_id": 131,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/135",
+   "their_task_id": 135,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/138",
+   "their_task_id": 138,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/141",
+   "their_task_id": 141,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/142",
+   "their_task_id": 142,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/145",
+   "their_task_id": 145,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/160",
+   "their_task_id": 160,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/161",
+   "their_task_id": 161,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/168",
+   "their_task_id": 168,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/170",
+   "their_task_id": 170,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/222",
+   "their_task_id": 222,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/230",
+   "their_task_id": 230,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/233",
+   "their_task_id": 233,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/237",
+   "their_task_id": 237,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/238",
+   "their_task_id": 238,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/244",
+   "their_task_id": 244,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/247",
+   "their_task_id": 247,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/260",
+   "their_task_id": 260,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/267",
+   "their_task_id": 267,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/271",
+   "their_task_id": 271,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/273",
+   "their_task_id": 273,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/285",
+   "their_task_id": 285,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/292",
+   "their_task_id": 292,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/293",
+   "their_task_id": 293,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/297",
+   "their_task_id": 297,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/300",
+   "their_task_id": 300,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/305",
+   "their_task_id": 305,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/306",
+   "their_task_id": 306,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/308",
+   "their_task_id": 308,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/395",
+   "their_task_id": 395,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/398",
+   "their_task_id": 398,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/404",
+   "their_task_id": 404,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/413",
+   "their_task_id": 413,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/414",
+   "their_task_id": 414,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/419",
+   "their_task_id": 419,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/425",
+   "their_task_id": 425,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/428",
+   "their_task_id": 428,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/433",
+   "their_task_id": 433,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/441",
+   "their_task_id": 441,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/448",
+   "their_task_id": 448,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/460",
+   "their_task_id": 460,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/465",
+   "their_task_id": 465,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/471",
+   "their_task_id": 471,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/472",
+   "their_task_id": 472,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/475",
+   "their_task_id": 475,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/476",
+   "their_task_id": 476,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/479",
+   "their_task_id": 479,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/556",
+   "their_task_id": 556,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/562",
+   "their_task_id": 562,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/569",
+   "their_task_id": 569,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/573",
+   "their_task_id": 573,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/579",
+   "their_task_id": 579,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/588",
+   "their_task_id": 588,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/589",
+   "their_task_id": 589,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/592",
+   "their_task_id": 592,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/593",
+   "their_task_id": 593,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/602",
+   "their_task_id": 602,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/604",
+   "their_task_id": 604,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/606",
+   "their_task_id": 606,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/607",
+   "their_task_id": 607,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/623",
+   "their_task_id": 623,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/626",
+   "their_task_id": 626,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/631",
+   "their_task_id": 631,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/632",
+   "their_task_id": 632,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/637",
+   "their_task_id": 637,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/638",
+   "their_task_id": 638,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/641",
+   "their_task_id": 641,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/723",
+   "their_task_id": 723,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/728",
+   "their_task_id": 728,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/736",
+   "their_task_id": 736,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": false,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/737",
+   "their_task_id": 737,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/742",
+   "their_task_id": 742,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/745",
+   "their_task_id": 745,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": false,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/748",
+   "their_task_id": 748,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/751",
+   "their_task_id": 751,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": false,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/752",
+   "their_task_id": 752,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": false,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/754",
+   "their_task_id": 754,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/755",
+   "their_task_id": 755,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/757",
+   "their_task_id": 757,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": false,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/758",
+   "their_task_id": 758,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/759",
+   "their_task_id": 759,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/767",
+   "their_task_id": 767,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/771",
+   "their_task_id": 771,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": false,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/772",
+   "their_task_id": 772,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/775",
+   "their_task_id": 775,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/782",
+   "their_task_id": 782,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": false,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/784",
+   "their_task_id": 784,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/798",
+   "their_task_id": 798,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/799",
+   "their_task_id": 799,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/806",
+   "their_task_id": 806,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/807",
+   "their_task_id": 807,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  },
+  {
+   "our_task_id": "Mbpp/808",
+   "their_task_id": 808,
+   "how": "task id number (Mbpp/N == sanitized task_id N)",
+   "their_prompt_contained_in_ours": true,
+   "reason_unmatched": null
+  }
+ ]
+}

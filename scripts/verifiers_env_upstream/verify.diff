@@ -1,0 +1,22 @@
+--- scripts/verifiers_env_upstream/verify_upstream.py	2026-11-26 18:35:21
++++ scripts/verifiers_env_upstream/verify_sandboxed.py	2026-11-26 18:35:21
+@@ -91,12 +91,15 @@
+     except BaseException:
+         pass
+     finally:
+-        if worker.is_alive():
+-            worker.kill()
+-        worker.join()
++        # SHIM (rlvr.sandbox allows signals only to the process itself, so worker.kill() raises EPERM):
++        # close the parent's pipe end so the worker's recv() raises EOFError and it exits; bounded join.
+         calls.close()
++        worker.join(timeout + OUTER_GRACE)
+ 
+-    print(json.dumps({"passed": passed}))
++    print(json.dumps({"passed": passed}), flush=True)  # SHIM: flush before a possible os._exit
++    if worker.is_alive():  # SHIM: a worker stuck in the candidate (infinite loop) cannot be signalled
++        import os
++        os._exit(0)
+ 
+ 
+ if __name__ == "__main__":

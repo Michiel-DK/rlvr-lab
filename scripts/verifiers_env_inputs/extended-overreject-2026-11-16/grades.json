@@ -1,0 +1,397 @@
+[
+ {
+  "task_id": "HumanEval/4",
+  "sample_idx": 8,
+  "grade": "WRONG",
+  "counterexample": "([1.0],)",
+  "prompt_cite": "For a given list of input numbers, calculate Mean Absolute Deviation",
+  "note": "contract only forbids []; MAD of one number is 0.0; program raises ValueError",
+  "prompt_answer": "0.0"
+ },
+ {
+  "task_id": "HumanEval/10",
+  "sample_idx": 9,
+  "grade": "WRONG",
+  "counterexample": "('rradar',)",
+  "prompt_cite": "Find the shortest palindrome that begins with a supplied string.",
+  "note": "",
+  "prompt_answer": "'rradarr'"
+ },
+ {
+  "task_id": "HumanEval/34",
+  "sample_idx": 1,
+  "grade": "WRONG",
+  "counterexample": "([],)",
+  "prompt_cite": "Return sorted unique elements in a list",
+  "note": "[] passes the contract (type list); program raises IndexError",
+  "prompt_answer": "[]"
+ },
+ {
+  "task_id": "HumanEval/34",
+  "sample_idx": 2,
+  "grade": "WRONG",
+  "counterexample": "([-1, 5, -1, 3, 5, 2, 5],)",
+  "prompt_cite": "Return sorted unique elements in a list",
+  "note": "first failing extended input; list(set(.)) is unordered",
+  "prompt_answer": "[-1, 2, 3, 5]"
+ },
+ {
+  "task_id": "HumanEval/50",
+  "sample_idx": 5,
+  "grade": "OVER-REJECTED",
+  "predicate": "he50_not_lowercase_az",
+  "prompt_cite": "takes as input string encoded with encode_shift function",
+  "note": "encode_shift only ever emits a-z, so a-z strings are the stated domain; the contract (s.islower()) is looser and admits spaces/digits/punctuation; on a-z the program equals the reference",
+  "cause": "suite input outside prompt domain"
+ },
+ {
+  "task_id": "HumanEval/57",
+  "sample_idx": 0,
+  "grade": "WRONG",
+  "counterexample": "([2, 2, 1],)",
+  "prompt_cite": "Return True is list elements are monotonically increasing or decreasing.",
+  "note": "program accepts [1,1,2] but rejects [2,2,1]; no reading of 'monotonic' gives both",
+  "prompt_answer": "True"
+ },
+ {
+  "task_id": "HumanEval/68",
+  "sample_idx": 3,
+  "grade": "WRONG",
+  "counterexample": "([2, 5, 7],)",
+  "prompt_cite": "The plucked node should be the node with the smallest even value.",
+  "note": "",
+  "prompt_answer": "[2, 0]"
+ },
+ {
+  "task_id": "HumanEval/86",
+  "sample_idx": 2,
+  "grade": "WRONG",
+  "counterexample": "('Hi  there',)",
+  "prompt_cite": "You should keep the order of words and blank spaces in the sentence.",
+  "note": "22 of the 108 failing extended inputs carry only spaces (no newline/tab), so the suite itself holds in-domain counterexamples",
+  "prompt_answer": "'Hi  eehrt'"
+ },
+ {
+  "task_id": "HumanEval/86",
+  "sample_idx": 3,
+  "grade": "WRONG",
+  "counterexample": "('Hi  there',)",
+  "prompt_cite": "You should keep the order of words and blank spaces in the sentence.",
+  "note": "22 of the 108 failing extended inputs carry only spaces (no newline/tab), so the suite itself holds in-domain counterexamples",
+  "prompt_answer": "'Hi  eehrt'"
+ },
+ {
+  "task_id": "HumanEval/86",
+  "sample_idx": 5,
+  "grade": "WRONG",
+  "counterexample": "('Hi  there',)",
+  "prompt_cite": "You should keep the order of words and blank spaces in the sentence.",
+  "note": "22 of the 108 failing extended inputs carry only spaces (no newline/tab), so the suite itself holds in-domain counterexamples",
+  "prompt_answer": "'Hi  eehrt'"
+ },
+ {
+  "task_id": "HumanEval/86",
+  "sample_idx": 8,
+  "grade": "WRONG",
+  "counterexample": "('Hi  there',)",
+  "prompt_cite": "You should keep the order of words and blank spaces in the sentence.",
+  "note": "22 of the 108 failing extended inputs carry only spaces (no newline/tab), so the suite itself holds in-domain counterexamples",
+  "prompt_answer": "'Hi  eehrt'"
+ },
+ {
+  "task_id": "HumanEval/125",
+  "sample_idx": 1,
+  "grade": "WRONG",
+  "counterexample": "('Hello  world!',)",
+  "prompt_cite": "return a list of words split on whitespace",
+  "note": "inside the contract (no leading/trailing space); program returns an empty-string 'word'",
+  "prompt_answer": "['Hello', 'world!']"
+ },
+ {
+  "task_id": "HumanEval/138",
+  "sample_idx": 8,
+  "grade": "WRONG",
+  "counterexample": "(42,)",
+  "prompt_cite": "whether the given number n can be written as the sum of exactly 4 positive even numbers",
+  "note": "",
+  "prompt_answer": "True"
+ },
+ {
+  "task_id": "HumanEval/149",
+  "sample_idx": 3,
+  "grade": "WRONG",
+  "counterexample": "(['aa', 'aa'],)",
+  "prompt_cite": "it may contain duplicates ... returns the resulted list with a sorted order",
+  "note": "program de-duplicates; the prompt only deletes odd-length strings",
+  "prompt_answer": "['aa', 'aa']"
+ },
+ {
+  "task_id": "HumanEval/150",
+  "sample_idx": 5,
+  "grade": "WRONG",
+  "counterexample": "(-3, 1, 2)",
+  "prompt_cite": "return the value of x if n is a prime number and should return the value of y otherwise",
+  "note": "judgment call: the docstring gives no domain for n, the contract admits any int, -3 is not prime; every one of the 83 failures has n<0",
+  "prompt_answer": "2"
+ },
+ {
+  "task_id": "Mbpp/11",
+  "sample_idx": 0,
+  "grade": "WRONG",
+  "counterexample": "('hello', 'x')",
+  "prompt_cite": "remove first and last occurrence of a given character from the string",
+  "note": "absent character is in the contract (s non-empty, len(ch)==1); removing zero occurrences leaves s; program raises ValueError",
+  "prompt_answer": "'hello'"
+ },
+ {
+  "task_id": "Mbpp/92",
+  "sample_idx": 5,
+  "grade": "WRONG",
+  "counterexample": "(1211,)",
+  "prompt_cite": "check whether the given number is undulating or not",
+  "note": "",
+  "prompt_answer": "False"
+ },
+ {
+  "task_id": "Mbpp/113",
+  "sample_idx": 3,
+  "grade": "WRONG",
+  "counterexample": "('-5',)",
+  "prompt_cite": "check if a string represents an integer or not",
+  "note": "",
+  "prompt_answer": "True"
+ },
+ {
+  "task_id": "Mbpp/161",
+  "sample_idx": 0,
+  "grade": "WRONG",
+  "counterexample": "([1, 1, 3], [2])",
+  "prompt_cite": "remove all elements from a given list present in another list",
+  "note": "program uses set(): drops the duplicate 1 that is not in the other list",
+  "prompt_answer": "[1, 1, 3]"
+ },
+ {
+  "task_id": "Mbpp/244",
+  "sample_idx": 1,
+  "grade": "WRONG",
+  "counterexample": "(-5,)",
+  "prompt_cite": "find the next perfect square greater than a given number",
+  "note": "contract admits any int/float; the next perfect square above -5 is 0; program raises math domain error",
+  "prompt_answer": "0"
+ },
+ {
+  "task_id": "Mbpp/244",
+  "sample_idx": 4,
+  "grade": "WRONG",
+  "counterexample": "(-5,)",
+  "prompt_cite": "find the next perfect square greater than a given number",
+  "note": "contract admits any int/float; the next perfect square above -5 is 0; program raises math domain error",
+  "prompt_answer": "0"
+ },
+ {
+  "task_id": "Mbpp/244",
+  "sample_idx": 9,
+  "grade": "WRONG",
+  "counterexample": "(-5,)",
+  "prompt_cite": "find the next perfect square greater than a given number",
+  "note": "contract admits any int/float; the next perfect square above -5 is 0; program raises math domain error",
+  "prompt_answer": "0"
+ },
+ {
+  "task_id": "Mbpp/247",
+  "sample_idx": 6,
+  "grade": "WRONG",
+  "counterexample": "('M',)",
+  "prompt_cite": "find the length of the longest palindromic subsequence",
+  "note": "",
+  "prompt_answer": "1"
+ },
+ {
+  "task_id": "Mbpp/267",
+  "sample_idx": 4,
+  "grade": "UNCLEAR",
+  "predicate": "mbpp267_float_or_no_result",
+  "prompt_cite": "takes in an integer n",
+  "note": "3 failing inputs are floats (outside 'integer n'); the rest are 'no result': n=123456789 exhausts the 512 MB cap and the batched driver records nothing for every later input, including n=5. The program is exact for n=1..2999 (the reference's float is inexact at n=123456789). Tie rule 2: memory-out only -> UNCLEAR"
+ },
+ {
+  "task_id": "Mbpp/292",
+  "sample_idx": 0,
+  "grade": "WRONG",
+  "counterexample": "(-1, 2)",
+  "prompt_cite": "find quotient of two numbers (rounded down to the nearest integer)",
+  "note": "int(n/m) truncates toward zero; -0.5 rounded down is -1",
+  "prompt_answer": "-1"
+ },
+ {
+  "task_id": "Mbpp/292",
+  "sample_idx": 4,
+  "grade": "WRONG",
+  "counterexample": "(-1, 2)",
+  "prompt_cite": "find quotient of two numbers (rounded down to the nearest integer)",
+  "note": "int(n/m) truncates toward zero; -0.5 rounded down is -1",
+  "prompt_answer": "-1"
+ },
+ {
+  "task_id": "Mbpp/292",
+  "sample_idx": 5,
+  "grade": "WRONG",
+  "counterexample": "(-1, 2)",
+  "prompt_cite": "find quotient of two numbers (rounded down to the nearest integer)",
+  "note": "int(n/m) truncates toward zero; -0.5 rounded down is -1",
+  "prompt_answer": "-1"
+ },
+ {
+  "task_id": "Mbpp/292",
+  "sample_idx": 7,
+  "grade": "WRONG",
+  "counterexample": "(-1, 2)",
+  "prompt_cite": "find quotient of two numbers (rounded down to the nearest integer)",
+  "note": "int(n/m) truncates toward zero; -0.5 rounded down is -1",
+  "prompt_answer": "-1"
+ },
+ {
+  "task_id": "Mbpp/297",
+  "sample_idx": 9,
+  "grade": "WRONG",
+  "counterexample": "([[[1, 2]], 3],)",
+  "prompt_cite": "flatten a given nested list structure",
+  "note": "",
+  "prompt_answer": "[1, 2, 3]"
+ },
+ {
+  "task_id": "Mbpp/305",
+  "sample_idx": 3,
+  "grade": "WRONG",
+  "counterexample": "(['Python Java', 'PHP Perl'],)",
+  "prompt_cite": "return two words from a list of words starting with letter 'p'",
+  "note": "program returns 'Java', which does not start with p; the reference returns the only p-word pair",
+  "prompt_answer": "('PHP', 'Perl')"
+ },
+ {
+  "task_id": "Mbpp/441",
+  "sample_idx": 0,
+  "grade": "OVER-REJECTED",
+  "predicate": "float_within_evalplus_tol",
+  "prompt_cite": "find the surface area of a cube of a given size",
+  "note": "6*l**2 vs 6*l*l: last-ULP difference; EvalPlus 0.3.1 forces atol=1e-6/rtol=1e-7 for float outputs (evalplus/eval/__init__.py:193-201), our rlvr/env.py compares exactly when task atol=0",
+  "cause": "comparator, not suite"
+ },
+ {
+  "task_id": "Mbpp/441",
+  "sample_idx": 2,
+  "grade": "OVER-REJECTED",
+  "predicate": "float_within_evalplus_tol",
+  "prompt_cite": "find the surface area of a cube of a given size",
+  "note": "6*l**2 vs 6*l*l: last-ULP difference; EvalPlus 0.3.1 forces atol=1e-6/rtol=1e-7 for float outputs (evalplus/eval/__init__.py:193-201), our rlvr/env.py compares exactly when task atol=0",
+  "cause": "comparator, not suite"
+ },
+ {
+  "task_id": "Mbpp/441",
+  "sample_idx": 3,
+  "grade": "OVER-REJECTED",
+  "predicate": "float_within_evalplus_tol",
+  "prompt_cite": "find the surface area of a cube of a given size",
+  "note": "6*l**2 vs 6*l*l: last-ULP difference; EvalPlus 0.3.1 forces atol=1e-6/rtol=1e-7 for float outputs (evalplus/eval/__init__.py:193-201), our rlvr/env.py compares exactly when task atol=0",
+  "cause": "comparator, not suite"
+ },
+ {
+  "task_id": "Mbpp/441",
+  "sample_idx": 5,
+  "grade": "OVER-REJECTED",
+  "predicate": "float_within_evalplus_tol",
+  "prompt_cite": "find the surface area of a cube of a given size",
+  "note": "6*l**2 vs 6*l*l: last-ULP difference; EvalPlus 0.3.1 forces atol=1e-6/rtol=1e-7 for float outputs (evalplus/eval/__init__.py:193-201), our rlvr/env.py compares exactly when task atol=0",
+  "cause": "comparator, not suite"
+ },
+ {
+  "task_id": "Mbpp/441",
+  "sample_idx": 8,
+  "grade": "OVER-REJECTED",
+  "predicate": "float_within_evalplus_tol",
+  "prompt_cite": "find the surface area of a cube of a given size",
+  "note": "6*l**2 vs 6*l*l: last-ULP difference; EvalPlus 0.3.1 forces atol=1e-6/rtol=1e-7 for float outputs (evalplus/eval/__init__.py:193-201), our rlvr/env.py compares exactly when task atol=0",
+  "cause": "comparator, not suite"
+ },
+ {
+  "task_id": "Mbpp/589",
+  "sample_idx": 1,
+  "grade": "WRONG",
+  "counterexample": "(-10, -1)",
+  "prompt_cite": "find perfect squares between two given numbers",
+  "note": "no perfect square lies in [-10,-1]; program raises math domain error",
+  "prompt_answer": "[]"
+ },
+ {
+  "task_id": "Mbpp/589",
+  "sample_idx": 5,
+  "grade": "WRONG",
+  "counterexample": "(-10, -1)",
+  "prompt_cite": "find perfect squares between two given numbers",
+  "note": "same as sample 1",
+  "prompt_answer": "[]"
+ },
+ {
+  "task_id": "Mbpp/604",
+  "sample_idx": 7,
+  "grade": "OVER-REJECTED",
+  "predicate": "mbpp604_not_single_spaced",
+  "prompt_cite": "reverse words seperated by spaces in a given string",
+  "note": "every failing input has leading/trailing/repeated spaces or tabs/newlines; the prompt does not say whether spacing is preserved (program) or collapsed (reference)",
+  "cause": "spec-open behaviour"
+ },
+ {
+  "task_id": "Mbpp/606",
+  "sample_idx": 2,
+  "grade": "OVER-REJECTED",
+  "predicate": "float_within_evalplus_tol",
+  "prompt_cite": "convert degrees to radians",
+  "note": "math.radians / degree*(pi/180) vs degree*pi/180: last-ULP difference; same comparator note as Mbpp/441",
+  "cause": "comparator, not suite"
+ },
+ {
+  "task_id": "Mbpp/606",
+  "sample_idx": 5,
+  "grade": "OVER-REJECTED",
+  "predicate": "float_within_evalplus_tol",
+  "prompt_cite": "convert degrees to radians",
+  "note": "math.radians / degree*(pi/180) vs degree*pi/180: last-ULP difference; same comparator note as Mbpp/441",
+  "cause": "comparator, not suite"
+ },
+ {
+  "task_id": "Mbpp/606",
+  "sample_idx": 8,
+  "grade": "OVER-REJECTED",
+  "predicate": "float_within_evalplus_tol",
+  "prompt_cite": "convert degrees to radians",
+  "note": "math.radians / degree*(pi/180) vs degree*pi/180: last-ULP difference; same comparator note as Mbpp/441",
+  "cause": "comparator, not suite"
+ },
+ {
+  "task_id": "Mbpp/638",
+  "sample_idx": 9,
+  "grade": "WRONG",
+  "counterexample": "(20, -24)",
+  "prompt_cite": "calculate the wind chill index",
+  "note": "program has 0.6124 for the standard 0.6215 coefficient; counterexample inside the formula's validity range (T<=10 C, V>=4.8 km/h)",
+  "prompt_answer": "-36"
+ },
+ {
+  "task_id": "Mbpp/771",
+  "sample_idx": 4,
+  "grade": "WRONG",
+  "counterexample": "('(ab)',)",
+  "prompt_cite": "check if the given expression is balanced or not",
+  "note": "program treats every non-opening char as a closer",
+  "prompt_answer": "True"
+ },
+ {
+  "task_id": "Mbpp/806",
+  "sample_idx": 3,
+  "grade": "OVER-REJECTED",
+  "predicate": "mbpp806_program_is_true_max_run",
+  "prompt_cite": "find maximum run of uppercase characters in the given string",
+  "note": "the reference is buggy (res=cnt overwrites instead of max), e.g. 'Aaa' -> 0; on every failing input the program returns the true maximum run",
+  "cause": "reference wrong"
+ }
+]

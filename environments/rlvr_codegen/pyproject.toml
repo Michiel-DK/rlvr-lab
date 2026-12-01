@@ -1,0 +1,24 @@
+[project]
+name = "rlvr-codegen"
+version = "0.1.1"
+description = "HumanEval+/MBPP+ completion tasks: reward = the visible (base) suite, the EvalPlus extended suite logged as a metric that never enters the reward."
+tags = ["code", "single-turn", "execution", "v1", "eval", "train"]
+requires-python = ">=3.11"
+# The wheel carries the parent repo's `rlvr` package (force-included below, built from ../../rlvr) and the frozen
+# split (rlvr_codegen/data/split_v1.json, a byte copy of data/splits/split_v1.json pinned by a test). rlvr reads the
+# datasets through its vendored evalplus 0.3.1 loaders (rlvr/_vendor/), so evalplus itself is not a dependency:
+# its google-generativeai needs protobuf<5, verifiers 0.4.1 needs protobuf>=6.31.1. See README.md.
+dependencies = [
+    "verifiers==0.4.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["rlvr_codegen"]
+exclude = ["**/__pycache__"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"../../rlvr" = "rlvr"

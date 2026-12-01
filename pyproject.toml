@@ -23,7 +23,10 @@ gen = [
 ]
 
 [tool.setuptools]
-packages = ["rlvr", "lab"]
+packages = ["rlvr", "rlvr._vendor", "lab"]
+
+[tool.setuptools.package-data]
+"rlvr._vendor" = ["LICENSE.evalplus"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

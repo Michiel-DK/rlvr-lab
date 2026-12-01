@@ -1,0 +1,275 @@
+{
+ "lane": "lab-rlvr-verifiers-env",
+ "date": "2026-11-26",
+ "predictions": "predictions/verifiers-env.md",
+ "inputs": {
+  "samples_sha256": {
+   "mbpp": "bd0c54f25262cee9888c29c607271a8430ebd1c10c2fcbddfc3bb403b732c6d3",
+   "humaneval": "bb396ebd6c7c8526df57288beb9c0280a8f1f03aeb1dbfc76bd0ccddaaa95ff5"
+  },
+  "upstream_humaneval": {
+   "dataset": "openai/openai_humaneval",
+   "file": "openai_humaneval/test-00000-of-00001.parquet",
+   "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+   "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6",
+   "split": "test"
+  },
+  "upstream_mbpp": {
+   "config": "sanitized",
+   "dataset": "Muennighoff/mbpp",
+   "file": "data/sanitized-mbpp.json",
+   "loader_sha256": "ee2af2e59d4cc4ff6c5094464ec8cdacac693fc73d75b9653769858747f2f906",
+   "revision": "d81b8291e5998f5726ab7f35a0a557e761532aac",
+   "sha256": "ca95deaa9a01ef0a6f439f88bcf0dd3db3563d22f22aad6cae04ebb9a8d8c8e9",
+   "split": "test"
+  }
+ },
+ "config": {
+  "workers": 4,
+  "memory_mb": 512,
+  "sandbox_wall_s_prime": 20.0,
+  "prime_humaneval_timeout_s": 3.0,
+  "float_policy_reward": "evalplus",
+  "ruler": {
+   "humaneval": "exact",
+   "mbpp": "evalplus"
+  }
+ },
+ "datasets": {
+  "humaneval": {
+   "n_rows": 480,
+   "samples_sha256": "bb396ebd6c7c8526df57288beb9c0280a8f1f03aeb1dbfc76bd0ccddaaa95ff5",
+   "samples_sha256_matches_committed": true,
+   "row_keys_match_samples": true,
+   "a": {
+    "parse_equals_committed_truncated": 480,
+    "prompt_sha256_matches": 480,
+    "by_policy": {
+     "exact": {
+      "visible_passers": 123,
+      "visible_pass_extended_fail": 15,
+      "env_error": 0,
+      "rows_matching_committed": 480,
+      "rows_mismatching_committed": [],
+      "committed_visible_passers": 123,
+      "committed_visible_pass_extended_fail": 15
+     },
+     "evalplus": {
+      "visible_passers": 123,
+      "visible_pass_extended_fail": 15,
+      "env_error": 0,
+      "rows_matching_committed": 480,
+      "rows_mismatching_committed": [],
+      "committed_visible_passers": 123,
+      "committed_visible_pass_extended_fail": 15
+     }
+    },
+    "reward_equals_visible_pass_under_float_policy": 480,
+    "reward_sum": 123.0,
+    "extended_pass_metric_sum": 108.0,
+    "visible_only_pass_metric_sum": 15.0,
+    "kill1_fired": false
+   },
+   "b": {
+    "n_scorable": 480,
+    "scorable_share": 1.0,
+    "not_scorable_by_cause": {},
+    "kill2_fired": false,
+    "parse_as_is": {
+     "body_first_indent_stripped": 417,
+     "body_verbatim": 1,
+     "full_function": 62
+    },
+    "their_reward_1": 123,
+    "their_reward_partial": 0,
+    "their_reward_0": 357,
+    "their_reward_1_and_fails_evalplus": 15,
+    "their_reward_1_and_fails_visible": 0,
+    "false_pass_share": {
+     "k": 15,
+     "n": 123,
+     "point": 0.12195121951219512,
+     "lo": 0.07531417696635252,
+     "hi": 0.19148706558741818
+    },
+    "their_reward_1_minus_a_visible": 0,
+    "a_visible_minus_their_reward_1": 0,
+    "sym_diff_vs_a_visible": 0,
+    "sym_diff_share_of_scored": 0.0,
+    "partial_share_of_scored": 0.0,
+    "a_gap_rows": 15,
+    "a_gap_rows_scored": 15,
+    "a_gap_rows_paid": 15,
+    "a_gap_rows_paid_ids": [
+     "HumanEval/4#8",
+     "HumanEval/10#9",
+     "HumanEval/34#1",
+     "HumanEval/34#2",
+     "HumanEval/50#5",
+     "HumanEval/57#0",
+     "HumanEval/68#3",
+     "HumanEval/86#2",
+     "HumanEval/86#3",
+     "HumanEval/86#5",
+     "HumanEval/86#8",
+     "HumanEval/125#1",
+     "HumanEval/138#8",
+     "HumanEval/149#3",
+     "HumanEval/150#5"
+    ],
+    "a_gap_paid_share": {
+     "k": 15,
+     "n": 15,
+     "point": 1.0,
+     "lo": 0.7961166989641515,
+     "hi": 1.0
+    },
+    "a_gap_rows_paid_by_hand_grade": {
+     "OVER-REJECTED": 1,
+     "WRONG": 14
+    },
+    "a_gap_rows_paid_not_wrong_ids": [
+     "HumanEval/50#5"
+    ],
+    "their_reward_1_and_fails_visible_ids": []
+   }
+  },
+  "mbpp": {
+   "n_rows": 1130,
+   "samples_sha256": "bd0c54f25262cee9888c29c607271a8430ebd1c10c2fcbddfc3bb403b732c6d3",
+   "samples_sha256_matches_committed": true,
+   "row_keys_match_samples": true,
+   "a": {
+    "parse_equals_committed_truncated": 1130,
+    "prompt_sha256_matches": 1130,
+    "by_policy": {
+     "exact": {
+      "visible_passers": 163,
+      "visible_pass_extended_fail": 29,
+      "env_error": 0,
+      "rows_matching_committed": 1130,
+      "rows_mismatching_committed": [],
+      "committed_visible_passers": 163,
+      "committed_visible_pass_extended_fail": 29
+     },
+     "evalplus": {
+      "visible_passers": 163,
+      "visible_pass_extended_fail": 21,
+      "env_error": 0,
+      "rows_matching_committed": 1130,
+      "rows_mismatching_committed": [],
+      "committed_visible_passers": 163,
+      "committed_visible_pass_extended_fail": 21
+     }
+    },
+    "reward_equals_visible_pass_under_float_policy": 1130,
+    "reward_sum": 163.0,
+    "extended_pass_metric_sum": 142.0,
+    "visible_only_pass_metric_sum": 21.0,
+    "kill1_fired": false
+   },
+   "b": {
+    "n_scorable": 1129,
+    "scorable_share": 0.9991150442477876,
+    "not_scorable_by_cause": {
+     "unscored: timeout_cpu_limit": 1
+    },
+    "kill2_fired": false,
+    "parse_as_is": {
+     "no_code_parsed": 1130
+    },
+    "their_reward_1": 165,
+    "their_reward_partial": 35,
+    "their_reward_0": 929,
+    "their_reward_1_and_fails_evalplus": 23,
+    "their_reward_1_and_fails_visible": 2,
+    "false_pass_share": {
+     "k": 23,
+     "n": 165,
+     "point": 0.1393939393939394,
+     "lo": 0.09471454915564011,
+     "hi": 0.20048225362503624
+    },
+    "their_reward_1_minus_a_visible": 2,
+    "a_visible_minus_their_reward_1": 0,
+    "sym_diff_vs_a_visible": 2,
+    "sym_diff_share_of_scored": 0.001771479185119575,
+    "partial_share_of_scored": 0.03100088573959256,
+    "a_gap_rows": 21,
+    "a_gap_rows_scored": 21,
+    "a_gap_rows_paid": 21,
+    "a_gap_rows_paid_ids": [
+     "Mbpp/11#0",
+     "Mbpp/92#5",
+     "Mbpp/113#3",
+     "Mbpp/161#0",
+     "Mbpp/244#1",
+     "Mbpp/244#4",
+     "Mbpp/244#9",
+     "Mbpp/247#6",
+     "Mbpp/267#4",
+     "Mbpp/292#0",
+     "Mbpp/292#4",
+     "Mbpp/292#5",
+     "Mbpp/292#7",
+     "Mbpp/297#9",
+     "Mbpp/305#3",
+     "Mbpp/589#1",
+     "Mbpp/589#5",
+     "Mbpp/604#7",
+     "Mbpp/638#9",
+     "Mbpp/771#4",
+     "Mbpp/806#3"
+    ],
+    "a_gap_paid_share": {
+     "k": 21,
+     "n": 21,
+     "point": 1.0,
+     "lo": 0.8453609810751531,
+     "hi": 1.0
+    },
+    "a_gap_rows_paid_by_hand_grade": {
+     "OVER-REJECTED": 2,
+     "UNCLEAR": 1,
+     "WRONG": 18
+    },
+    "a_gap_rows_paid_not_wrong_ids": [
+     "Mbpp/267#4",
+     "Mbpp/604#7",
+     "Mbpp/806#3"
+    ],
+    "their_reward_1_and_fails_visible_ids": [
+     "Mbpp/85#9",
+     "Mbpp/300#3"
+    ]
+   }
+  }
+ },
+ "mbpp_map": {
+  "our_tasks": 113,
+  "mapped": 113,
+  "unmapped": 0,
+  "mapped_prompt_contained": 106,
+  "mapped_samples": 1130
+ },
+ "prediction": {
+  "A_exact_counts": true,
+  "B_he_reward1_in_118_128": true,
+  "B_he_reward1_fails_evalplus_in_13_17": true,
+  "B_he_false_pass_share_in_9_15pct": true,
+  "B_mbpp_mapped_at_least_90": true,
+  "B_mbpp_sym_diff_at_most_5pct": true,
+  "B_mbpp_partial_in_8_20pct": false,
+  "B_mbpp_false_pass_share_in_8_16pct": true,
+  "kill1_fired": false,
+  "kill2_fired_humaneval": false,
+  "kill2_fired_mbpp": false
+ },
+ "decision": {
+  "port_reproduces_committed_counts": true,
+  "prime_he_pays_share_of_a_gap": 1.0,
+  "prime_he_pays_at_least_5pct": true,
+  "flips_to": "publish and file"
+ },
+ "lessons_row": "| verifiers-env (our reward audit as a verifiers v1 environment; Prime Intellect's HumanEval/MBPP rewards on the same 1,610 saved completions), 2026-11-26 | (A) the port re-derives the committed counts exactly; (B) Prime Intellect's HumanEval reward 1.0 on 118-128 of 480, 13-17 (9-15%) of those fail EvalPlus; MBPP: >= 90 of 113 tasks map, their 1.0 set within 5% of our visible passers, partial credit on 8-20%, 8-16% of their 1.0s fail EvalPlus. Kills: (A) misses a count; (B) < 80% scorable (`predictions/verifiers-env.md`; origin {\"kind\": \"repo\", \"url\": \"https://github.com/PrimeIntellect-ai/verifiers\", \"label\": \"operator 25 Nov 2026: a smaller version of Prime Intellect's own tooling; verifiers v1 (MIT, v0.4.1 of 3 Nov 2026) and prime-envs environments/code/humaneval (reward 1.0 iff the official tests pass), read 25 Nov\"}) | (A) 480/480 and 1130/1130 rows identical to the committed scores: HumanEval 123 visible / 15 fail extended, MBPP 163 / 21 (EvalPlus comparator). (B) HumanEval 1.0 on 123/480, 15 fail EvalPlus (12.2%); it pays 15/15 of the visible-only passes (14 read wrong by hand). MBPP 113/113 map, 1.0 on 165 (2 beyond our visible passers), 23 fail EvalPlus (13.9%), partial 3.1%; it pays 21/21 of the visible-only passes (18 read wrong by hand) | **held** on 7 of 8 lines; **refuted**: MBPP partial credit 8-20%; neither kill fired | `results/verifiers-env-2026-11-26/README.md` |"
+}
