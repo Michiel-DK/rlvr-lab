@@ -9,7 +9,10 @@ Numbers are copied from the committed results tables (no recomputation here):
 - Phase C, gap rate among visible-passing completions of the untrained
   Qwen2.5-Coder-1.5B (k=10), 95% Wilson CI:
   results/phase-c-2026-08-15/results-humaneval-heldout-k10.md line 13,
-  results/phase-c-2026-08-15/results-mbpp-heldout-k10.md line 13.
+  results/phase-c-2026-08-15/results-mbpp-heldout-k10.md line 13. MBPP is the 18 Nov 2026
+  corrected figure, under EvalPlus's own float comparator (21/163; it was 17.8%, 29/163,
+  under exact match): scripts/verifiers_env_inputs/mbpp-comparator-2026-11-17/summary.json,
+  re-derived by `python -m lab check`.
 
 Both series are summarised in docs/08-results-verifier-adequacy.md (tables at lines
 25-28 and 49-54). The two instruments measure different populations; docs/08 rules the
@@ -32,7 +35,7 @@ DATASETS = ["HumanEval", "MBPP"]
 # (point, ci_low, ci_high), all in percentage points
 MUTATION_GAP_TASK_MEAN = [(3.2, 2.2, 4.3), (5.7, 4.3, 7.2)]
 MUTATION_GAP_POOLED = [3.6, 6.4]
-MODEL_GAP_RATE = [(12.2, 7.5, 19.1), (17.8, 12.7, 24.4)]
+MODEL_GAP_RATE = [(12.2, 7.5, 19.1), (12.9, 8.6, 18.9)]
 MODEL_GAP_N = [123, 163]
 
 
@@ -75,10 +78,10 @@ def main() -> None:
                  fontsize=10, color=fg, loc="left")
     ax.legend(loc="upper left", fontsize=7.8, frameon=False, labelcolor=fg)
     fig.text(0.01, 0.01,
-             "Source: results/phase-b-2026-08-14/, results/phase-c-2026-08-15/ (docs/08). "
-             "Different populations, side by side, not a ratio.",
+             "Source: results/phase-b-2026-08-14/, results/phase-c-2026-08-15/ (docs/08). Different populations, side by side, "
+             "not a ratio.\nMBPP model gap under EvalPlus's float comparator (was 17.8% under exact match).",
              fontsize=7, color=fg, alpha=0.75)
-    fig.tight_layout(rect=(0, 0.04, 1, 1))
+    fig.tight_layout(rect=(0, 0.07, 1, 1))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUT, facecolor=bg)
     print(f"wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB)")

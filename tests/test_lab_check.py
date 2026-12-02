@@ -18,6 +18,9 @@ def test_committed_tree_rederives():
     assert main(["check"]) == 0
     he = values["phase_c"]["humaneval"]
     assert (he["gap_num"], he["gap_den"]) == (15, 123)
+    mb, mbf = values["phase_c"]["mbpp"], values["phase_c_float"]
+    assert (mb["gap_num"], mb["gap_den"]) == (29, 163)                    # exact match, as first posted
+    assert (mbf["gap_num"], mbf["gap_den"], mbf["moved"]) == (21, 163, 8)  # EvalPlus float comparator, 18 Nov 2026
 
 
 @pytest.mark.parametrize("edit", [
@@ -42,7 +45,7 @@ def test_swapped_columns_fail(tmp_path):
 
 
 def test_row_drift_fails(tmp_path):
-    for d in ("results", "data", "docs"):
+    for d in ("results", "data", "docs", audit.COMPARATOR):
         shutil.copytree(ROOT / d, tmp_path / d)
     for f in ("SHOWCASE.md", "README.md"):
         shutil.copy(ROOT / f, tmp_path / f)
@@ -55,6 +58,27 @@ def test_row_drift_fails(tmp_path):
     rep, _ = audit.run(root=tmp_path)
     assert any("visible kill" in f for f in rep.failures)
     assert main(["check", "--root", str(tmp_path)]) == 1
+
+
+def test_float_comparator_row_drift_fails(tmp_path):
+    for d in ("results", "data", "docs", audit.COMPARATOR):
+        shutil.copytree(ROOT / d, tmp_path / d)
+    for f in ("SHOWCASE.md", "README.md"):
+        shutil.copy(ROOT / f, tmp_path / f)
+    p = tmp_path / audit.COMPARATOR / "scores-mbpp-evalplus.jsonl"
+    rows = [json.loads(l) for l in p.read_text().splitlines()]
+    i = next(i for i, r in enumerate(rows) if r["category"] == "visible_pass_extended_pass")
+    rows[i]["category"] = "visible_pass_extended_fail"
+    p.write_text("".join(json.dumps(r, sort_keys=True) + "\n" for r in rows))
+    rep, _ = audit.run(root=tmp_path)
+    assert any("float-comparator gap numerator" in f for f in rep.failures)
+    assert main(["check", "--root", str(tmp_path)]) == 1
+
+
+def test_stale_mbpp_figure_on_the_page_fails(tmp_path):
+    page = tmp_path / "SHOWCASE.md"
+    page.write_text((ROOT / "SHOWCASE.md").read_text().replace("| **12.2%** | **12.9%** (was 17.8%", "| **12.2%** | **17.8%** (was 17.8%"))
+    assert main(["check", "--page", str(page)]) == 1
 
 
 def test_single_file_results_check(tmp_path):

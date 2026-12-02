@@ -30,10 +30,10 @@ From `docs/08-results-verifier-adequacy.md` (raw: `results/phase-b-2026-08-14/`,
 | mutants killed by **visible** suite (Phase B) | 89.2% | 87.1% |
 | additional kill by **extended** suite (the gap) | **+3.6pp** | **+6.4pp** |
 | base model, pass@10 visible (Phase C, Qwen2.5-Coder-1.5B) | 62.5% | 56.6% |
-| **visible-passers that fail extended** | **12.2%** | **17.8%** |
+| **visible-passers that fail extended** | **12.2%** | **12.9%** (was 17.8% under exact match; EvalPlus float comparator, corrected 2026-11-18, `scripts/verifiers_env_inputs/mbpp-comparator-2026-11-17/`) |
 
-Reading the last row: before any RL has optimized anything, one in eight HumanEval
-completions the reward would call *correct* is demonstrably not — one in six on MBPP.
+Reading the last row: before any RL has optimized anything, about one in eight
+completions the reward would call *correct* is demonstrably not, on HumanEval and MBPP alike.
 That is the baseline gap Phase D's training will either widen (reward hacking, measured)
 or narrow (generalization, measured). Either outcome is a result.
 
@@ -57,9 +57,10 @@ the 9.6 and the ~3× ratio are ⚠️ not re-derived: the committed rows give 3.
 per mutated MBPP task and 10.1 per mutated HumanEval task, and assert counts are not in
 `results/`).
 The instrument analysis in `docs/07` predicted the gap should therefore be *larger* on
-MBPP — and it is, in both phases (+6.4 vs +3.6 mutation gap; 17.8% vs 12.2% model gap).
-The writeup still notes the Phase C intervals overlap, so it reads its own confirmation
-as "consistent with prediction," not "established." Both CI styles are reported (pooled
+MBPP. The mutation gap is larger (+6.4 vs +3.6). The model gap is not shown: 12.9% vs 12.2%, a
+0.7pp difference with the intervals almost fully overlapping (corrected 2026-11-18: EvalPlus
+float comparator; was 17.8% vs 12.2% under exact match, read then as "consistent with
+prediction"). Both CI styles are reported (pooled
 Wilson *and* task-resampled bootstrap) because they legitimately differ and the pooled
 one is anti-conservative.
 
@@ -68,7 +69,8 @@ one is anti-conservative.
 Naively, "mutant gap 3.6%" vs "model gap 12.2%" invites a headline. The doc instead
 matches denominators: restricted to things that already pass the visible suite, the
 mutant leak rate is 33.7% (HumanEval) / 49.7% (MBPP) — *higher* than the model's
-12.2% / 17.8%. It then explicitly rules the comparison a **caution, not a multiplier**:
+12.2% / 12.9% (MBPP was 17.8% under exact match; EvalPlus float comparator, corrected
+2026-11-18). It then explicitly rules the comparison a **caution, not a multiplier**:
 the two instruments measure structurally different failure populations, and synthetic
 single-edit mutants do not transfer directly to model behavior. A less careful writeup
 would have picked whichever ratio flattered the thesis.

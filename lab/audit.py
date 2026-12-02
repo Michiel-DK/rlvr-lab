@@ -35,6 +35,7 @@ PHASE_B = "results/phase-b-2026-08-14"
 PHASE_C = "results/phase-c-2026-08-15"
 SPLIT = "data/splits/split_v1.json"
 ECORPUS = "data/e-corpus"
+COMPARATOR = "scripts/verifiers_env_inputs/mbpp-comparator-2026-11-17"   # the Phase C samples re-scored, both float rules
 
 B_VISIBLE, B_EXT_ONLY, B_SURVIVED, ENV = (
     "killed_by_visible", "killed_by_extended_only", "survived_both", "env_error")
@@ -212,6 +213,36 @@ def phase_c(root, ds, rep, split, excluded):
             "pass_k_extended": pke, "gap_num": gnum, "gap_den": gden, "gap_rate": gnum / gden, "gap_ci": g_ci}
 
 
+# ---------------------------------------------------------------- Phase C, MBPP under EvalPlus's float comparator
+def phase_c_float(root, rep, c_mbpp):
+    """The 18 Nov 2026 correction. The same 1,130 MBPP samples re-scored with EvalPlus's own float rule (the rows came in
+    with the verifiers-env lane). The exact-match re-score in the same folder must reproduce the Phase C count first."""
+    exact = _jsonl(root / COMPARATOR / "scores-mbpp-exact.jsonl")
+    ev = _jsonl(root / COMPARATOR / "scores-mbpp-evalplus.jsonl")
+    rec = _json(root / COMPARATOR / "summary.json")["splits"]["mbpp"]
+
+    def gap(rows):
+        c = [r["category"] for r in rows]
+        return c.count(C_GAP), c.count(C_GAP) + c.count(C_BOTH)
+
+    def key(r):
+        return (r["task_id"], r["sample_idx"])
+
+    (xnum, xden), (gnum, gden) = gap(exact), gap(ev)
+    rep.expect("C mbpp exact re-score reproduces the Phase C gap count", [xnum, xden], [c_mbpp["gap_num"], c_mbpp["gap_den"]])
+    rep.expect("C mbpp re-score rows pair up sample for sample", sorted(map(key, exact)), sorted(map(key, ev)))
+    moved = sum(a["category"] != b["category"] for a, b in zip(sorted(exact, key=key), sorted(ev, key=key)))
+    g_ci = wilson_interval(gnum, gden)
+    m = rec["by_policy"]["evalplus"]
+    rep.expect("C mbpp float-comparator gap numerator", gnum, m["gap_numer"])
+    rep.expect("C mbpp float-comparator gap denominator (visible-passers)", gden, m["gap_denom"])
+    rep.expect("C mbpp float-comparator gap rate", gnum / gden, m["gap_rate"]["point"])
+    rep.expect("C mbpp float-comparator gap rate Wilson CI", list(g_ci), [m["gap_rate"]["ci_lo"], m["gap_rate"]["ci_hi"]])
+    rep.expect("C mbpp completions the float comparator moves", moved, len(rec["changed_category"]))
+    rep.expect("C mbpp moved == exact count minus float count", moved, xnum - gnum)
+    return {"gap_num": gnum, "gap_den": gden, "gap_rate": gnum / gden, "gap_ci": g_ci, "moved": moved}
+
+
 # ---------------------------------------------------------------- Phase E: own-repo transfer set
 def phase_e(root, rep):
     reports = [_json(p) for p in sorted(glob.glob(str(root / ECORPUS / "reports" / "*.json")))]
@@ -245,7 +276,7 @@ def _bounded(phrase):
     return re.compile(r"(?<![\w.,$~+≥<])" + re.escape(phrase) + tail)
 
 
-def page_phrases(b, c, e):
+def page_phrases(b, c, e, cf):
     """Every derived number, formatted as SHOWCASE.md prints it."""
     he, mb, che, cmb = b["humaneval"], b["mbpp"], c["humaneval"], c["mbpp"]
     out = {}
@@ -263,29 +294,32 @@ def page_phrases(b, c, e):
     for ds, x in (("HumanEval", che), ("MBPP", cmb)):
         out[f"C {ds} pass@k visible"] = [pct(x["pass_k_visible"][0])]
         out[f"C {ds} gap rate"] = [pct(x["gap_rate"])]
+    out["C MBPP gap rate, EvalPlus float comparator"] = [pct(cf["gap_rate"])]
+    out["C MBPP float-comparator gap minus HumanEval gap"] = [f"{100 * (cf['gap_rate'] - che['gap_rate']):.1f}pp"]
     out["C k"] = [str(che["k"])] if che["k"] == cmb["k"] else []
     out["E admissible tasks"] = [str(e["admissible"])]
     return out
 
 
-def page_pairs(b, c):
+def page_pairs(b, c, cf):
     """HumanEval/MBPP values bound to their order on SHOWCASE.md, so a swapped pair fails."""
     he, mb, che, cmb = b["humaneval"], b["mbpp"], c["humaneval"], c["mbpp"]
     return [
         f"| {pct(he['visible'])} | {pct(mb['visible'])} |",
         f"| **{pp(he['gap_pooled'])}** | **{pp(mb['gap_pooled'])}** |",
         f"| {pct(che['pass_k_visible'][0])} | {pct(cmb['pass_k_visible'][0])} |",
-        f"| **{pct(che['gap_rate'])}** | **{pct(cmb['gap_rate'])}** |",
+        f"| **{pct(che['gap_rate'])}** | **{pct(cf['gap_rate'])}** (was {pct(cmb['gap_rate'])} under exact match;",
         f"{num(he['n_mutants'])} mutants / {he['n_tasks']}\ntasks on HumanEval; {num(mb['n_mutants'])} / {mb['n_tasks']} on MBPP",
         f"({he['survived_both']} / {mb['survived_both']})",
-        f"({signed(mb['gap_pooled'])} vs {signed(he['gap_pooled'])} mutation gap; "
-        f"{pct(cmb['gap_rate'])} vs {pct(che['gap_rate'])} model gap)",
+        f"The mutation gap is larger ({signed(mb['gap_pooled'])} vs {signed(he['gap_pooled'])}).",
+        f"The model gap is not shown: {pct(cf['gap_rate'])} vs {pct(che['gap_rate'])}, a",
+        f"was {pct(cmb['gap_rate'])} vs {pct(che['gap_rate'])} under exact match",
         f"{pct(he['leak_rate'])} (HumanEval) / {pct(mb['leak_rate'])} (MBPP)",
-        f"{pct(che['gap_rate'])} / {pct(cmb['gap_rate'])}",
+        f"{pct(che['gap_rate'])} / {pct(cf['gap_rate'])} (MBPP was {pct(cmb['gap_rate'])} under exact match;",
     ]
 
 
-def readme_phrases(b, c):
+def readme_phrases(b, c, cf):
     """The README Results table, which carries the intervals as well."""
     out = []
     he, mb, che, cmb = b["humaneval"], b["mbpp"], c["humaneval"], c["mbpp"]
@@ -301,7 +335,10 @@ def readme_phrases(b, c):
         row(f"**{signed(x['gap_pooled'])} pp** (task-mean {signed(x['gap_point'])}, "
             f"CI {signed(x['gap_ci'][0])} to {signed(x['gap_ci'][1])})" for x in (he, mb)),
         row(f"{pct(x['pass_k_visible'][0])} ({ci(*x['pass_k_visible'][1])})" for x in (che, cmb)),
-        row(f"**{pct(x['gap_rate'])}** ({x['gap_num']}/{x['gap_den']}, CI {ci(*x['gap_ci'])})" for x in (che, cmb)),
+        row([f"**{pct(che['gap_rate'])}** ({che['gap_num']}/{che['gap_den']}, CI {ci(*che['gap_ci'])})",
+             f"**{pct(cf['gap_rate'])}** ({cf['gap_num']}/{cf['gap_den']}, CI {ci(*cf['gap_ci'])}) under EvalPlus's float "
+             f"comparator; {pct(cmb['gap_rate'])} ({cmb['gap_num']}/{cmb['gap_den']}, CI {ci(*cmb['gap_ci'])}) under exact "
+             f"match, as first posted: {cf['moved']} of the {cmb['gap_num']} were last-digit float differences"]),
     ]
     return out
 
@@ -345,15 +382,16 @@ def run(root=ROOT, page=None, readme=None):
     split = _json(root / SPLIT)["datasets"]
     b = {ds: phase_b(root, ds, rep) for ds in ("humaneval", "mbpp")}
     c = {ds: phase_c(root, ds, rep, split, b[ds]["excluded"]) for ds in ("humaneval", "mbpp")}
+    cf = phase_c_float(root, rep, c["mbpp"])
     e = phase_e(root, rep)
     values = {"he_inputs": b["humaneval"]["mean_visible_inputs"], "he_mutated": b["humaneval"]["n_tasks_mutated"]}
     page = Path(page) if page else root / "SHOWCASE.md"
     ptext = page.read_text()
-    check_page(ptext, page_phrases(b, c, e), values, rep, root, page.name)
-    for p in page_pairs(b, c):
+    check_page(ptext, page_phrases(b, c, e, cf), values, rep, root, page.name)
+    for p in page_pairs(b, c, cf):
         (rep.ok if p in ptext else rep.fail)(f"{page.name}: HumanEval/MBPP order {p!r}")
     readme = Path(readme) if readme else root / "README.md"
     rtext = readme.read_text()
-    for p in readme_phrases(b, c):
+    for p in readme_phrases(b, c, cf):
         (rep.ok if p in rtext else rep.fail)(f"{readme.name} Results table: {p!r}")
-    return rep, {"phase_b": b, "phase_c": c, "phase_e": e}
+    return rep, {"phase_b": b, "phase_c": c, "phase_c_float": cf, "phase_e": e}
