@@ -6,7 +6,8 @@ rerun your evals myself? Everything needed to re-derive the numbers below is in 
 
 Lane `lab-rlvr-verifiers-env`. $0, CPU only, **no model loaded or called**. This is a grader audit of a public evaluation's reward,
 made from saved completions. The completions are Qwen2.5-Coder-1.5B's, from Phase C. Prediction committed first:
-`predictions/verifiers-env.md` (`9a933b2`).
+`predictions/verifiers-env.md` (`9a933b2` in the private lab's history; that commit is not in this repo, where the prediction and
+the results arrive in one commit, so the order cannot be checked here).
 Check: `PYTHONPATH=. .venv/bin/python scripts/check_verifiers_env.py` re-derives every number below from `rows-*.jsonl`.
 
 ## Plain words
@@ -83,7 +84,7 @@ nothing and files nothing.
 - **(A)** is `environments/rlvr_codegen/`. The reply is the last assistant message, read unstripped, then
   `rlvr.generate`'s indent repair and `truncate_completion`, then `rlvr.env.evaluate_code_policies` with both
   comparators. `vf-validate` gives 48/48 and 113/113 held-out valid (gold 1.0, untouched reply 0.0), and the
-  `vf-debug` prompt matches `prompt_sha256`. See `docs/probes/verifiers-env/gate.md`.
+  `vf-debug` prompt matches `prompt_sha256`. The gate log is `docs/probes/verifiers-env/gate.md` in the private lab; it is not in this repo.
 - **(B) HumanEval.** prime-envs `20ef7a4a` `HumanEvalTask.passed` is imported and run unmodified through a `vf.Trace`,
   on their own prompt and tests. A runtime adapter runs their `verify.py` inside `rlvr.sandbox`. One shim was needed,
   because the sandbox forbids signalling another process; it is in
@@ -97,7 +98,7 @@ nothing and files nothing.
   completion.
 - **Environment.** One virtualenv with verifiers 0.4.1, evalplus 0.3.1 (`--no-deps`), numpy 2.4.6 and
   human-eval 1.0.3. The lab venv's `pip freeze` was byte-identical before and after. All pins and upstream shas are in
-  `docs/probes/verifiers-env/env.txt`.
+  `docs/probes/verifiers-env/env.txt` in the private lab; that file is not in this repo.
 - `summary.json`'s derived sections were recomputed from the committed rows after the hand-grade cross-reference was added
   to `derive()`. Nothing was re-scored; the check recomputes the same function.
 
@@ -109,7 +110,8 @@ completions goes through the R4 adapter. The ruler is EvalPlus's extended suite.
 
 ## Proposed LESSONS row
 
-This repo has no LESSONS file; the publish item ports this row. The check verifies it character for character.
+This write-up was made in the private lab, which has no LESSONS file. In this repo the row is in `LESSONS.md`. The check verifies it
+character for character.
 
 | verifiers-env (our reward audit as a verifiers v1 environment; Prime Intellect's HumanEval/MBPP rewards on the same 1,610 saved completions), 2026-11-26 | (A) the port re-derives the committed counts exactly; (B) Prime Intellect's HumanEval reward 1.0 on 118-128 of 480, 13-17 (9-15%) of those fail EvalPlus; MBPP: >= 90 of 113 tasks map, their 1.0 set within 5% of our visible passers, partial credit on 8-20%, 8-16% of their 1.0s fail EvalPlus. Kills: (A) misses a count; (B) < 80% scorable (`predictions/verifiers-env.md`; origin {"kind": "repo", "url": "https://github.com/PrimeIntellect-ai/verifiers", "label": "operator 25 Nov 2026: a smaller version of Prime Intellect's own tooling; verifiers v1 (MIT, v0.4.1 of 3 Nov 2026) and prime-envs environments/code/humaneval (reward 1.0 iff the official tests pass), read 25 Nov"}) | (A) 480/480 and 1130/1130 rows identical to the committed scores: HumanEval 123 visible / 15 fail extended, MBPP 163 / 21 (EvalPlus comparator). (B) HumanEval 1.0 on 123/480, 15 fail EvalPlus (12.2%); it pays 15/15 of the visible-only passes (14 read wrong by hand). MBPP 113/113 map, 1.0 on 165 (2 beyond our visible passers), 23 fail EvalPlus (13.9%), partial 3.1%; it pays 21/21 of the visible-only passes (18 read wrong by hand) | **held** on 7 of 8 lines; **refuted**: MBPP partial credit 8-20%; neither kill fired | `results/verifiers-env-2026-11-26/README.md` |
 
@@ -128,7 +130,7 @@ A draft for the operator to file or not. **It has not been filed.** Target: `Pri
 >   those 15, read by hand against the prompt, are wrong programs (for example, unsorted "sorted unique" output).
 > - The reward pays all 15. This is expected, since the official tests are the only tests it runs. In RL it means the
 >   policy is paid for those programs, and the reward alone cannot show it.
-> - Re-derive: `python scripts/check_verifiers_env.py` in <our public lab, if the operator publishes it>, from the committed rows.
+> - Re-derive: `python scripts/check_verifiers_env.py` in [rlvr-lab](https://github.com/Michiel-DK/rlvr-lab), from the committed rows.
 >
 > **Proposal:** keep the reward as it is, and add the HumanEval+ extended pass as an `@vf.metric`, beside the reward and
 > never in it, so a run reports how much of its reward the extended suite contradicts. A metric (not a weight-0 reward)

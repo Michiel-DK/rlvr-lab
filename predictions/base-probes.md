@@ -90,7 +90,7 @@ direction, stop and audit the split before lane 03 trains on it.*
   split sizes; the split file itself is on `main`.
 - Hub API `mlx-community/Qwen2.5-Coder-{0.5B,1.5B}-bf16` — A, HTTP 200 on 2026-11-06; nothing
   downloaded.
-- Radar `rlvr-audit` rows (`repo-radar/mimir/VERDICTS.md`, read-only): *Audit Where Hacks Pay*
+- Radar `rlvr-audit` rows (`private-radar-repo/mimir/VERDICTS.md`, read-only): *Audit Where Hacks Pay*
   (2610.35716, CANDIDATE narrow, B) — the cheap verifier is unit tests, the gamed check; this lane
   measures how gamed it already is before training.
 - Qwen2.5-Coder base-model size ordering — F (memory). The prediction uses only the ratio.

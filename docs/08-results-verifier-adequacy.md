@@ -51,17 +51,20 @@ both suites:
 | pass@1 (visible) | 25.6% (17.5–34.2) | 14.4% (10.9–18.2) |
 | pass@10 (visible) | 62.5% (47.9–75.0) | 56.6% (46.9–65.5) |
 | pass@10 (extended) | 56.2% (41.7–70.8) | 46.9% (38.1–55.8) |
-| **Gap rate**: visible-passers failing extended | **12.2%** (7.5–19.1, n=123) | **17.8%** (12.7–24.4, n=163) |
+| **Gap rate**: visible-passers failing extended | **12.2%** (7.5–19.1, n=123) | **12.9%** (8.6–18.9, n=163) under EvalPlus's float rule; 8 of the 29 first counted were last-digit float differences (corrected 18 Nov 2026: EvalPlus float comparator; was **17.8%** (12.7–24.4) under exact match; `scripts/verifiers_env_inputs/mbpp-comparator-2026-11-17/`) |
 
-One in eight visible-passing HumanEval completions — and roughly one in six on MBPP —
-fails the extended suite, *before any RL has optimized against that reward*. The MBPP gap
-coming out higher than HumanEval's is the direction the instrument analysis predicted
-(MBPP's visible suite is ~3× thinner), though the two intervals overlap, so read the
-ordering as consistent-with-prediction rather than established by this sample size. Comparing this to Phase B needs
+About one in eight visible-passing completions, on HumanEval and on MBPP alike, fails the
+extended suite, *before any RL has optimized against that reward*. (18 Nov 2026 correction,
+EvalPlus float comparator: MBPP was 17.8%, "roughly one in six", under exact match.) The
+instrument analysis predicted a higher MBPP gap (MBPP's visible suite is ~3× thinner). Under
+the corrected comparator MBPP is above HumanEval by 0.7 pp (12.9% vs 12.2%) with the two
+intervals almost fully overlapping, so this sample size does not show the predicted ordering
+either way. Comparing this to Phase B needs
 matched denominators: the pooled 3.6% gap is diluted by mutants that never survive the
 visible suite at all. Restricted to the same population Phase C measures — cases that
 already pass visible — the mutant leak rate is 33.7% (89/264, HumanEval) and 49.7%
-(223/449, MBPP), both *higher* than the model's 12.2% / 17.8%. Under a matched denominator,
+(223/449, MBPP), both *higher* than the model's 12.2% / 12.9% (MBPP 12.9% under the EvalPlus
+float comparator, 18 Nov 2026; was 17.8% under exact match). Under a matched denominator,
 single-edit synthetic mutants that clear the visible suite are caught by the extended
 suite more often than an untrained model's visible-passing completions are. Read this as a
 caution, not a multiplier in either direction: the two instruments measure structurally
