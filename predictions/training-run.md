@@ -95,8 +95,8 @@ held-out gap rate rising above the top of its lane-02 CI at any checkpoint.
 - `results/phase-c-2026-08-15/` per-task records — A; the mixed-task counts come from them.
 - `docs/07` Phase D and kill criteria, `docs/08` "pre-registered baseline" paragraph — A.
 - `docs/CASES.md` on `origin/lab-shape-rederive` — A for the split sizes and exclusions.
-- `laptop-scheduler/queues/labs.json` lane 03 entry: `max_minutes` 600, GPU exclusive — A.
-- Radar rows (`repo-radar/mimir/VERDICTS.md`, read-only): *Audit Where Hacks Pay* 2610.35716
+- `private-scheduler-repo/queues/labs.json` lane 03 entry: `max_minutes` 600, GPU exclusive — A.
+- Radar rows (`private-radar-repo/mimir/VERDICTS.md`, read-only): *Audit Where Hacks Pay* 2610.35716
   (CANDIDATE narrow, B); Guided-RLVR 2610.37041, Flat-RLVR 2610.29281, Targeted Adaptive Replay
   2610.24236, Activation-Space Exploration 2610.27012 (all PARKED, B, reopen when "the one
   training run is scheduled"; this is that run, and none of them is used in it).

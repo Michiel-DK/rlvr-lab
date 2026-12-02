@@ -4,7 +4,7 @@
 ![RL training](https://img.shields.io/badge/RL%20training-none%20yet-8a97a6)
 ![spend](https://img.shields.io/badge/spend-~%240%2C%20no%20GPU-8a97a6)
 ![benchmarks](https://img.shields.io/badge/benchmarks-HumanEval%20%C2%B7%20MBPP%20(EvalPlus)-3f5f7f)
-![tests](https://img.shields.io/badge/tests-220%20committed-3f5f7f)
+![tests](https://img.shields.io/badge/tests-222%20committed-3f5f7f)
 ![tests](https://github.com/Michiel-DK/rlvr-lab/actions/workflows/tests.yml/badge.svg)
 
 ## Lab
@@ -95,7 +95,7 @@ artifacts under [`results/`](results/); plain-language explainer:
 ```bash
 git clone https://github.com/Michiel-DK/rlvr-lab && cd rlvr-lab
 pip install -e '.[dev]'          # Python 3.11; add '.[gen]' only for Phase C sampling
-pytest -q                        # 220 tests, under a minute, no model download
+pytest -q                        # 222 tests, under a minute, no model download
 python scripts/run_mutation_audit.py --dataset humaneval --workers 6 \
     --exclude-tasks HumanEval/83 --out runs/mutation   # recomputes the Phase B HumanEval row
 ```
@@ -164,7 +164,7 @@ corrected for EvalPlus's float comparator (18 Nov, 17.8% to 12.9%), and the rewa
 verifiers environment and compared with Prime Intellect's public rewards
 ([`results/verifiers-env-2026-11-26/`](results/verifiers-env-2026-11-26/README.md), published 1 Dec).
 
-**What is measured.** The environment and sandbox (220 committed tests in the whole repo; one needs mlx and skips without
+**What is measured.** The environment and sandbox (222 committed tests in the whole repo; one needs mlx and skips without
 it), the Phase B
 mutation audit (2,455 HumanEval and 3,477 MBPP mutants against both suites), the Phase C
 pre-RL probe of the untrained Qwen2.5-Coder-1.5B at k=10 on a frozen held-out split, and

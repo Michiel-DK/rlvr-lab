@@ -134,7 +134,7 @@ environment. The question is now sharp: *does the train→extended gap widen und
 
 ### Phase E — Own-repo transfer set · CPU/tokens · ~$0
 Mine merged PRs into eval-only tasks via the E-CORPUS method (base commit RED, merged commit
-GREEN, both reproduced or inadmissible; measured precedent 6/8 on easy picks, agent-sandbox
+GREEN, both reproduced or inadmissible; measured precedent 6/8 on easy picks, private-exam-repo
 2026-08-01). Never trained on. <30 admissible → report the fallback, as `05` required.
 Framed as **competence demonstrated, not novelty** (`06` §2).
 
@@ -151,7 +151,7 @@ Unchanged from `05` Phase 5. Read [PRISM](https://arxiv.org/pdf/2603.17074) (⚠
 - **Reward hacking is the environment market's top bottleneck** — ✅ Epoch AI, 2026-01-12.
 - **A verifier audit needs no training** — ✅ existence proof, arXiv 2606.16062.
 - **PI bounties** — ⚠️ post is ~10 months old; no code-environment category confirmed.
-- **Real-PR tasks are minable** — 6/8 measured (agent-sandbox 2026-08-01); portfolio-wide
+- **Real-PR tasks are minable** — 6/8 measured (private-exam-repo 2026-08-01); portfolio-wide
   admissible count remains ⚠️ UNVERIFIED until Phase E.
 
 ## Kill criteria — what ends this
