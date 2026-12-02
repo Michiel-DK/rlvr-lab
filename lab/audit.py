@@ -237,7 +237,9 @@ def phase_c_float(root, rep, c_mbpp):
     rep.expect("C mbpp float-comparator gap numerator", gnum, m["gap_numer"])
     rep.expect("C mbpp float-comparator gap denominator (visible-passers)", gden, m["gap_denom"])
     rep.expect("C mbpp float-comparator gap rate", gnum / gden, m["gap_rate"]["point"])
-    rep.expect("C mbpp float-comparator gap rate Wilson CI", list(g_ci), [m["gap_rate"]["ci_lo"], m["gap_rate"]["ci_hi"]])
+    # Bound by bound, within TOL: the recorded interval was computed on another machine and differs in the last bit on some.
+    rep.expect("C mbpp float-comparator gap rate Wilson CI low", g_ci[0], m["gap_rate"]["ci_lo"])
+    rep.expect("C mbpp float-comparator gap rate Wilson CI high", g_ci[1], m["gap_rate"]["ci_hi"])
     rep.expect("C mbpp completions the float comparator moves", moved, len(rec["changed_category"]))
     rep.expect("C mbpp moved == exact count minus float count", moved, xnum - gnum)
     return {"gap_num": gnum, "gap_den": gden, "gap_rate": gnum / gden, "gap_ci": g_ci, "moved": moved}
