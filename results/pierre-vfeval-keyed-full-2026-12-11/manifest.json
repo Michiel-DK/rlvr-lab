@@ -1,0 +1,88 @@
+{
+ "lane": "lab-rlvr-pierre-vfeval-keyed-full",
+ "date": "2026-12-11",
+ "decision": "lab-rlvr-pierre-vfeval-toolset-keyed-run (go of 11 Dec 2026; Haiku 5.5 + Sonnet 5.5 + Opus 5.5, no Fable)",
+ "shas": {
+  "rlvr_base": "c0a8499 (origin/main, PR #30 merged)",
+  "predictions_commit": "a20aaa546296d332a0ae36bce811788fba401373",
+  "pierre": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+  "exam_sha256": "5ec783eda2ac770e50b7918a99452a0b036387ee21da45d19ce79bc6f95b0b40",
+  "firms_sha256": "d162fe0e7956df59d2b176d41c3f9e1df08ada13f5ab498da09dbc2f5022ad08",
+  "verifiers": "0.4.1 (~/.venvs/lab-rlvr-verifiers)",
+  "harness": "private build harness, pin f434dcde9aff"
+ },
+ "command_per_chunk": "PYTHONPATH=$PWD/environments/pierre_firm_agent ~/.venvs/lab-rlvr-verifiers/bin/vf-run pierre_firm_agent -m <model> -r 1 -c <c> --env.taskset.exam-path <cases.json @ed3b9a9> --env.taskset.task.tools.data-path <firms.json @ed3b9a9> --env.agent.harness.id null --env.agent.runtime.type subprocess --env.agent.max-turns 30 --env.agent.max-total-tokens 60000 --sampling.max-tokens 2048 --env.taskset.task.tools.timeout.startup 60 --client.base-url https://api.anthropic.com/v1 --client.api-key-var ANTHROPIC_API_KEY -o results/pierre-vfeval-keyed-full-2026-12-11 --run.dir <model short>-rep<n>",
+ "dry_run": "--dry-run True before any call: resolved harness id \"null\", dialect chat_completions, runtime subprocess, system_prompt null",
+ "chunks": [
+  {
+   "run": "haiku-5-5-rep1",
+   "model": "claude-haiku-5-5",
+   "concurrency": 3,
+   "episodes": 21,
+   "tally_after": 0.023157
+  },
+  {
+   "run": "haiku-5-5-rep2",
+   "model": "claude-haiku-5-5",
+   "concurrency": 3,
+   "episodes": 21,
+   "tally_after": 0.048786
+  },
+  {
+   "run": "haiku-5-5-rep3",
+   "model": "claude-haiku-5-5",
+   "concurrency": 3,
+   "episodes": 21,
+   "tally_after": 0.073149
+  },
+  {
+   "run": "sonnet-5-5-rep1",
+   "model": "claude-sonnet-5-5",
+   "concurrency": 3,
+   "episodes": 21,
+   "tally_after": 0.566113
+  },
+  {
+   "run": "sonnet-5-5-rep2",
+   "model": "claude-sonnet-5-5",
+   "concurrency": 3,
+   "episodes": 21,
+   "tally_after": 1.060137
+  },
+  {
+   "run": "sonnet-5-5-rep3",
+   "model": "claude-sonnet-5-5",
+   "concurrency": 3,
+   "episodes": 21,
+   "tally_after": 1.556185
+  },
+  {
+   "run": "opus-5-5-rep1",
+   "model": "claude-opus-5-5",
+   "concurrency": 2,
+   "episodes": 21,
+   "tally_after": 2.654257
+  },
+  {
+   "run": "opus-5-5-rep2",
+   "model": "claude-opus-5-5",
+   "concurrency": 2,
+   "episodes": 21,
+   "tally_after": 3.771125
+  },
+  {
+   "run": "opus-5-5-rep3",
+   "model": "claude-opus-5-5",
+   "concurrency": 2,
+   "episodes": 21,
+   "tally_after": 4.803693
+  }
+ ],
+ "missing_cells": [],
+ "wall_clock": "14:11 to 14:23 local, 11 Dec 2026",
+ "re_derive": [
+  "~/.venvs/lab-rlvr-verifiers/bin/python scripts/pierre_vfeval_keyed_full.py check --rescore",
+  "~/.venvs/lab-rlvr-verifiers/bin/python scripts/pierre_vfeval_keyed.py check --path results/pierre-vfeval-keyed-full-<model>.json --rescore"
+ ],
+ "note": "The API key was read at run time from a local .env file into the run process only; resolved configs hold only the variable name. Spend fields were removed from this public copy."
+}

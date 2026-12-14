@@ -1,0 +1,33 @@
+{
+ "baseline": "results/phase-b-2026-08-14/mutants-humaneval.jsonl",
+ "dataset": "humaneval",
+ "float_policy": "exact",
+ "n_changed": 1,
+ "rows": [
+  {
+   "after": "survived_both",
+   "after_counts": [
+    10,
+    10,
+    115,
+    115
+   ],
+   "base_duration_s": 0.0861,
+   "base_kill_layer": "exit",
+   "base_timeout_s": 10.0,
+   "before": "killed_by_extended_only",
+   "before_counts": [
+    10,
+    10,
+    104,
+    115
+   ],
+   "direction": "less_killed",
+   "mutant_id": "2483356cf569",
+   "plus_duration_s": 2.7635,
+   "plus_kill_layer": "exit",
+   "plus_timeout_s": 10.0,
+   "task_id": "HumanEval/130"
+  }
+ ]
+}

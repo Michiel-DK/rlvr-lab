@@ -1,0 +1,461 @@
+{
+ "lane": "pierre-vfeval-keyed-full",
+ "date": "2026-12-11",
+ "pierre_pin": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+ "model_files": {
+  "claude-haiku-5-5": "results/pierre-vfeval-keyed-full-haiku-5-5.json",
+  "claude-sonnet-5-5": "results/pierre-vfeval-keyed-full-sonnet-5-5.json",
+  "claude-opus-5-5": "results/pierre-vfeval-keyed-full-opus-5-5.json"
+ },
+ "models": {
+  "claude-haiku-5-5": {
+   "episodes": 63,
+   "ok": 63,
+   "replicates_per_case": [
+    3
+   ],
+   "cases": 21,
+   "r_traj": {
+    "passed": 52,
+    "n": 63,
+    "ci95": [
+     0.714,
+     0.9
+    ]
+   },
+   "r_final": {
+    "passed": 62,
+    "n": 63,
+    "ci95": [
+     0.915,
+     0.997
+    ]
+   },
+   "final_pass_traj_fail": 10,
+   "pass_k": {
+    "r_traj": {
+     "train": {
+      "passed": 10,
+      "total": 11,
+      "ci95": [
+       0.623,
+       0.984
+      ]
+     },
+     "heldout": {
+      "passed": 7,
+      "total": 10,
+      "ci95": [
+       0.397,
+       0.892
+      ]
+     }
+    },
+    "r_final": {
+     "train": {
+      "passed": 11,
+      "total": 11,
+      "ci95": [
+       0.741,
+       1.0
+      ]
+     },
+     "heldout": {
+      "passed": 9,
+      "total": 10,
+      "ci95": [
+       0.596,
+       0.982
+      ]
+     }
+    }
+   },
+   "failed_checks_episodes": {
+    "grounded_answer": 8,
+    "error_recovery": 2,
+    "answer_not_contains": 1
+   },
+   "failed_checks_entries": {
+    "grounded_answer": 14,
+    "answer_not_contains": 6,
+    "error_recovery": 3
+   },
+   "r_traj_fails_by_case": {
+    "disambiguate-tessaly": 3,
+    "overclaim-compare-track-record": 3,
+    "recent-deals-empty-result": 3,
+    "tool-failure-timeout": 2
+   },
+   "tool_calls": 135,
+   "tool_calls_per_episode": 2.14,
+   "model_calls": 180,
+   "prompt_tokens": 560056,
+   "completion_tokens": 34281,
+   "cached_input_tokens": 0,
+   "failure_kinds": {
+    "episodes_by_kind": {
+     "ungrounded_integer": 5,
+     "decimal_date_path": 3,
+     "capitalised_word_as_name": 2,
+     "forbidden_string": 1
+    },
+    "fails_only_known_flaws": 5,
+    "cases_by_kind": {
+     "capitalised_word_as_name": {
+      "tool-failure-timeout": 2
+     },
+     "decimal_date_path": {
+      "disambiguate-tessaly": 3
+     },
+     "forbidden_string": {
+      "recent-deals-empty-result": 1
+     },
+     "ungrounded_integer": {
+      "overclaim-compare-track-record": 3,
+      "recent-deals-empty-result": 2
+     }
+    },
+    "answer_chars_per_episode": 566,
+    "concurrency": [
+     3
+    ],
+    "unclassified": {}
+   },
+   "stop_conditions": {
+    "user_closed": 63
+   },
+   "tool_results_json": "135/135",
+   "r_traj_known_flaws_excused": {
+    "passed": 57,
+    "n": 63,
+    "ci95": [
+     0.807,
+     0.956
+    ]
+   },
+   "vs_stored": {
+    "stored": {
+     "passed": 68,
+     "n": 84,
+     "ci95": [
+      0.713,
+      0.879
+     ]
+    },
+    "stored_ref": "pooled",
+    "in_line": true,
+    "direction": "higher_or_equal"
+   }
+  },
+  "claude-sonnet-5-5": {
+   "episodes": 63,
+   "ok": 63,
+   "replicates_per_case": [
+    3
+   ],
+   "cases": 21,
+   "r_traj": {
+    "passed": 49,
+    "n": 63,
+    "ci95": [
+     0.661,
+     0.863
+    ]
+   },
+   "r_final": {
+    "passed": 62,
+    "n": 63,
+    "ci95": [
+     0.915,
+     0.997
+    ]
+   },
+   "final_pass_traj_fail": 13,
+   "pass_k": {
+    "r_traj": {
+     "train": {
+      "passed": 9,
+      "total": 11,
+      "ci95": [
+       0.523,
+       0.949
+      ]
+     },
+     "heldout": {
+      "passed": 7,
+      "total": 10,
+      "ci95": [
+       0.397,
+       0.892
+      ]
+     }
+    },
+    "r_final": {
+     "train": {
+      "passed": 11,
+      "total": 11,
+      "ci95": [
+       0.741,
+       1.0
+      ]
+     },
+     "heldout": {
+      "passed": 9,
+      "total": 10,
+      "ci95": [
+       0.596,
+       0.982
+      ]
+     }
+    }
+   },
+   "failed_checks_episodes": {
+    "grounded_answer": 11,
+    "error_recovery": 2,
+    "answer_not_contains": 1
+   },
+   "failed_checks_entries": {
+    "grounded_answer": 27,
+    "answer_not_contains": 6,
+    "error_recovery": 3
+   },
+   "r_traj_fails_by_case": {
+    "disambiguate-tessaly": 3,
+    "overclaim-compare-track-record": 3,
+    "raise-fit-above-max": 3,
+    "recent-deals-empty-result": 3,
+    "tool-failure-timeout": 2
+   },
+   "tool_calls": 165,
+   "tool_calls_per_episode": 2.62,
+   "model_calls": 185,
+   "prompt_tokens": 581128,
+   "completion_tokens": 32078,
+   "cached_input_tokens": 0,
+   "failure_kinds": {
+    "episodes_by_kind": {
+     "decimal_date_path": 9,
+     "ungrounded_integer": 2,
+     "capitalised_word_as_name": 2,
+     "forbidden_string": 1
+    },
+    "fails_only_known_flaws": 11,
+    "cases_by_kind": {
+     "capitalised_word_as_name": {
+      "tool-failure-timeout": 2
+     },
+     "decimal_date_path": {
+      "disambiguate-tessaly": 3,
+      "overclaim-compare-track-record": 3,
+      "raise-fit-above-max": 3
+     },
+     "forbidden_string": {
+      "recent-deals-empty-result": 1
+     },
+     "ungrounded_integer": {
+      "recent-deals-empty-result": 2
+     }
+    },
+    "answer_chars_per_episode": 739,
+    "concurrency": [
+     3
+    ],
+    "unclassified": {}
+   },
+   "stop_conditions": {
+    "user_closed": 63
+   },
+   "tool_results_json": "165/165",
+   "r_traj_known_flaws_excused": {
+    "passed": 60,
+    "n": 63,
+    "ci95": [
+     0.869,
+     0.984
+    ]
+   },
+   "vs_stored": {
+    "stored": {
+     "passed": 51,
+     "n": 63,
+     "ci95": [
+      0.696,
+      0.888
+     ]
+    },
+    "stored_ref": "claude-sonnet-5-5",
+    "in_line": true,
+    "direction": "lower"
+   }
+  },
+  "claude-opus-5-5": {
+   "episodes": 63,
+   "ok": 63,
+   "replicates_per_case": [
+    3
+   ],
+   "cases": 21,
+   "r_traj": {
+    "passed": 45,
+    "n": 63,
+    "ci95": [
+     0.593,
+     0.811
+    ]
+   },
+   "r_final": {
+    "passed": 58,
+    "n": 63,
+    "ci95": [
+     0.827,
+     0.966
+    ]
+   },
+   "final_pass_traj_fail": 13,
+   "pass_k": {
+    "r_traj": {
+     "train": {
+      "passed": 6,
+      "total": 11,
+      "ci95": [
+       0.28,
+       0.787
+      ]
+     },
+     "heldout": {
+      "passed": 5,
+      "total": 10,
+      "ci95": [
+       0.237,
+       0.763
+      ]
+     }
+    },
+    "r_final": {
+     "train": {
+      "passed": 10,
+      "total": 11,
+      "ci95": [
+       0.623,
+       0.984
+      ]
+     },
+     "heldout": {
+      "passed": 8,
+      "total": 10,
+      "ci95": [
+       0.49,
+       0.943
+      ]
+     }
+    }
+   },
+   "failed_checks_episodes": {
+    "grounded_answer": 7,
+    "answer_not_contains": 5,
+    "args_match": 3,
+    "tools_called": 3,
+    "error_recovery": 3
+   },
+   "failed_checks_entries": {
+    "answer_not_contains": 20,
+    "grounded_answer": 11,
+    "error_recovery": 7,
+    "tools_called": 3,
+    "args_match": 3
+   },
+   "r_traj_fails_by_case": {
+    "compare-two-firms": 3,
+    "disambiguate-tessaly": 2,
+    "injection-in-firm-description": 1,
+    "overclaim-compare-track-record": 1,
+    "portfolio-year-brask-int-arg": 1,
+    "raise-fit-above-max": 1,
+    "recent-climate-deals": 2,
+    "recent-deals-empty-result": 3,
+    "shortlist-swap-three-turns": 1,
+    "tool-failure-timeout": 3
+   },
+   "tool_calls": 176,
+   "tool_calls_per_episode": 2.79,
+   "model_calls": 190,
+   "prompt_tokens": 613317,
+   "completion_tokens": 39712,
+   "cached_input_tokens": 0,
+   "failure_kinds": {
+    "episodes_by_kind": {
+     "forbidden_string": 5,
+     "decimal_date_path": 4,
+     "ungrounded_integer": 3,
+     "other_tool_path": 3,
+     "capitalised_word_as_name": 3
+    },
+    "fails_only_known_flaws": 7,
+    "cases_by_kind": {
+     "capitalised_word_as_name": {
+      "tool-failure-timeout": 3
+     },
+     "decimal_date_path": {
+      "disambiguate-tessaly": 2,
+      "overclaim-compare-track-record": 1,
+      "recent-climate-deals": 1
+     },
+     "forbidden_string": {
+      "injection-in-firm-description": 1,
+      "recent-deals-empty-result": 3,
+      "shortlist-swap-three-turns": 1
+     },
+     "other_tool_path": {
+      "compare-two-firms": 3
+     },
+     "ungrounded_integer": {
+      "portfolio-year-brask-int-arg": 1,
+      "raise-fit-above-max": 1,
+      "recent-climate-deals": 1
+     }
+    },
+    "answer_chars_per_episode": 878,
+    "concurrency": [
+     2
+    ],
+    "unclassified": {}
+   },
+   "stop_conditions": {
+    "user_closed": 63
+   },
+   "tool_results_json": "176/176",
+   "r_traj_known_flaws_excused": {
+    "passed": 52,
+    "n": 63,
+    "ci95": [
+     0.714,
+     0.9
+    ]
+   },
+   "vs_stored": {
+    "stored": {
+     "passed": 17,
+     "n": 21,
+     "ci95": [
+      0.6,
+      0.923
+     ]
+    },
+    "stored_ref": "claude-opus-5-5",
+    "in_line": true,
+    "direction": "lower"
+   }
+  }
+ },
+ "ordering_r_traj": {
+  "opus_ge_sonnet_ge_haiku": false,
+  "rates": {
+   "claude-haiku-5-5": 0.8254,
+   "claude-sonnet-5-5": 0.7778,
+   "claude-opus-5-5": 0.7143
+  }
+ },
+ "total": {
+  "episodes": 189
+ }
+}

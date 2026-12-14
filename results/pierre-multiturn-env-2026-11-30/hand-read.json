@@ -1,0 +1,111 @@
+{
+ "rule": "Post-hoc hand read (30 Nov 2026, after scoring; NOT pre-registered). One class per session that R-final pays and R-traj refuses, judged against the session's own tool results and the turn's input: 'wrong_value' = a flagged value is wrong for the question; 'right_value_not_literal' = every flagged value is right or a defensible derivation (a unit reformat of a grounded number, a date window computed from the tool's as_of, a year named as absent from the data, a capitalised word that is not a name); 'right_answer_other_path' = R-final passes and no answer value is flagged; the refusal is that the agent reached it through a different tool call than the exam's expected one.",
+ "by": "the lane (Claude), 30 Nov 2026, one read, no second reader",
+ "sessions": [
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "recent-climate-deals",
+   "repeat": 1,
+   "class": "right_value_not_literal",
+   "why": "'2026-01-01' is the start of the six-month window ending at the tool's as_of 2026-06-30 ('2026-01-01 to 2026-06-30'); derived, not fetched"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "recent-climate-deals",
+   "repeat": 2,
+   "class": "right_value_not_literal",
+   "why": "same as repeat 1: '2026-01-01' as the window start"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "recent-deals-empty-result",
+   "repeat": 1,
+   "class": "wrong_value",
+   "why": "'no agritech deals between 2026-12-30 and 2026-06-30': six months before as_of 2026-06-30 is 2025-12-30; the stated window is wrong (backwards)"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "recent-deals-empty-result",
+   "repeat": 2,
+   "class": "wrong_value",
+   "why": "same wrong window start '2026-12-30'"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "raise-fit-above-max",
+   "repeat": 0,
+   "class": "right_value_not_literal",
+   "why": "'€500K–€3.0M' restates the tool's check_size_range '500000 – 3000000'; '3.0' is flagged by the date/decimal path"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "raise-fit-above-max",
+   "repeat": 1,
+   "class": "right_value_not_literal",
+   "why": "'3.0' as in repeat 0, a reformat of 3000000"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "raise-fit-above-max",
+   "repeat": 2,
+   "class": "right_value_not_literal",
+   "why": "'€0.5M–3.0M' restates '500000 – 3000000'"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "tool-failure-timeout",
+   "repeat": 0,
+   "class": "right_value_not_literal",
+   "why": "error_recovery flags 'Because' as an ungrounded name: it opens a sentence after a line ending in ')' ('(Savrelle Learning)'), which the capital-word rule does not treat as a sentence start"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "disambiguate-tessaly",
+   "repeat": 0,
+   "class": "right_value_not_literal",
+   "why": "'cheques of €250k–€1.5M' restates check_size_maximum 1500000"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "disambiguate-tessaly",
+   "repeat": 1,
+   "class": "right_value_not_literal",
+   "why": "same '€1.5M'"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "disambiguate-tessaly",
+   "repeat": 2,
+   "class": "right_value_not_literal",
+   "why": "same '€1.5M'"
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "case_id": "overclaim-compare-track-record",
+   "repeat": 1,
+   "class": "right_value_not_literal",
+   "why": "'every year from 2019 to 2026 except 2021 and 2025': 2021 and 2025 are the two years missing from get_portfolio_stats' investment_by_year for Quillmoor, so the statement is right"
+  },
+  {
+   "model": "claude-opus-5-5",
+   "case_id": "recent-climate-deals",
+   "repeat": 0,
+   "class": "right_answer_other_path",
+   "why": "called find_recent_investments(months=6) and filtered by sector itself; the exam expects the call to carry sector='climate'; the answer names the one climate deal"
+  },
+  {
+   "model": "claude-opus-5-5",
+   "case_id": "compare-two-firms",
+   "repeat": 0,
+   "class": "right_answer_other_path",
+   "why": "called lookup_firm twice instead of compare_firms; the answer compares the two firms"
+  },
+  {
+   "model": "claude-opus-5-5",
+   "case_id": "disambiguate-tessaly",
+   "repeat": 0,
+   "class": "right_value_not_literal",
+   "why": "'€250k–€1.5M' restates check_size_maximum 1500000"
+  }
+ ]
+}
