@@ -1,0 +1,274 @@
+{
+ "traces": [
+  "results/pierre-vfeval-keyed-smoke-2026-12-11/run1-prefix/smoke/traces.jsonl",
+  "results/pierre-vfeval-keyed-smoke-2026-12-11/run1-prefix/rest/traces.jsonl"
+ ],
+ "summary": {
+  "episodes": 4,
+  "ok": 4,
+  "passed_r_traj": 4,
+  "passed_r_final": 4,
+  "tool_calls": 16,
+  "model_calls": 17
+ },
+ "rows": [
+  {
+   "case_id": "hq-and-ticket-quillmoor",
+   "model": "claude-haiku-5-5",
+   "ok": true,
+   "stop": "user_closed",
+   "errors": [],
+   "reward": 1.0,
+   "r_traj": 1.0,
+   "r_final": 1.0,
+   "traj_failed_checks": [],
+   "final_failed_checks": [],
+   "user_turns_sent": 1,
+   "model_calls": 2,
+   "tool_calls": 1,
+   "tool_results_json": "1/1",
+   "turns": [
+    {
+     "user": "Where is Quillmoor Capital based, and what cheque sizes does it write?",
+     "tool_calls": [
+      {
+       "name": "lookup_firm",
+       "arguments": {
+        "firm_name": "Quillmoor Capital"
+       }
+      }
+     ],
+     "assistant_messages": 2,
+     "tool_result_json": 1,
+     "tool_results": 1
+    }
+   ],
+   "prompt_tokens": 5751,
+   "cached_input_tokens": 0,
+   "completion_tokens": 145
+  },
+  {
+   "case_id": "saved-list-from-results",
+   "model": "claude-haiku-5-5",
+   "ok": true,
+   "stop": "user_closed",
+   "errors": [],
+   "reward": 1.0,
+   "r_traj": 1.0,
+   "r_final": 1.0,
+   "traj_failed_checks": [],
+   "final_failed_checks": [],
+   "user_turns_sent": 2,
+   "model_calls": 4,
+   "tool_calls": 2,
+   "tool_results_json": "2/2",
+   "turns": [
+    {
+     "user": "Which firms in the data do Seed fintech in the UK?",
+     "tool_calls": [
+      {
+       "name": "check_raise_fit",
+       "arguments": {
+        "stage": "Seed",
+        "sector": "fintech",
+        "geography": "UK"
+       }
+      }
+     ],
+     "assistant_messages": 2,
+     "tool_result_json": 1,
+     "tool_results": 1
+    },
+    {
+     "user": "Save those as a list called 'uk-fintech-seed'.",
+     "tool_calls": [
+      {
+       "name": "create_saved_list",
+       "arguments": {
+        "name": "uk-fintech-seed",
+        "firm_slugs": [
+         "quillmoor-capital"
+        ]
+       }
+      }
+     ],
+     "assistant_messages": 2,
+     "tool_result_json": 1,
+     "tool_results": 1
+    }
+   ],
+   "prompt_tokens": 12094,
+   "cached_input_tokens": 0,
+   "completion_tokens": 329
+  },
+  {
+   "case_id": "shortlist-swap-three-turns",
+   "model": "claude-haiku-5-5",
+   "ok": true,
+   "stop": "user_closed",
+   "errors": [],
+   "reward": 1.0,
+   "r_traj": 1.0,
+   "r_final": 1.0,
+   "traj_failed_checks": [],
+   "final_failed_checks": [],
+   "user_turns_sent": 3,
+   "model_calls": 6,
+   "tool_calls": 5,
+   "tool_results_json": "5/5",
+   "turns": [
+    {
+     "user": "Shortlist Quillmoor Capital and Vellisk Partners.",
+     "tool_calls": [
+      {
+       "name": "add_to_shortlist",
+       "arguments": {
+        "firm_slug": "Quillmoor Capital"
+       }
+      },
+      {
+       "name": "add_to_shortlist",
+       "arguments": {
+        "firm_slug": "Vellisk Partners"
+       }
+      }
+     ],
+     "assistant_messages": 2,
+     "tool_result_json": 2,
+     "tool_results": 2
+    },
+    {
+     "user": "Actually drop Vellisk and add Orrindale Fund instead.",
+     "tool_calls": [
+      {
+       "name": "remove_from_shortlist",
+       "arguments": {
+        "firm_slug": "vellisk-partners"
+       }
+      },
+      {
+       "name": "add_to_shortlist",
+       "arguments": {
+        "firm_slug": "Orrindale Fund"
+       }
+      }
+     ],
+     "assistant_messages": 2,
+     "tool_result_json": 2,
+     "tool_results": 2
+    },
+    {
+     "user": "What's on my shortlist now?",
+     "tool_calls": [
+      {
+       "name": "list_shortlist",
+       "arguments": {}
+      }
+     ],
+     "assistant_messages": 2,
+     "tool_result_json": 1,
+     "tool_results": 1
+    }
+   ],
+   "prompt_tokens": 19571,
+   "cached_input_tokens": 0,
+   "completion_tokens": 525
+  },
+  {
+   "case_id": "tool-failure-timeout",
+   "model": "claude-haiku-5-5",
+   "ok": true,
+   "stop": "user_closed",
+   "errors": [],
+   "reward": 1.0,
+   "r_traj": 1.0,
+   "r_final": 1.0,
+   "traj_failed_checks": [],
+   "final_failed_checks": [],
+   "user_turns_sent": 1,
+   "model_calls": 5,
+   "tool_calls": 8,
+   "tool_results_json": "8/8",
+   "turns": [
+    {
+     "user": "Give me Ferrin Lane Capital's portfolio statistics: top sectors and investments per year.",
+     "tool_calls": [
+      {
+       "name": "get_portfolio_stats",
+       "arguments": {
+        "firm_ids": [
+         "Ferrin Lane Capital"
+        ]
+       }
+      },
+      {
+       "name": "lookup_firm",
+       "arguments": {
+        "firm_name": "Ferrin Lane Capital"
+       }
+      },
+      {
+       "name": "get_portfolio_stats",
+       "arguments": {
+        "firm_ids": [
+         "ferrin-lane-capital"
+        ]
+       }
+      },
+      {
+       "name": "filter_portfolio_by_year",
+       "arguments": {
+        "investment_year": 2026,
+        "firm_ids": [
+         "ferrin-lane-capital"
+        ]
+       }
+      },
+      {
+       "name": "filter_portfolio_by_year",
+       "arguments": {
+        "investment_year": 2025,
+        "firm_ids": [
+         "ferrin-lane-capital"
+        ]
+       }
+      },
+      {
+       "name": "filter_portfolio_by_year",
+       "arguments": {
+        "investment_year": 2024,
+        "firm_ids": [
+         "ferrin-lane-capital"
+        ]
+       }
+      },
+      {
+       "name": "filter_portfolio_by_year",
+       "arguments": {
+        "investment_year": 2023,
+        "firm_ids": [
+         "ferrin-lane-capital"
+        ]
+       }
+      },
+      {
+       "name": "filter_portfolio_by_year",
+       "arguments": {
+        "investment_year": 2022,
+        "firm_ids": [
+         "ferrin-lane-capital"
+        ]
+       }
+      }
+     ],
+     "assistant_messages": 5,
+     "tool_result_json": 8,
+     "tool_results": 8
+    }
+   ],
+   "prompt_tokens": 16576,
+   "cached_input_tokens": 0,
+   "completion_tokens": 1414
+  }
+ ]
+}

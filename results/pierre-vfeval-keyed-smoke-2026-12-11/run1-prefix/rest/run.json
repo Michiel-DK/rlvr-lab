@@ -1,0 +1,135 @@
+{
+  "env": {
+    "taskset": {
+      "task": {
+        "judges": [],
+        "stops": {},
+        "metrics": {},
+        "rewards": {},
+        "rubric": "traj",
+        "tools": {
+          "runtime": {
+            "type": "subprocess"
+          },
+          "url": null,
+          "timeout": {
+            "startup": 60.0
+          },
+          "colocated": false,
+          "service": null,
+          "data_path": "/tmp/pvk-nUuj/firms.json",
+          "data_sha256": "d162fe0e7956df59d2b176d41c3f9e1df08ada13f5ab498da09dbc2f5022ad08"
+        }
+      },
+      "system_prompt": null,
+      "id": "pierre_firm_agent",
+      "exam_path": "/tmp/pvk-nUuj/cases.json",
+      "exam_sha256": "5ec783eda2ac770e50b7918a99452a0b036387ee21da45d19ce79bc6f95b0b40",
+      "split": "all"
+    },
+    "timeout": {
+      "episode": null,
+      "finalize": null
+    },
+    "retries": {
+      "max_retries": 0,
+      "rules": []
+    },
+    "max_concurrent_agents": 1,
+    "interception": {
+      "type": "elastic",
+      "multiplex": 32
+    },
+    "id": "",
+    "agent": {
+      "harness": {
+        "id": "null",
+        "env": {},
+        "forward_env": [],
+        "mcp_header_env": {},
+        "tool_timeout": 600.0,
+        "disabled_tools": null,
+        "dialect": "chat_completions",
+        "skills": [],
+        "compaction": null
+      },
+      "runtime": {
+        "type": "subprocess"
+      },
+      "scoring": {},
+      "deployment": {
+        "mode": "colocated",
+        "trust_compose": false
+      },
+      "model": null,
+      "client": null,
+      "sampling": null,
+      "max_turns": 30,
+      "max_input_tokens": null,
+      "max_output_tokens": null,
+      "max_total_tokens": 60000,
+      "max_turn_tokens": null,
+      "timeout": {
+        "setup": null,
+        "rollout": null,
+        "finalize": null,
+        "scoring": null
+      },
+      "retries": {
+        "max_retries": 0,
+        "rules": []
+      },
+      "network_notice": true
+    }
+  },
+  "run": {
+    "name": "pierre_firm_agent--claude-haiku-5-5--null--52afcd05",
+    "dir": "rest1"
+  },
+  "model": "claude-haiku-5-5",
+  "client": {
+    "base_url": "https://api.anthropic.com/v1",
+    "api_key_var": "ANTHROPIC_API_KEY",
+    "headers": {},
+    "headers_from_env": {},
+    "timeout": {
+      "connect": 30.0,
+      "read": null,
+      "write": null,
+      "pool": null
+    },
+    "type": "eval"
+  },
+  "sampling": {
+    "temperature": null,
+    "top_p": null,
+    "reasoning_effort": null,
+    "max_tokens": 2048
+  },
+  "select": {
+    "include": {
+      "idx": [],
+      "ids": [
+        "hq-and-ticket-quillmoor",
+        "tool-failure-timeout",
+        "saved-list-from-results"
+      ],
+      "keys": [],
+      "names": []
+    },
+    "exclude": {
+      "idx": [],
+      "ids": [],
+      "keys": [],
+      "names": []
+    },
+    "shuffle": false,
+    "seed": 0,
+    "skip": 0,
+    "limit": null
+  },
+  "num_rollouts": 1,
+  "max_concurrent": 1,
+  "output_dir": "/tmp/pvk-nUuj/runs",
+  "verbose": false
+}

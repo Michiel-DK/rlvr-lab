@@ -1,0 +1,359 @@
+[
+  {
+    "arms": {
+      "a": {
+        "flagged": 0,
+        "flagged_failures": 0,
+        "minutes": 2.9934,
+        "minutes_per_solved": 0.0223,
+        "pass_rate_pts": 82.72,
+        "silent_error_rate_pts": 17.28,
+        "silent_errors": 28,
+        "solved": 134,
+        "tokens": 60648,
+        "tokens_per_solved": 452.6
+      },
+      "b": {
+        "flagged": 11,
+        "flagged_failures": 11,
+        "minutes": 3.3483,
+        "minutes_per_solved": 0.025,
+        "pass_rate_pts": 82.72,
+        "silent_error_rate_pts": 10.49,
+        "silent_errors": 17,
+        "solved": 134,
+        "tokens": 66870,
+        "tokens_per_solved": 499.03
+      },
+      "c": {
+        "flagged": 11,
+        "flagged_failures": 7,
+        "minutes": 3.39,
+        "minutes_per_solved": 0.0246,
+        "pass_rate_pts": 85.19,
+        "silent_error_rate_pts": 10.49,
+        "silent_errors": 17,
+        "solved": 138,
+        "tokens": 72281,
+        "tokens_per_solved": 523.78
+      },
+      "d": {
+        "flagged": 19,
+        "flagged_failures": 6,
+        "minutes": 15.8358,
+        "minutes_per_solved": 0.1191,
+        "pass_rate_pts": 82.1,
+        "silent_error_rate_pts": 14.2,
+        "silent_errors": 23,
+        "solved": 133,
+        "tokens": 145358,
+        "tokens_per_solved": 1092.92
+      }
+    },
+    "ceiling": {
+      "a_rate_pts": 87.5,
+      "fires": false,
+      "n": 40
+    },
+    "diffs": {
+      "b-a": {
+        "ci95_pts": [
+          0.0,
+          0.0
+        ],
+        "pts": 0.0
+      },
+      "c-a": {
+        "ci95_pts": [
+          0.62,
+          4.94
+        ],
+        "pts": 2.47
+      },
+      "c-b": {
+        "ci95_pts": [
+          0.62,
+          4.94
+        ],
+        "pts": 2.47
+      },
+      "d-a": {
+        "ci95_pts": [
+          -1.85,
+          0.0
+        ],
+        "pts": -0.62
+      },
+      "d-b": {
+        "ci95_pts": [
+          -1.85,
+          0.0
+        ],
+        "pts": -0.62
+      },
+      "d-c": {
+        "ci95_pts": [
+          -6.17,
+          -0.62
+        ],
+        "pts": -3.09
+      }
+    },
+    "file": "results/check-pays/claude-haiku-5-5.jsonl",
+    "incomplete": [],
+    "model": "claude-haiku-5-5",
+    "n_complete": 162,
+    "n_incomplete": 0,
+    "strength_pts": 82.72,
+    "verdicts": {
+      "b_takes_half": false,
+      "c-a_in_range": true,
+      "c-a_range": [
+        0,
+        4
+      ],
+      "d-c_in_range": false,
+      "kill_fires": false,
+      "kill_neither_beats_b": false,
+      "kill_upper_under_6": true
+    }
+  },
+  {
+    "arms": {
+      "a": {
+        "flagged": 0,
+        "flagged_failures": 0,
+        "minutes": 19.6936,
+        "minutes_per_solved": 0.1912,
+        "pass_rate_pts": 63.58,
+        "silent_error_rate_pts": 36.42,
+        "silent_errors": 59,
+        "solved": 103,
+        "tokens": 71535,
+        "tokens_per_solved": 694.51
+      },
+      "b": {
+        "flagged": 38,
+        "flagged_failures": 27,
+        "minutes": 28.4547,
+        "minutes_per_solved": 0.2496,
+        "pass_rate_pts": 70.37,
+        "silent_error_rate_pts": 12.96,
+        "silent_errors": 21,
+        "solved": 114,
+        "tokens": 98136,
+        "tokens_per_solved": 860.84
+      },
+      "c": {
+        "flagged": 38,
+        "flagged_failures": 29,
+        "minutes": 29.918,
+        "minutes_per_solved": 0.2671,
+        "pass_rate_pts": 69.14,
+        "silent_error_rate_pts": 12.96,
+        "silent_errors": 21,
+        "solved": 112,
+        "tokens": 125448,
+        "tokens_per_solved": 1120.07
+      },
+      "d": {
+        "flagged": 26,
+        "flagged_failures": 17,
+        "minutes": 44.3377,
+        "minutes_per_solved": 0.4105,
+        "pass_rate_pts": 66.67,
+        "silent_error_rate_pts": 22.84,
+        "silent_errors": 37,
+        "solved": 108,
+        "tokens": 207949,
+        "tokens_per_solved": 1925.45
+      }
+    },
+    "ceiling": {
+      "a_rate_pts": 75.0,
+      "fires": false,
+      "n": 40
+    },
+    "diffs": {
+      "b-a": {
+        "ci95_pts": [
+          3.09,
+          11.11
+        ],
+        "pts": 6.79
+      },
+      "c-a": {
+        "ci95_pts": [
+          2.47,
+          9.26
+        ],
+        "pts": 5.56
+      },
+      "c-b": {
+        "ci95_pts": [
+          -4.94,
+          2.47
+        ],
+        "pts": -1.23
+      },
+      "d-a": {
+        "ci95_pts": [
+          0.0,
+          6.17
+        ],
+        "pts": 3.09
+      },
+      "d-b": {
+        "ci95_pts": [
+          -8.02,
+          0.62
+        ],
+        "pts": -3.7
+      },
+      "d-c": {
+        "ci95_pts": [
+          -6.79,
+          1.85
+        ],
+        "pts": -2.47
+      }
+    },
+    "file": "results/check-pays/qwen3.5-4b.jsonl",
+    "incomplete": [],
+    "model": "qwen3.5:4b-q4_K_M",
+    "n_complete": 162,
+    "n_incomplete": 0,
+    "strength_pts": 63.58,
+    "verdicts": {
+      "b_takes_half": true,
+      "c-a_in_range": false,
+      "c-a_range": [
+        6,
+        12
+      ],
+      "d-c_in_range": true,
+      "kill_fires": true,
+      "kill_neither_beats_b": true,
+      "kill_upper_under_6": false
+    }
+  },
+  {
+    "arms": {
+      "a": {
+        "flagged": 0,
+        "flagged_failures": 0,
+        "minutes": 30.2686,
+        "minutes_per_solved": 0.2655,
+        "pass_rate_pts": 70.37,
+        "silent_error_rate_pts": 29.63,
+        "silent_errors": 48,
+        "solved": 114,
+        "tokens": 63352,
+        "tokens_per_solved": 555.72
+      },
+      "b": {
+        "flagged": 33,
+        "flagged_failures": 24,
+        "minutes": 39.9005,
+        "minutes_per_solved": 0.3244,
+        "pass_rate_pts": 75.93,
+        "silent_error_rate_pts": 9.26,
+        "silent_errors": 15,
+        "solved": 123,
+        "tokens": 81344,
+        "tokens_per_solved": 661.33
+      },
+      "c": {
+        "flagged": 33,
+        "flagged_failures": 26,
+        "minutes": 46.669,
+        "minutes_per_solved": 0.3857,
+        "pass_rate_pts": 74.69,
+        "silent_error_rate_pts": 9.26,
+        "silent_errors": 15,
+        "solved": 121,
+        "tokens": 107210,
+        "tokens_per_solved": 886.03
+      },
+      "d": {
+        "flagged": 23,
+        "flagged_failures": 13,
+        "minutes": 54.5541,
+        "minutes_per_solved": 0.4509,
+        "pass_rate_pts": 74.69,
+        "silent_error_rate_pts": 17.28,
+        "silent_errors": 28,
+        "solved": 121,
+        "tokens": 172522,
+        "tokens_per_solved": 1425.8
+      }
+    },
+    "ceiling": {
+      "a_rate_pts": 77.5,
+      "fires": false,
+      "n": 40
+    },
+    "diffs": {
+      "b-a": {
+        "ci95_pts": [
+          2.47,
+          9.26
+        ],
+        "pts": 5.56
+      },
+      "c-a": {
+        "ci95_pts": [
+          1.85,
+          8.02
+        ],
+        "pts": 4.32
+      },
+      "c-b": {
+        "ci95_pts": [
+          -4.94,
+          2.47
+        ],
+        "pts": -1.23
+      },
+      "d-a": {
+        "ci95_pts": [
+          1.23,
+          7.41
+        ],
+        "pts": 4.32
+      },
+      "d-b": {
+        "ci95_pts": [
+          -4.94,
+          2.47
+        ],
+        "pts": -1.23
+      },
+      "d-c": {
+        "ci95_pts": [
+          -3.7,
+          3.09
+        ],
+        "pts": 0.0
+      }
+    },
+    "file": "results/check-pays/qwen3.5-9b.jsonl",
+    "incomplete": [],
+    "model": "qwen3.5:9b-q4_K_M",
+    "n_complete": 162,
+    "n_incomplete": 0,
+    "strength_pts": 70.37,
+    "verdicts": {
+      "b_takes_half": true,
+      "c-a_in_range": true,
+      "c-a_range": [
+        3,
+        8
+      ],
+      "d-c_in_range": true,
+      "kill_fires": false,
+      "kill_neither_beats_b": true,
+      "kill_upper_under_6": false
+    }
+  }
+]

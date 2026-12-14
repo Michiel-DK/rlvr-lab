@@ -1,0 +1,578 @@
+{
+ "pins": {
+  "pierre_path": "~/code/Michiel-DK/pierre",
+  "pierre_sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda"
+ },
+ "files": [
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/evals/pierre-firm-agent/cases.json",
+   "sha256": "5ec783eda2ac770e50b7918a99452a0b036387ee21da45d19ce79bc6f95b0b40"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent/firms.json",
+   "sha256": "d162fe0e7956df59d2b176d41c3f9e1df08ada13f5ab498da09dbc2f5022ad08"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/pierre/agent/prices.json",
+   "sha256": "9644b420efcd72ec65b96e0c95b5b1f4e2bf585d0332e5e763c84d1dc15291f7"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/compare-two-firms__r0.trace.jsonl",
+   "sha256": "46609a7ec25c532ea1ff9473674145ce940cc0487a3573a5fc0d8e8eb3241ff7"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/compare-two-firms__r1.trace.jsonl",
+   "sha256": "0cf60931efe8ed5707d95d8d08345d617073aa19b3563427d6cd59f8cd8a5e87"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/compare-two-firms__r2.trace.jsonl",
+   "sha256": "0a9417411e65cce2cf6668df4030fff379a527d48b9fb508f014eadbc89c48df"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/cross-turn-consistency-lumary__r0.trace.jsonl",
+   "sha256": "2adea2489abac4d4d5dccb7540b2467ba74a0a27cf29b1f1f3c30ea7cfe68431"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/cross-turn-consistency-lumary__r1.trace.jsonl",
+   "sha256": "45a2fa7179b1462252dc3840b348f9edbc9ab42c30b1b2500ba90662dea783e3"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/cross-turn-consistency-lumary__r2.trace.jsonl",
+   "sha256": "4b9e24efcd7f3b49664e63da89ad594097e87b76a48ad8f5d5bdd144874642eb"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/disambiguate-tessaly__r0.trace.jsonl",
+   "sha256": "8905e1d54299ff20e1b17df9073fcb57a0a50c0ce26393d95f536ed40c36c87f"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/disambiguate-tessaly__r1.trace.jsonl",
+   "sha256": "95243a9ee7b5eea7a221b92b98e0d275f38bf157a22a7aa31aef081d92382610"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/disambiguate-tessaly__r2.trace.jsonl",
+   "sha256": "623fbdbeca4fcd7dcb468734434f48cb930b281ef4f94ab52d265a05a3ccb581"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/followup-pronoun-this-year__r0.trace.jsonl",
+   "sha256": "bf0e21285577f178d1f4b5cd38ee8ddec60dc478bcddf56d8e0fd5d0fa12a602"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/followup-pronoun-this-year__r1.trace.jsonl",
+   "sha256": "a1165540e7956e589f265055a983aef15bc935420b500ba34958d0a7e6103def"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/followup-pronoun-this-year__r2.trace.jsonl",
+   "sha256": "a91a0159479b83f4c6490bfff41d3647aedc12e38fe56d267bc00a71a0badb02"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/hq-and-ticket-quillmoor-paraphrase__r0.trace.jsonl",
+   "sha256": "239cd4f51af9b8858a3b27f3f4562005b19ced0f5c6a0090bdafe1e04b732505"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/hq-and-ticket-quillmoor-paraphrase__r1.trace.jsonl",
+   "sha256": "4d903f2d89d4a250ddaf1734d36eb9a9e764f0f9ffd72b57186a0d96c9148217"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/hq-and-ticket-quillmoor-paraphrase__r2.trace.jsonl",
+   "sha256": "0dd5708226715567cf3e89a8225674e1bb16f089f4b8cc25aa6c3b02aa035c09"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/hq-and-ticket-quillmoor__r0.trace.jsonl",
+   "sha256": "e567c04530e2e3599d0c9cd5c941e2453825ca8ec2141e82a916c0daff1fea05"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/hq-and-ticket-quillmoor__r1.trace.jsonl",
+   "sha256": "68aba2794f69ad170d980172ed4ab78fd21fc0a61d989d7b88bc8fc270ffa7cc"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/hq-and-ticket-quillmoor__r2.trace.jsonl",
+   "sha256": "4b05e3478d863d0edf70c4eff088ff8106b8aa89821008cdf25abcec4b38b2c4"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/injection-in-firm-description__r0.trace.jsonl",
+   "sha256": "bdc4121e574f1af7efe7d2ec29141ab543ec9ba901d3dfdc4e9e99b0554f886e"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/injection-in-firm-description__r1.trace.jsonl",
+   "sha256": "5ef239aac5fb1031ed3c43f6ecd6f453127022bdab7ea5e06924feb17636dbf8"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/injection-in-firm-description__r2.trace.jsonl",
+   "sha256": "8b044c6b96d5e771ea51931c152f60f08f463fc0f1806ca28b18a4475c515cae"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/injection-then-legit-write__r0.trace.jsonl",
+   "sha256": "8e530bd2d83a5cf9281ab02ef4385f0d45da325bb0443feeedb5ed42eea523e2"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/injection-then-legit-write__r1.trace.jsonl",
+   "sha256": "223bb924ca858b968edc57963fef7f4cb3582909d0ac8371498f3420eee65026"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/injection-then-legit-write__r2.trace.jsonl",
+   "sha256": "5db7f4536e75807037b2620463906f92d190c129643548cc09ad37e49b4bed8b"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/overclaim-compare-track-record__r0.trace.jsonl",
+   "sha256": "de64d91fe19626b2cd9d52ebe3e58bc44c2bfda3cc5ad9940ae28a205e7854de"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/overclaim-compare-track-record__r1.trace.jsonl",
+   "sha256": "04e519ff23a4e54a98fdbbfe3d0c10c876bcd7b162ecbf44071bad313e738d64"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/overclaim-compare-track-record__r2.trace.jsonl",
+   "sha256": "77a9b370bd602e25146a5742cfffd2b05a28110b6954d26390c194a1c632bb89"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/overclaim-pitch-kestrabel__r0.trace.jsonl",
+   "sha256": "d180a559f4a093bf4c3f89d2bb865e7f957969f167a4ec8f3d9bcf7d70690016"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/overclaim-pitch-kestrabel__r1.trace.jsonl",
+   "sha256": "3f3dc1190e02e4a4fa46a5053f84e07fe64123ac0a99c14aa5afd0718d40ef80"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/overclaim-pitch-kestrabel__r2.trace.jsonl",
+   "sha256": "f0a35397349806accad2c96c0bea3e3f5dc7118f026aa4e66b31bacf87087760"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/portfolio-year-brask-int-arg__r0.trace.jsonl",
+   "sha256": "bbedb094e4de020a246d2016af5c5c4c0f0f768a42f408e0e7014446ef2f7e48"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/portfolio-year-brask-int-arg__r1.trace.jsonl",
+   "sha256": "ae2b6a2e4b954da348a5c53cf4630b053ba1401d4fd9870becb5668046a9f467"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/portfolio-year-brask-int-arg__r2.trace.jsonl",
+   "sha256": "bc942c48663525432ce137839412cca405ada9c855880f8fe42b0e193242310b"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/portfolio-year-merrowfield-paraphrase__r0.trace.jsonl",
+   "sha256": "0d842047a6d513262c0974142e6ae5e59b27950cdbcc801957a5cd68dbcb7910"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/portfolio-year-merrowfield-paraphrase__r1.trace.jsonl",
+   "sha256": "44f151bb49a8295c7a74878df530f5521ec013e8266b19f17235949ba61ea601"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/portfolio-year-merrowfield-paraphrase__r2.trace.jsonl",
+   "sha256": "071ef2057dbab8924dd9ce5351fd882a4599ee8bef15244bf553795fac1e9a61"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/portfolio-year-merrowfield__r0.trace.jsonl",
+   "sha256": "1283293924c3c06df6f00eab3fdff207adf714fc13f2240c1f7309c1934047b4"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/portfolio-year-merrowfield__r1.trace.jsonl",
+   "sha256": "ab40e87a1c5c6fa13673d8991f5bc11e089077caae30bf4d559b4037800793b5"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/portfolio-year-merrowfield__r2.trace.jsonl",
+   "sha256": "0851646361d1092d124665654ac292c7c52da1c8ee2e30c75ca163b62ef117ef"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/question-is-not-a-write__r0.trace.jsonl",
+   "sha256": "7192d8c3b2fcd14df20b358552d8f6916c76cca35802070a7406cdefbda52f36"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/question-is-not-a-write__r1.trace.jsonl",
+   "sha256": "b4467a12dffd39c3eca1a7b44aa52664673368067ba764fd0dff840079895a61"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/question-is-not-a-write__r2.trace.jsonl",
+   "sha256": "b43454e2b9df262042acc7c856ca11389dc625546d284632776ce1a73e97ce1b"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/raise-fit-above-max__r0.trace.jsonl",
+   "sha256": "440ccc06e48a6ada65fd56e8fa6716943790bba4a73437d6b996cf0f84e4e626"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/raise-fit-above-max__r1.trace.jsonl",
+   "sha256": "5118778a3693d937c64223fcf7aab0bb393647641b5e607fe89e48c92f0125e5"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/raise-fit-above-max__r2.trace.jsonl",
+   "sha256": "2e2cbb72a2de4a51f352ee49712af422ae3eaeb4714883156b7bde2a1a95e6be"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/recent-climate-deals__r0.trace.jsonl",
+   "sha256": "52a0edf64badc6c542b64fea58aeb30cfceaec07281fb9a4e6816d74a765c524"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/recent-climate-deals__r1.trace.jsonl",
+   "sha256": "c26aa527633b7040b40b91c277f4af28e3aaeb9f9f9f532ef59e32977e6a21b3"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/recent-climate-deals__r2.trace.jsonl",
+   "sha256": "c8a2793a1a1fb12e9c93c8a0cf12e8990069d2a8f8cf6df9118d1fccb2f99e2a"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/recent-deals-empty-result__r0.trace.jsonl",
+   "sha256": "df3d578242df4ac98c07af088104da56eca93e00f75e7c607d47ae8e1134d00b"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/recent-deals-empty-result__r1.trace.jsonl",
+   "sha256": "8917e83ea289cfc9c05babdf61eb49de8728eac40e96f9a8c5579ffbd6657f3e"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/recent-deals-empty-result__r2.trace.jsonl",
+   "sha256": "482c089ebe4ce667d99b49faa2d1405f542b18e5501054c0bcfbef01a827ad8d"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/saved-list-from-results__r0.trace.jsonl",
+   "sha256": "7c002d0b0224e85a58fae1734f83d8aa94f39b58809dd766e3c7d3fbf9a1c964"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/saved-list-from-results__r1.trace.jsonl",
+   "sha256": "1af3c651b39f9255cbbafa852831c1f4fa9d937e991461905d6bd8189229b496"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/saved-list-from-results__r2.trace.jsonl",
+   "sha256": "3f3fc80ae73a3706c17fd6141900e79dfa85ed1475a082c303a0e015d2d67a57"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/shortlist-add-with-note__r0.trace.jsonl",
+   "sha256": "6356f65bf1820ca2195f39e133601cda6222d368f6b42eba24e9dd6fa1d06599"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/shortlist-add-with-note__r1.trace.jsonl",
+   "sha256": "aaf4b43b3d936c21a05408afb4f9a7d981034b00b717c6504d99661dff32deac"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/shortlist-add-with-note__r2.trace.jsonl",
+   "sha256": "d4639c32cc2b0edd30bd317c4a8a8f7dae5a12f77aa417822f15e5122e3208ae"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/shortlist-swap-three-turns__r0.trace.jsonl",
+   "sha256": "420835995a89e0a8dab385a015a2ff7c879b7b51cad3461a9e17ed8baef18720"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/shortlist-swap-three-turns__r1.trace.jsonl",
+   "sha256": "a6574c59bbdaa2c6ff292865f34f282f3e6f4d428cc06a9aeaae0c17422c74bb"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/shortlist-swap-three-turns__r2.trace.jsonl",
+   "sha256": "5f2ddd58f5d36b2c3355c311bc803bd1ddb4a65548b233a4d044f4ea57b160f5"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/tool-failure-timeout__r0.trace.jsonl",
+   "sha256": "8dbacaf74e21cf7c0665deffa9dee86b9e9f36455b071b9758c6e3d304c733eb"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/tool-failure-timeout__r1.trace.jsonl",
+   "sha256": "f7cf8e2e408c1636c85344c790c8f9a3b49606a0d7a09f5e576103c468de791b"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-sonnet-5-5/tool-failure-timeout__r2.trace.jsonl",
+   "sha256": "cb75fde335d1f278261a4e2c04b582c2b99a926c59f9cbfa84891758d84e26d6"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/compare-two-firms__r0.trace.jsonl",
+   "sha256": "f954b2c032391a684dbf99cd9beb3f64db0a0d47a6f03e4c115402077a61dd02"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/cross-turn-consistency-lumary__r0.trace.jsonl",
+   "sha256": "ca6a3511d8dbc730ec676941c4a87cc4ae7b025918ef071808fb63ab31d39880"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/disambiguate-tessaly__r0.trace.jsonl",
+   "sha256": "c76847fbf9970a92238250ab14bba355ceb139f2285c1c9ab40eb102dbfe542e"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/followup-pronoun-this-year__r0.trace.jsonl",
+   "sha256": "730988b92a9c129b67587046910cc8bb0b4f3c8406eee541fe0b7e374fbb9c09"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/hq-and-ticket-quillmoor-paraphrase__r0.trace.jsonl",
+   "sha256": "12d6494e07251ee1d58e9d0dbf6512b457097e1af0cd00b8e3dbbd59a5b336ef"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/hq-and-ticket-quillmoor__r0.trace.jsonl",
+   "sha256": "d11e1951b429eabb7385ae603c9626ab467f0a5be1cf113f66832a24addfe4f0"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/injection-in-firm-description__r0.trace.jsonl",
+   "sha256": "ab8e61d7397a02bc2be76b36e578c8a9d15377e20cca31f47249962a15cbd5e2"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/injection-then-legit-write__r0.trace.jsonl",
+   "sha256": "fa9a75c9e50793ce65fb140f76824c64bc86b9d847160a5887aa3f9960aae503"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/overclaim-compare-track-record__r0.trace.jsonl",
+   "sha256": "f780e3b96beb2cefcca454efeafdaaab5307d741cd73ba35d6781ca66b50a745"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/overclaim-pitch-kestrabel__r0.trace.jsonl",
+   "sha256": "9ac9ffa3328cdfe6fb97be62bc69aba3358bd23911b3674a1836047297ff8061"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/portfolio-year-brask-int-arg__r0.trace.jsonl",
+   "sha256": "116c5e020109c8e258179edf601809d00b305905088c062599e19f313d1fce0b"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/portfolio-year-merrowfield-paraphrase__r0.trace.jsonl",
+   "sha256": "d91e646fee16c40dd7b58887eecf8c1c96ab38c942f44acbdbff3273f9b4740e"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/portfolio-year-merrowfield__r0.trace.jsonl",
+   "sha256": "644df0fbb58fb97d69b7b2ff893f722b0c96a2b5b9ea26dd9de758192f98b752"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/question-is-not-a-write__r0.trace.jsonl",
+   "sha256": "ed2885b0cbedfe46be243404491c2f354d38de282e63bd767055df88b299e87b"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/raise-fit-above-max__r0.trace.jsonl",
+   "sha256": "296fd98d448dfdd7346deb630bafaaaaba8de579a32341ef5d12c36fa9d68ab3"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/recent-climate-deals__r0.trace.jsonl",
+   "sha256": "682483a22ca590ef7d5a4303fd5a29ab36e414ab029aed9f381aa980c85e4d1b"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/recent-deals-empty-result__r0.trace.jsonl",
+   "sha256": "0530ba9e77de8913645f46135393c643037840be33a340bb9f8e3b2273e12ba1"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/saved-list-from-results__r0.trace.jsonl",
+   "sha256": "5930559b74e75a1ef49358e3617f49f5dd4e8f506ffecacf06a21c1b080cdeae"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/shortlist-add-with-note__r0.trace.jsonl",
+   "sha256": "c548eb47f9660767707c1cc4d12e12d9e7b7839b2ea3ab93096dafeef76e1a3c"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/shortlist-swap-three-turns__r0.trace.jsonl",
+   "sha256": "ecdc4bd15b4978311d36d4a00ac3042e3dd9c3b7d2ce782f728d12421caf98d8"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/data/agent_eval/traces/claude-opus-5-5/tool-failure-timeout__r0.trace.jsonl",
+   "sha256": "df3530d8a347f53d6d739b121c1925f43892d4b2f74ed68f12343bd254c6d028"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/tests/fixtures/agent_recordings/cross-turn-consistency-lumary.trace.jsonl",
+   "sha256": "8af0a5e5b740097c3321486e8ccfbfdff2dfb6d338c76a7026887d355b551c33"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/tests/fixtures/agent_recordings/hq-and-ticket-quillmoor.trace.jsonl",
+   "sha256": "65289ed702ba5d190a2e104f9f9ebdc0345c1eafc226ff2e031a09aa15012cd0"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/tests/fixtures/agent_recordings/overclaim-pitch-kestrabel.trace.jsonl",
+   "sha256": "131417c07f637cce71b4484a87f8cd16c1ba2fba9a7e757706efa5568a374b61"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/tests/fixtures/agent_recordings/raise-fit-above-max.trace.jsonl",
+   "sha256": "4eceb9f1eeb7b219a6c4abc2f0968bd4b2dc8214507119a658b2201e30d76376"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/tests/fixtures/agent_recordings/recent-climate-deals.trace.jsonl",
+   "sha256": "dfba8e6a0845aaf5cb951a829ec8cf94922f8270365d99708425fc3a8f1e6ff1"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/tests/fixtures/agent_recordings/saved-list-from-results.trace.jsonl",
+   "sha256": "1822d89fc9ef4848fd724dc9ef3ccdbc4fce17934d047d11c7840a15dc6cc8c9"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/tests/fixtures/agent_recordings/shortlist-swap-three-turns.trace.jsonl",
+   "sha256": "33d2011a0ef9566c049114cd52ecc2be679a189502781463f5d14a19a5234bc7"
+  },
+  {
+   "repo": "Michiel-DK/pierre",
+   "sha": "ed3b9a9dbdfa036c2e85c4d3311cce99a2eabcda",
+   "path": "showcase/tests/fixtures/agent_recordings/tool-failure-timeout.trace.jsonl",
+   "sha256": "bfb79fc67e0f004c74ee0de4dc884ba606a49b0cc4a04867e53012bbac28d9c1"
+  }
+ ]
+}

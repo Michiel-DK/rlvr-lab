@@ -1,0 +1,1887 @@
+{
+ "Mbpp/100": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/101": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/102": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/103": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/104": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/105": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/106": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 1
+ },
+ "Mbpp/108": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 3
+ },
+ "Mbpp/109": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/11": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/111": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/113": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/116": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/118": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/119": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/12": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/120": {
+  "atol": 0.0001,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 25
+ },
+ "Mbpp/123": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/124": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 116
+ },
+ "Mbpp/125": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/126": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 55
+ },
+ "Mbpp/127": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/128": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/129": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/130": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/131": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/132": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/133": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 13
+ },
+ "Mbpp/135": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/137": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 111
+ },
+ "Mbpp/138": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/139": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 101
+ },
+ "Mbpp/14": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 108
+ },
+ "Mbpp/140": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/141": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/142": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/145": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 2
+ },
+ "Mbpp/16": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/160": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/161": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 3
+ },
+ "Mbpp/162": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/165": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/166": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/167": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/168": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/17": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 92
+ },
+ "Mbpp/170": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/171": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 88
+ },
+ "Mbpp/172": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/18": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/19": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/2": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/20": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/222": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/223": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/224": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/226": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/227": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 82
+ },
+ "Mbpp/230": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/232": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/233": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 101
+ },
+ "Mbpp/234": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 98
+ },
+ "Mbpp/235": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/237": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/238": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/239": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/240": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/242": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/244": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/245": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/247": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/250": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/251": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/252": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 122
+ },
+ "Mbpp/253": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/256": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/257": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 47
+ },
+ "Mbpp/259": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/260": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/261": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 101
+ },
+ "Mbpp/262": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/264": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 5
+ },
+ "Mbpp/265": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/266": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 85
+ },
+ "Mbpp/267": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 119
+ },
+ "Mbpp/268": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/269": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/270": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/271": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/272": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/273": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/274": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/276": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 105
+ },
+ "Mbpp/277": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/278": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/279": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/280": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/281": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/282": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 32
+ },
+ "Mbpp/283": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/284": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/285": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/286": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/287": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 106
+ },
+ "Mbpp/290": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/292": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/293": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 103
+ },
+ "Mbpp/294": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/296": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/297": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/299": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/3": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/300": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 113
+ },
+ "Mbpp/301": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/305": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/306": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/308": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 21
+ },
+ "Mbpp/309": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 56
+ },
+ "Mbpp/310": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/311": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/312": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 108
+ },
+ "Mbpp/388": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/389": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/390": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/391": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/392": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/394": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/395": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/397": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/398": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/4": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/404": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 83
+ },
+ "Mbpp/405": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/406": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/409": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/410": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/412": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/413": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/414": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/415": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/418": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/419": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/420": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/421": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/422": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 103
+ },
+ "Mbpp/424": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/425": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/426": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/427": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/428": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/429": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/430": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/432": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 106
+ },
+ "Mbpp/433": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/435": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/436": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/437": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/439": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/440": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/441": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 100
+ },
+ "Mbpp/445": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/446": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/447": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 19
+ },
+ "Mbpp/448": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/450": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/451": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/453": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/454": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/455": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/456": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/457": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/458": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 99
+ },
+ "Mbpp/459": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/460": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/462": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/463": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/465": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/468": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/470": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 38
+ },
+ "Mbpp/471": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/472": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/473": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/474": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/475": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/476": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/477": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/478": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/479": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/554": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/555": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/556": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/557": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/558": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/559": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/56": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/560": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 1
+ },
+ "Mbpp/562": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/563": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/564": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/565": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/566": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/567": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/568": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/569": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/57": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/572": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 11
+ },
+ "Mbpp/573": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/576": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/577": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 13
+ },
+ "Mbpp/578": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/579": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 1
+ },
+ "Mbpp/58": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/580": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/581": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/583": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/585": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/586": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/587": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/588": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/589": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/59": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/590": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/591": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/592": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/593": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/594": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/596": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/597": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 4
+ },
+ "Mbpp/598": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/599": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/6": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/600": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/602": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/603": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/604": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/605": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/606": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 104
+ },
+ "Mbpp/607": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/608": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/61": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/610": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/611": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/612": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/614": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/615": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 144
+ },
+ "Mbpp/616": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/618": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 103
+ },
+ "Mbpp/619": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/62": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 1
+ },
+ "Mbpp/620": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/622": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 111
+ },
+ "Mbpp/623": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 35
+ },
+ "Mbpp/624": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/626": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 49
+ },
+ "Mbpp/628": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/629": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/63": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/630": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/631": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/632": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/633": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/635": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/637": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/638": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/639": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/64": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/641": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/643": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/644": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/65": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 2
+ },
+ "Mbpp/66": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/67": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/68": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/69": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/7": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/70": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/71": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/72": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/720": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/721": {
+  "atol": 0,
+  "base_float_inputs": 4,
+  "plus_float_inputs": 101
+ },
+ "Mbpp/722": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/723": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/724": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/725": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/726": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 21
+ },
+ "Mbpp/728": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 23
+ },
+ "Mbpp/730": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/731": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 103
+ },
+ "Mbpp/732": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/733": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/734": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/735": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/736": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/737": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/739": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/74": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/740": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/741": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/742": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 104
+ },
+ "Mbpp/743": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 1
+ },
+ "Mbpp/744": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/745": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/748": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/749": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/75": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/750": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/751": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/752": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/753": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/754": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 1
+ },
+ "Mbpp/755": {
+  "atol": 0,
+  "base_float_inputs": 1,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/757": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/758": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/759": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/760": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/762": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/763": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/764": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/765": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/766": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/767": {
+  "atol": 0,
+  "base_float_inputs": 4,
+  "plus_float_inputs": 103
+ },
+ "Mbpp/769": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 5
+ },
+ "Mbpp/77": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/770": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/771": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/772": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/773": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/775": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/777": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/778": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/780": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/781": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/782": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/784": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/785": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/786": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/787": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/788": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/79": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/790": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/791": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/792": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/793": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/794": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/796": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 5
+ },
+ "Mbpp/797": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/798": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/799": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/8": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/80": {
+  "atol": 0,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 101
+ },
+ "Mbpp/800": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/801": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/803": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/804": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/805": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/806": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/807": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/808": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/809": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/82": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 105
+ },
+ "Mbpp/84": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/85": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 105
+ },
+ "Mbpp/86": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/87": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/88": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/89": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/9": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/90": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/91": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/92": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/93": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 26
+ },
+ "Mbpp/94": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/95": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/96": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/97": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ },
+ "Mbpp/98": {
+  "atol": 0.0001,
+  "base_float_inputs": 3,
+  "plus_float_inputs": 110
+ },
+ "Mbpp/99": {
+  "atol": 0,
+  "base_float_inputs": 0,
+  "plus_float_inputs": 0
+ }
+}

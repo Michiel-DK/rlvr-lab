@@ -151,7 +151,7 @@ measured reward hacking directly, which is itself a strong, honest finding.
 | [`docs/07-rescope-verifier-adequacy.md`](docs/07-rescope-verifier-adequacy.md) | **The live plan.** Measure the verifier before training against it |
 | [`docs/08-results-verifier-adequacy.md`](docs/08-results-verifier-adequacy.md) | **The results.** Phases A–C measured: the verifier gap, the environment it stands on, the pre-RL baseline |
 
-## Status (2 Dec 2026)
+## Status (14 Dec 2026)
 
 Public, as a sanitized snapshot of the working repo (see the note at the top). Phases A–C
 of [`docs/07`](docs/07-rescope-verifier-adequacy.md) are done and written up in
@@ -163,6 +163,24 @@ Since the September snapshot: the audit got the lab layout and `lab check` (6 No
 corrected for EvalPlus's float comparator (18 Nov, 17.8% to 12.9%), and the reward audit was packaged as a
 verifiers environment and compared with Prime Intellect's public rewards
 ([`results/verifiers-env-2026-11-26/`](results/verifiers-env-2026-11-26/README.md), published 1 Dec).
+
+Since 2 Dec, four results from the private lab, each with its prediction (`predictions/`) and a `LESSONS.md` row. Their
+numbers are ⚠️ not re-derived by `lab check`: each check script is still in the private lab, and each result's README
+says what was run on 14 Dec and what it printed. Spend fields are removed from these copies.
+- **The Phase B gaps hold** under a fixed sandbox and EvalPlus's float rule: 0 of 3,477 MBPP mutant verdicts changed,
+  and 1 of 2,455 on HumanEval, which moves its gap from +3.63 to +3.58 points, inside its interval
+  ([`results/phase-b-replay-2026-11-30/`](results/phase-b-replay-2026-11-30/README.md)).
+- **Does a check around a code model pay?** On 162 held-out EvalPlus tasks, running the visible tests and retrying
+  raised the pass rate by 5.6, 4.3 and 2.5 points for a local 4B model, a local 9B model and Claude Haiku 5.5. For both
+  local models a blind second sample raised it as much (+6.8, +5.6), so the direction was ended. Used as a flag, the
+  visible tests cut unflagged wrong answers by 39–69% ([`results/check-pays/`](results/check-pays/READOUT.md)).
+- **Outcome reward vs trajectory reward, multi-turn.** On 84 stored sessions of a test agent over 30 invented firms, a
+  reward that checks only the final answer paid 15 sessions that a whole-conversation reward refused. Read by hand, 2 of
+  the 15 carry a wrong value; most of the rest are grader false refusals
+  ([`results/pierre-multiturn-env-2026-11-30/`](results/pierre-multiturn-env-2026-11-30/README.md)).
+- **The same exam, live.** Claude Haiku, Sonnet and Opus 5.5 ran 189 of 189 episodes; the whole-conversation reward
+  passed 52, 49 and 45 of 63. That is the reverse of the predicted order, and the three intervals overlap, so it is not
+  a ranking ([`results/pierre-vfeval-keyed-full-2026-12-11/`](results/pierre-vfeval-keyed-full-2026-12-11/README.md)).
 
 **What is measured.** The environment and sandbox (222 committed tests in the whole repo; one needs mlx and skips without
 it), the Phase B
