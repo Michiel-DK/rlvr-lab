@@ -13,8 +13,8 @@ python3 scripts/check_check_pays.py results/check-pays/*.jsonl --json results/ch
 ```
 
 That command exits 0 and prints `check_check_pays: OK. 3 file(s) re-derived from their rows`. `summary.json` is its output.
-⚠️ not re-derived in this tree: the check script is in the private lab and not yet in this repo (see `README.md` here
-for the 14 Dec run over these public files).
+The script and its task-order helper are in `scripts/` (see `README.md` here). In this public copy the dollars-per-solved
+column reads 0.0, because the spend fields are removed; `summary.json` carries no spend fields either.
 The question and the rules were committed in `predictions/check-pays.md` (P `e885243`) before any runner existed.
 
 ## What is missing
