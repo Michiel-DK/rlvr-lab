@@ -99,7 +99,8 @@ generalization.
 ## The environment the numbers stand on
 
 All measurements run through one packaged path (task → sandboxed execution → per-input
-verdicts → reward), exercised by 172 committed tests:
+verdicts → reward), exercised by 172 committed tests when this was written (222 in the repo
+on 14 Dec 2026):
 
 - **Sandbox**: macOS `sandbox-exec` deny-default profile plus an in-process fallback layer;
   kernel-level network denial, process-group kill, RSS watchdog (POSIX rlimits for memory

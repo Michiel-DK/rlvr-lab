@@ -233,7 +233,7 @@
 
 <div class="wrap">
 <header>
-  <p class="eyebrow">rlvr-codegen · results, plain language</p>
+  <p class="eyebrow">rlvr-lab · results, plain language</p>
   <h1>Testing the Tests</h1>
   <p class="lede">Before teaching an AI to write code by rewarding it when
   <strong>the tests pass</strong>, we asked a harder question first:
@@ -303,16 +303,16 @@
     <div class="check">✓</div><div class="check false-pass">✓</div><div class="check">✓</div>
     <div class="check">✓</div><div class="check">✓</div>
   </div>
-  <p class="caption">Of every 8 AI answers that pass the visible tests, roughly 1 is
-  actually wrong — the tests just can't see it.</p>
+  <p class="caption">Of every 8 AI answers that pass the visible tests, roughly 1
+  fails the larger referee set — the visible tests just can't see it.</p>
 
   <div class="stats">
     <div class="stat"><span class="num warn-num">4–6%</span>
       <span class="lbl">of planted bugs slip past the problems' own tests but are caught
       by the larger referee set — a measured blind spot in the reward</span></div>
-    <div class="stat"><span class="num warn-num">12–18%</span>
-      <span class="lbl">of the AI's "passing" answers are actually wrong — before any
-      training has pushed it to game the tests</span></div>
+    <div class="stat"><span class="num warn-num">12–13%</span>
+      <span class="lbl">of the AI's "passing" answers fail the larger referee set — before
+      any training has pushed it to game the tests</span></div>
     <div class="stat"><span class="num accent-num">39</span>
       <span class="lbl">real tasks mined from our own repos, forming an exam no public
       model has ever seen</span></div>
@@ -325,9 +325,9 @@
   much, instead of guessing.</div>
 
   <p>One more pattern worth noticing: the benchmark with <em>fewer tests per problem</em>
-  leaked more on both measurements (6% vs 4% for planted bugs; 18% vs 12% for AI
-  answers). Weaker tests, leakier reward — the direction theory predicted, now with
-  numbers attached.</p>
+  leaked more for planted bugs (6% vs 4%), the direction theory predicted. For AI
+  answers the corrected numbers are too close to call (12.9% against 12.2%), so that
+  half of the pattern is not shown.</p>
 </section>
 
 <section>
@@ -400,7 +400,7 @@
 </main>
 
 <footer>
-  <p>rlvr-codegen · <a href="https://github.com/Michiel-DK/rlvr-codegen">github.com/Michiel-DK/rlvr-codegen</a></p>
+  <p>rlvr-lab · <a href="https://github.com/Michiel-DK/rlvr-lab">github.com/Michiel-DK/rlvr-lab</a></p>
   <p class="mono">Phases A · B · C · E · F shipped 2026-08-14 → 16 &nbsp;·&nbsp; total spend $0 &nbsp;·&nbsp; every number reproducible from one seed</p>
 </footer>
 </div>

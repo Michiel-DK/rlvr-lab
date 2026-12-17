@@ -41,8 +41,14 @@ strongest suite available, not to correctness.
 |---|---|---|
 | Phase B mutation audit (2026-08-14) | every task, both sides, minus the env-limited reference (`HumanEval/83`, `Mbpp/255`; see `results/phase-b-2026-08-14/README.md`) | 163 · 377 tasks |
 | Phase C base-model probe (2026-08-15) | **held-out only**, minus the same env-limited tasks | 48 · 113 tasks, k=10 each |
-| lane 02 base-model probes (not run) | train and held-out, reported separately | — |
-| lane 03 training run (not run) | trains on **train only**; held-out is the evaluation | — |
+| verifiers-env replay (2026-11-26) | the saved Phase C completions, **held-out only** | 480 · 1,130 completions |
+| Phase B replay (2026-11-30) | the Phase B mutants again, same exclusions | 163 · 377 tasks |
+| check-pays (2026-12-12) | **held-out only**, with `HumanEval/83` kept in as a declared constant (`results/check-pays/README.md`) | 49 · 113 = 162 tasks, one sample per task and arm |
+| lane 02 base-model probes (not run, on hold) | train and held-out, reported separately | — |
+| lane 03 training run (not run, on hold) | trains on **train only**; held-out is the evaluation | — |
+
+The pierre reward results in `results/pierre-*` are not graded on this case set. They use a test agent's
+own exam of 21 cases over 30 invented firms; see their READMEs.
 
 Phase B uses reference solutions, not model output, so running it over the held-out side does not
 tune anything on it. No model has been trained or tuned on any side yet.

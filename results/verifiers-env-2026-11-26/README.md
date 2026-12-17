@@ -15,7 +15,7 @@ Check: `PYTHONPATH=. .venv/bin/python scripts/check_verifiers_env.py` re-derives
 - **(A) The port is exact.** `environments/rlvr_codegen/` is a verifiers v1 taskset. Its reward is the visible
   (base) suite pass. The EvalPlus extended suite is a metric, and a metric cannot enter the reward. Fed the raw saved
   completions through real `vf.Trace`s, it gives every one of the 1,610 rows the same category, under both float
-  comparators, as the committed `results/mbpp-comparator-2026-11-17/` scores. Its own parser rebuilt the committed
+  comparators, as the committed `scripts/verifiers_env_inputs/mbpp-comparator-2026-11-17/` scores. Its own parser rebuilt the committed
   `truncated_completion` on 1,610 of 1,610 rows. That outcome was decided by construction, since the same
   `rlvr.env`/`rlvr.sandbox` code is imported unchanged. It is the port's gate, not a finding. The package itself is ecosystem conformance (docs/06, correction 3), not the result.
 - **(B) Prime Intellect's HumanEval reward pays exactly what our visible suite pays.** It gives 1.0 on the same 123 of 480
@@ -73,12 +73,12 @@ about a model that gets close; this one mostly misses outright.
 
 **Decision line (brief header).** It flips to "publish and file" when the port re-derives the committed counts exactly AND
 Prime Intellect's HumanEval reward pays ≥ 5% of the visible-passing completions that fail EvalPlus. **Both hold**: the
-port matches every row, and the reward pays 15 of 15 (100%). The flip asks the operator to decide; this lane publishes
+port matches every row, and the reward pays 15 of 15 (100%). The flip asks the repo owner to decide; this lane publishes
 nothing and files nothing.
 
 ## What ran (declared, rules R1–R8 of the prediction)
 
-- **Inputs** are the committed samples, with sha256 checked against `results/mbpp-comparator-2026-11-17/summary.json`.
+- **Inputs** are the committed samples, with sha256 checked against `scripts/verifiers_env_inputs/mbpp-comparator-2026-11-17/summary.json`.
   Upstream data was pinned and extracted here: `upstream-openai_humaneval.json` (revision `7dce6050`) and
   `upstream-mbpp-sanitized.json` (revision `d81b8291`, 427 rows), each with its source file's sha256.
 - **(A)** is `environments/rlvr_codegen/`. The reply is the last assistant message, read unstripped, then
@@ -117,7 +117,7 @@ character for character.
 
 ## If filed upstream
 
-A draft for the operator to file or not. **It has not been filed.** Target: `PrimeIntellect-ai/prime-envs`.
+A draft, to file or not. **It has not been filed.** Target: `PrimeIntellect-ai/prime-envs`.
 
 > **Title:** humaneval: add a HumanEval+ extended-suite metric beside the reward (on saved completions, the reward pays 15 programs HumanEval+ shows wrong)
 >
