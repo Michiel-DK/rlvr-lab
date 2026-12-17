@@ -37,6 +37,6 @@ of which numbers are which.
 
 ## Kill clause
 
-The lane 01 brief carries no kill clause. Its stop rule is the report line: `SCHED_RESULT: OK`
+The lane 01 brief carries no kill clause. Its stop rule is the report line: the lane reports OK
 only after `lab check` re-derives the posted numbers, and any number that cannot be re-derived is
 marked "⚠️ not re-derived" on the page rather than dropped.

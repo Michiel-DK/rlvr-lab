@@ -1,0 +1,81 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rlvr-lab</title>
+<style>
+  :root {
+    --ground: #F7F9F8;
+    --ink: #1C2B2D;
+    --muted: #5C6F70;
+    --line: #D8E2DF;
+    --accent: #0E7C6B;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #101817;
+      --ink: #E8EFED;
+      --muted: #93A5A2;
+      --line: #2A3B38;
+      --accent: #3FB9A5;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Seravek, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+  h1 {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    text-wrap: balance;
+    font-size: clamp(2.1rem, 5.5vw, 3.1rem);
+    line-height: 1.12;
+    margin: 0 0 1.25rem;
+    font-weight: 600;
+  }
+  header { padding: 4.5rem 0 3rem; border-bottom: 1px solid var(--line); }
+  .eyebrow {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 1.25rem;
+  }
+  .lede { font-size: 1.2rem; line-height: 1.55; color: var(--muted); max-width: 38rem; margin: 0; }
+  main { padding: 2.75rem 0 2rem; }
+  p { margin: 0 0 1.1rem; max-width: 40rem; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  footer {
+    border-top: 1px solid var(--line);
+    margin-top: 3rem;
+    padding: 1.75rem 0 3rem;
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+</style>
+
+<div class="wrap">
+<header>
+  <p class="eyebrow">rlvr-lab</p>
+  <h1>Test the tests before you train on them</h1>
+  <p class="lede">An audit of a "the tests pass" reward for code models, made before any
+  training runs against it.</p>
+</header>
+
+<main>
+  <p><a href="testing-the-tests.html">Testing the Tests</a>: what was measured and what
+  was found, in plain language.</p>
+  <p><a href="https://github.com/Michiel-DK/rlvr-lab">The repository</a>: the numbers,
+  the files behind them and the command that re-derives them.</p>
+</main>
+
+<footer>
+  <p>rlvr-lab · <a href="https://github.com/Michiel-DK/rlvr-lab">github.com/Michiel-DK/rlvr-lab</a></p>
+</footer>
+</div>
