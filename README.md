@@ -4,7 +4,7 @@
 ![RL training](https://img.shields.io/badge/RL%20training-none%20yet-8a97a6)
 ![audit spend](https://img.shields.io/badge/audit%20phases-~%240%2C%20no%20GPU-8a97a6)
 ![benchmarks](https://img.shields.io/badge/benchmarks-HumanEval%20%C2%B7%20MBPP%20(EvalPlus)-3f5f7f)
-![tests](https://img.shields.io/badge/tests-222%20committed-3f5f7f)
+![tests](https://img.shields.io/badge/tests-224%20committed-3f5f7f)
 ![tests](https://github.com/Michiel-DK/rlvr-lab/actions/workflows/tests.yml/badge.svg)
 
 ## Lab
@@ -108,7 +108,7 @@ artifacts under [`results/`](results/); plain-language explainer:
 ```bash
 git clone https://github.com/Michiel-DK/rlvr-lab && cd rlvr-lab
 pip install -e '.[dev]'          # Python 3.11; add '.[gen]' only for Phase C sampling
-pytest -q                        # 222 tests, under a minute, no model download
+pytest -q                        # 224 tests, under a minute, no model download
 python scripts/run_mutation_audit.py --dataset humaneval --workers 6 \
     --exclude-tasks HumanEval/83 --out runs/mutation   # recomputes the Phase B HumanEval row,
                                                        # to within one mutant (see the replay under Status)
@@ -188,8 +188,10 @@ Added 14 Dec: six result sets from the private lab, run between 30 Nov and 12 De
 (`predictions/`) and a `LESSONS.md` row. Four are headlined below. The other two are steps toward the fourth: a scripted
 rollout with no model ([`results/pierre-vfeval-toolset-2026-12-10/`](results/pierre-vfeval-toolset-2026-12-10/README.md))
 and a four-case smoke run
-([`results/pierre-vfeval-keyed-smoke-2026-12-11/`](results/pierre-vfeval-keyed-smoke-2026-12-11/README.md)). Their
-numbers are ⚠️ not re-derived by `lab check`: each check script is still in the private lab, and each result's README
+([`results/pierre-vfeval-keyed-smoke-2026-12-11/`](results/pierre-vfeval-keyed-smoke-2026-12-11/README.md)). The
+check-pays and Phase B replay numbers re-derive with `python3 scripts/check_check_pays.py results/check-pays/*.jsonl` and
+`python3 scripts/check_phase_b_replay.py` (needs numpy; `lab check` does not read these directories). The pierre
+results are ⚠️ not re-derived by `lab check`: their check scripts are still in the private lab, and each result's README
 says what was run on 14 Dec and what it printed. Spend fields are removed from these copies. The runs that call Claude
 models were paid API calls, and that spend is not published here.
 - **The Phase B gaps hold** under a fixed sandbox and EvalPlus's float rule: 0 of 3,477 MBPP mutant verdicts changed,
@@ -207,7 +209,7 @@ models were paid API calls, and that spend is not published here.
   passed 52, 49 and 45 of 63. That is the reverse of the predicted order, and the three intervals overlap, so it is not
   a ranking ([`results/pierre-vfeval-keyed-full-2026-12-11/`](results/pierre-vfeval-keyed-full-2026-12-11/README.md)).
 
-**What is measured.** The environment and sandbox (222 committed tests in the whole repo; one needs mlx and skips without
+**What is measured.** The environment and sandbox (224 committed tests in the whole repo; one needs mlx and skips without
 it), the Phase B
 mutation audit (2,455 HumanEval and 3,477 MBPP mutants against both suites), the Phase C
 pre-RL probe of the untrained Qwen2.5-Coder-1.5B at k=10 on a frozen held-out split, and
