@@ -6,8 +6,8 @@
 ones; this text is edited only to remove internal workflow words. `#22` and `#26` are pull requests in the private lab:
 #22 added EvalPlus's float comparator, and #26 made the sandbox's wall clock decide a time-out (every result now
 carries `kill_layer`). The float comparator is in this repo's `rlvr/env.py`; the #26 sandbox is not yet in this
-repo's `rlvr/sandbox.py`. Commit ids such as `7f640cce` and `ffe908a6` are private-lab commits. The three scripts named below (`scripts/run_phase_b_replay.py`,
-`scripts/repro_phase_b_change.py`, `scripts/check_phase_b_replay.py`) are also in the private lab only.
+repo's `rlvr/sandbox.py`. Commit ids such as `7f640cce` and `ffe908a6` are private-lab commits. Of the three scripts named below, `scripts/check_phase_b_replay.py` is in this repo; `scripts/run_phase_b_replay.py` and
+`scripts/repro_phase_b_change.py` are in the private lab only.
 
 **Answer: the numbers stand.** The kill clause did not fire. MBPP is identical to August, mutant for mutant, under both
 policies. On HumanEval one mutant of 2,455 changed category. That moves the pooled gap from +3.63 to +3.58pp, inside the
@@ -16,10 +16,9 @@ registered CI, and it still rounds to +3.6pp. Against the three possible results
 **Nothing was killed.**
 
 Prediction: `predictions/phase-b-replay.md`, committed `ffe908a6` before any results file. Check:
-`python3 scripts/check_phase_b_replay.py` (exit 0). ⚠️ not re-derived in this tree: the check script is in the
-private lab and not yet in this repo, and `python3 -m lab check` does not read this directory. On 14 Dec 2026 the
-check ran over these exact files in a copy of the private lab: 0 failures, kill clause not fired, README headline
-table equal to the recomputed one.
+`python3 scripts/check_phase_b_replay.py` (exit 0; needs a Python with numpy). Over these files it prints 89 `ok` lines and
+`0 failure(s)`, the kill clause not fired, and the README headline table equal to the recomputed one.
+`tests/test_check_scripts.py` runs it. `python3 -m lab check` does not read this directory.
 
 ## Headline (before / after)
 

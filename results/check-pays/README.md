@@ -26,12 +26,12 @@ settings), then one row per model call.
 python3 scripts/check_check_pays.py results/check-pays/*.jsonl
 ```
 
-⚠️ not re-derived in this tree: `scripts/check_check_pays.py` and the runner it imports (`scripts/run_check_pays.py`,
-for the seeded task order) are in the private lab and not yet in this repo. `python3 -m lab check` does not read these
-files. On 14 Dec 2026 the check ran over these exact public files in a copy of the private lab. It exited 0
-(`check_check_pays: OK. 3 file(s) re-derived from their rows`) and printed every pass rate, difference, interval and
-silent-error count in `READOUT.md` unchanged. Only the dollars-per-solved column read 0, because the spend fields are
-gone.
+Rerun it with a Python that has numpy (`rlvr/metrics.py` imports it); the script also imports the seeded task order
+from `scripts/check_pays_order.py`. It exits 0 and prints `check_check_pays: OK. 3 file(s) re-derived from their rows`,
+with every pass rate, difference, interval and silent-error count in `READOUT.md` unchanged. Only the dollars-per-solved
+column reads 0.0, because the spend fields are gone. `tests/test_check_scripts.py` runs it on these files. `python3 -m
+lab check` does not read this directory; the runner that produced the rows (`scripts/run_check_pays.py`) is in the
+private lab only.
 
 ## Declared before any run
 
